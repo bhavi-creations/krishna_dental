@@ -471,7 +471,7 @@
 
 
 
-<img src="assets/img/about/krishnadental_team.webp" class='img-fluid' alt="">
+<img src="assets/img/about/krishnadental_team.webp" class="img-fluid w-100 d-block" alt="">
 
 
 
