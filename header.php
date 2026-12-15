@@ -1,4 +1,7 @@
-<?php require_once __DIR__ . '/assets/asset_url.php'; ?>
+<?php
+require_once __DIR__ . '/assets/asset_url.php';
+clinicRefreshPageCache();
+?>
 <!-- <!doctype html>
 <html class="no-js" lang="zxx">
 
@@ -450,8 +453,8 @@ Best dental specialist in Rajahmundry">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&amp;family=Dancing+Script:wght@400;700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Quicksand:wght@400;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&amp;family=Dancing+Script:wght@400;700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Quicksand:wght@400;700&amp;family=Roboto:wght@400;500;700&amp;display=swap"></noscript>
 
-    <link rel="shortcut icon" href="assets/img/logo/krishnadentacure_logo_orginal.webp" type="image/webp">
-    <link rel="icon" href="assets/img/logo/krishnadentacure_logo_orginal.webp" type="image/webp">
+    <link rel="shortcut icon" href="<?= clinicAssetUrl('assets/img/sized/logos/krishnadentacure_logo_orginal.webp') ?>" type="image/webp">
+    <link rel="icon" href="<?= clinicAssetUrl('assets/img/sized/logos/krishnadentacure_logo_orginal.webp') ?>" type="image/webp">
 
     <?php if (!empty($usesHomeStylesheet) && is_file(__DIR__ . '/assets/css/home.min.css')): ?>
         <link rel="stylesheet" href="<?= clinicAssetUrl('assets/css/home.min.css') ?>">
@@ -559,7 +562,7 @@ Best dental specialist in Rajahmundry">
             <button class="vs-menu-toggle"><i class="fal fa-times"></i></button>
             <div class="mobile-logo">
                 <!-- <a href="home.php"><img src="assets/img/logo-mobile.webp" alt="Medixi"></a> -->
-                <a href="home.php"><img src="assets/img/logo/krishna_new_logo.webp" class="img-fluid" alt="Logo"></a>
+                <a href="home.php"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Logo"></a>
 
             </div>
 
@@ -705,7 +708,7 @@ Best dental specialist in Rajahmundry">
                         <div class="row align-items-center justify-content-between">
                             <div class="col-auto">
                                 <div class="header8-logo">
-                                    <a href="home.php"><img src="assets/img/logo/krishna_new_logo.webp" class="img-fluid" alt="Logo"></a>
+                                    <a href="home.php"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Logo"></a>
 
                                 </div>
                             </div>
@@ -728,34 +731,34 @@ Best dental specialist in Rajahmundry">
                                             <ul class="mega-menu">
                                                 <li><a href="shop.html">Pain Relief</a>
                                                     <ul>
-                                                        <li><a href="root-canal-treatment-in-rajahmundry.php"><img src="assets/img/icons/root-canal.webp" alt=""> Root Canal Treatment </a></li>
-                                                        <li><a href="wisdom-teeth-treatment-in-rajahmundry.php"><img src="assets/img/icons/wisdom-tooth.webp" alt=""> Wisdom Tooth Removal </a></li>
+                                                        <li><a href="root-canal-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/root-canal.webp') ?>" alt=""> Root Canal Treatment </a></li>
+                                                        <li><a href="wisdom-teeth-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/wisdom-tooth.webp') ?>" alt=""> Wisdom Tooth Removal </a></li>
                                                     </ul>
                                                 </li>
                                                 <li><a href="#">Preventive Care</a>
                                                     <ul>
-                                                        <li><a href="bad-breath-treatment-in-rajahmundry.php"><img src="assets/img/icons/bad-breath.webp" alt=""> Bad Breath Treatment </a></li>
-                                                        <li><a href="gum-care-treatment-in-rajahmundry.php"><img src="assets/img/icons/gum-treatment.webp" alt=""> Gum Treatment </a></li>
-                                                        <li><a href="teeth-cleaning-treatment-in-rajahmundry.php"><img src="assets/img/icons/dental-cleaning.webp" alt=""> Teeth Cleaning </a></li>
+                                                        <li><a href="bad-breath-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/bad-breath.webp') ?>" alt=""> Bad Breath Treatment </a></li>
+                                                        <li><a href="gum-care-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/gum-treatment.webp') ?>" alt=""> Gum Treatment </a></li>
+                                                        <li><a href="teeth-cleaning-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/dental-cleaning.webp') ?>" alt=""> Teeth Cleaning </a></li>
                                                     </ul>
                                                 </li>
                                                 <li><a href="#">Cosmetic Treatment</a>
                                                     <ul>
-                                                        <li><a href="orthodontic-treatment-in-rajahmundry.php"><img src="assets/img/icons/braces.webp" alt=""> Orthodontic Treatment</a></li>
-                                                        <li><a href="dental-crown-bridge-treatment-in-rajahmundry.php"><img src="assets/img/icons/crown.webp" alt=""> Dental Crown & Bridge </a></li>
-                                                        <li><a href="dental-veneers-treatment-in-rajahmundry.php"><img src="assets/img/icons/veneer.webp" alt=""> Dental Veneers </a></li>
-                                                        <li><a href="smile-makeover-treatment-in-rajahmundry.php"><img src="assets/img/icons/smile.webp" alt=""> Smile Makeover </a></li>
-                                                        <li><a href="teeth-whitening-treatment-in-rajahmundry.php"><img src="assets/img/icons/tooth-whitening.webp" alt=""> Teeth Whitening </a></li>
-                                                        <li><a href="invisalign-aligners-treatment-in-rajahmundry.php"><img src="assets/img/icons/retainer.webp" alt=""> Invisible Aligners</a></li>
+                                                        <li><a href="orthodontic-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/braces.webp') ?>" alt=""> Orthodontic Treatment</a></li>
+                                                        <li><a href="dental-crown-bridge-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/crown.webp') ?>" alt=""> Dental Crown & Bridge </a></li>
+                                                        <li><a href="dental-veneers-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/veneer.webp') ?>" alt=""> Dental Veneers </a></li>
+                                                        <li><a href="smile-makeover-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/smile.webp') ?>" alt=""> Smile Makeover </a></li>
+                                                        <li><a href="teeth-whitening-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/tooth-whitening.webp') ?>" alt=""> Teeth Whitening </a></li>
+                                                        <li><a href="invisalign-aligners-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/retainer.webp') ?>" alt=""> Invisible Aligners</a></li>
 
                                                     </ul>
                                                 </li>
                                                 <li><a href="#">Teeth Replacement</a>
                                                     <ul>
-                                                        <li><a href="dental-implants-treatment-in-rajahmundry.php"> <img src="assets/img/icons/dental-implant.webp" alt=""> Dental Implants </a></li>
-                                                        <li><a href="dental-dentures-treatment-in-rajahmundry.php"><img src="assets/img/icons/denture.webp" alt=""> Dentures </a></li>
-                                                        <li><a href="fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php"><img src="assets/img/icons/sealant.webp" alt=""> Fluoride Application and Dental Sealant </a></li>
-                                                        <li><a href="full-mouth-rehabilitation-treatment-in-rajahmundry.php"><img src="assets/img/icons/face.webp" alt=""> Full Mouth Rehabilitation Treatment </a></li>
+                                                        <li><a href="dental-implants-treatment-in-rajahmundry.php"> <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/dental-implant.webp') ?>" alt=""> Dental Implants </a></li>
+                                                        <li><a href="dental-dentures-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/denture.webp') ?>" alt=""> Dentures </a></li>
+                                                        <li><a href="fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/sealant.webp') ?>" alt=""> Fluoride Application and Dental Sealant </a></li>
+                                                        <li><a href="full-mouth-rehabilitation-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/face.webp') ?>" alt=""> Full Mouth Rehabilitation Treatment </a></li>
                                                     </ul>
                                                 </li>
                                             </ul>
@@ -925,7 +928,7 @@ Best dental specialist in Rajahmundry">
                             <div class="col-auto header_section_logo_col">
                                 <div class="header_section_logo">
                                     <a href="home.php" aria-label="Krishna Denta Cure Home">
-                                        <img src="assets/img/logo/krishna_new_logo.webp" class="img-fluid" alt="Krishna Denta Cure Logo">
+                                        <img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Krishna Denta Cure Logo">
                                     </a>
                                 </div>
                             </div>
@@ -945,33 +948,33 @@ Best dental specialist in Rajahmundry">
                                                 <div class="row g-4">
                                                     <div class="col-lg-3">
                                                         <h4>Pain Relief</h4>
-                                                        <a href="root-canal-treatment-in-rajahmundry.php"><img src="assets/img/icons/root-canal.webp" alt="">Root Canal Treatment</a>
-                                                        <a href="wisdom-teeth-treatment-in-rajahmundry.php"><img src="assets/img/icons/wisdom-tooth.webp" alt="">Wisdom Tooth Removal</a>
+                                                        <a href="root-canal-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/root-canal.webp') ?>" alt="">Root Canal Treatment</a>
+                                                        <a href="wisdom-teeth-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/wisdom-tooth.webp') ?>" alt="">Wisdom Tooth Removal</a>
                                                     </div>
 
                                                     <div class="col-lg-3">
                                                         <h4>Preventive Care</h4>
-                                                        <a href="bad-breath-treatment-in-rajahmundry.php"><img src="assets/img/icons/bad-breath.webp" alt="">Bad Breath Treatment</a>
-                                                        <a href="gum-care-treatment-in-rajahmundry.php"><img src="assets/img/icons/gum-treatment.webp" alt="">Gum Treatment</a>
-                                                        <a href="teeth-cleaning-treatment-in-rajahmundry.php"><img src="assets/img/icons/dental-cleaning.webp" alt="">Teeth Cleaning</a>
+                                                        <a href="bad-breath-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/bad-breath.webp') ?>" alt="">Bad Breath Treatment</a>
+                                                        <a href="gum-care-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/gum-treatment.webp') ?>" alt="">Gum Treatment</a>
+                                                        <a href="teeth-cleaning-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/dental-cleaning.webp') ?>" alt="">Teeth Cleaning</a>
                                                     </div>
 
                                                     <div class="col-lg-3">
                                                         <h4>Cosmetic Treatment</h4>
-                                                        <a href="orthodontic-treatment-in-rajahmundry.php"><img src="assets/img/icons/braces.webp" alt="">Orthodontic Treatment</a>
-                                                        <a href="dental-crown-bridge-treatment-in-rajahmundry.php"><img src="assets/img/icons/crown.webp" alt="">Dental Crown &amp; Bridge</a>
-                                                        <a href="dental-veneers-treatment-in-rajahmundry.php"><img src="assets/img/icons/veneer.webp" alt="">Dental Veneers</a>
-                                                        <a href="smile-makeover-treatment-in-rajahmundry.php"><img src="assets/img/icons/smile.webp" alt="">Smile Makeover</a>
-                                                        <a href="teeth-whitening-treatment-in-rajahmundry.php"><img src="assets/img/icons/tooth-whitening.webp" alt="">Teeth Whitening</a>
-                                                        <a href="invisalign-aligners-treatment-in-rajahmundry.php"><img src="assets/img/icons/retainer.webp" alt="">Invisible Aligners</a>
+                                                        <a href="orthodontic-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/braces.webp') ?>" alt="">Orthodontic Treatment</a>
+                                                        <a href="dental-crown-bridge-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/crown.webp') ?>" alt="">Dental Crown &amp; Bridge</a>
+                                                        <a href="dental-veneers-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/veneer.webp') ?>" alt="">Dental Veneers</a>
+                                                        <a href="smile-makeover-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/smile.webp') ?>" alt="">Smile Makeover</a>
+                                                        <a href="teeth-whitening-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/tooth-whitening.webp') ?>" alt="">Teeth Whitening</a>
+                                                        <a href="invisalign-aligners-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/retainer.webp') ?>" alt="">Invisible Aligners</a>
                                                     </div>
 
                                                     <div class="col-lg-3">
                                                         <h4>Teeth Replacement</h4>
-                                                        <a href="dental-implants-treatment-in-rajahmundry.php"><img src="assets/img/icons/dental-implant.webp" alt="">Dental Implants</a>
-                                                        <a href="dental-dentures-treatment-in-rajahmundry.php"><img src="assets/img/icons/denture.webp" alt="">Dentures</a>
-                                                        <a href="fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php"><img src="assets/img/icons/sealant.webp" alt="">Fluoride Application and Dental Sealant</a>
-                                                        <a href="full-mouth-rehabilitation-treatment-in-rajahmundry.php"><img src="assets/img/icons/face.webp" alt="">Full Mouth Rehabilitation Treatment</a>
+                                                        <a href="dental-implants-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/dental-implant.webp') ?>" alt="">Dental Implants</a>
+                                                        <a href="dental-dentures-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/denture.webp') ?>" alt="">Dentures</a>
+                                                        <a href="fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/sealant.webp') ?>" alt="">Fluoride Application and Dental Sealant</a>
+                                                        <a href="full-mouth-rehabilitation-treatment-in-rajahmundry.php"><img src="<?= clinicAssetUrl('assets/img/sized/service-icons/menu/face.webp') ?>" alt="">Full Mouth Rehabilitation Treatment</a>
                                                     </div>
                                                 </div>
                                             </div>

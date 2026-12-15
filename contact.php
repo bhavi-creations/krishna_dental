@@ -1,6 +1,6 @@
  <?php include 'header.php'; ?>
 
-<img src="./assets/img/bg/contact_1.webp" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/contact_1.webp') ?>" alt="about" class="img-fluid">
 
  <!-- <div class="breadcumb-wrapper ">
      <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_contact_slider.webp"></div>

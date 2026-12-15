@@ -530,7 +530,7 @@ $count_stmt->close();
                         <source src="./admin/uploads/videos/<?= $video ?>" type="video/mp4">
                     </video>
                 <?php elseif (!empty($main_image)): ?>
-                    <img src="./admin/uploads/photos/<?= $main_image ?>" alt="<?= htmlspecialchars($title) ?>">
+                    <img src="<?= clinicBlogImageUrl($main_image) ?>" alt="<?= htmlspecialchars($title) ?>">
                 <?php endif; ?>
                 </div>
             <?php endif; ?>

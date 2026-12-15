@@ -4,7 +4,7 @@ include 'header.php';
 ?>
 
 
-<img src="./assets/img/bg/wisdom_tooth_removal_1.webp" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/wisdom_tooth_removal_1.webp') ?>" alt="about" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_wishdomteethremoval.webp"></div>
@@ -24,8 +24,8 @@ include 'header.php';
 </div> -->
 
 
-<img src="assets/img/special/services_page_bg.webp" class="special_teeth_service img-fluid" alt="">
-<img src="assets/img/special/smile.webp" class="special_teeth_edge_left img-fluid" alt="">
+<img src="<?= clinicAssetUrl('assets/img/special/services_page_bg.webp') ?>" class="special_teeth_service img-fluid" alt="">
+<img src="<?= clinicAssetUrl('assets/img/special/smile.webp') ?>" class="special_teeth_edge_left img-fluid" alt="">
 
 <!-- <section class="vs-service-wrapper space-top space-md-bottom">
 
@@ -200,7 +200,7 @@ include 'header.php';
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step1.webp"
                          alt="Service Image"
                          class="my-2 img-fluid service_border_radius_images"> -->
-                   <img src="assets/img/services_steps/krishnadentacure_services_wisdomtooth_removal_1.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                   <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
 
                 </div>
             </div>
@@ -213,7 +213,7 @@ include 'header.php';
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step2.webp"
                          alt="Service Image"
                          class="my-2 img-fluid service_border_radius_images"> -->
-                    <img src="assets/img/services_steps/krishnadentacure_services_wisdomtooth_removal_2.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
 
                 </div>
             </div>
@@ -254,7 +254,7 @@ include 'header.php';
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step3.webp"
                          alt="Service Image"
                          class="my-2 img-fluid service_border_radius_images"> -->
-                <img src="assets/img/services_steps/krishnadentacure_services_wisdomtooth_removal_3.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -284,7 +284,7 @@ include 'header.php';
     </div>
 </section>
 
-<img src="assets/img/special/stand.webp" class="special_teeth_service_left img-fluid" alt="">
+<img src="<?= clinicAssetUrl('assets/img/special/stand.webp') ?>" class="special_teeth_service_left img-fluid" alt="">
 
 <section class="vs-team-wrapper space-md-bottom" style="background:#0066a3">
     <div class="container">
@@ -295,7 +295,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_1.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_1.webp') ?>" alt="Team Area" class="w-100">
                         </div>
 
                     </div>
@@ -303,7 +303,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_2_image.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_2_image.webp') ?>" alt="Team Area" class="w-100">
                         </div>
 
                     </div>
@@ -311,7 +311,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_3.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_3.webp') ?>" alt="Team Area" class="w-100">
                         </div>
 
                     </div>
@@ -319,7 +319,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_4.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_4.webp') ?>" alt="Team Area" class="w-100">
                         </div>
 
                     </div>

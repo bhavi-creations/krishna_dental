@@ -1,5 +1,6 @@
 <?php
 include '../../db.connection/db_connection.php';
+require_once __DIR__ . '/../../assets/image_variants.php';
 
 mysqli_set_charset($conn, "utf8mb4");
 
@@ -57,7 +58,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             $fileName = generateUniqueFileName($_FILES[$fileKey]['name']);
 
-            if (move_uploaded_file($_FILES[$fileKey]['tmp_name'], $directory . $fileName)) {
+            $source = $directory . $fileName;
+            if (move_uploaded_file($_FILES[$fileKey]['tmp_name'], $source)) {
+                clinicCreateWebpVariant($source, clinicBlogThumbnailPath($source), 640, 400);
                 $path = $fileName;
             } else {
                 die("Upload failed: $fileKey");

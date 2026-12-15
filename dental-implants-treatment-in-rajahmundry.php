@@ -3,7 +3,7 @@ $usesTeamSlider = true;
 include 'header.php';
 ?>
 
-<img src="./assets/img/bg/dental_implants_1.webp" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/dental_implants_1.webp') ?>" alt="about" class="img-fluid">
 
 
 <!-- <div class="breadcumb-wrapper ">
@@ -23,8 +23,8 @@ include 'header.php';
     </div>
 </div> -->
 
-<img src="assets/img/special/services_page_bg.webp" class="special_teeth_service img-fluid" alt="">
-<img src="assets/img/special/smile.webp" class="special_teeth_edge_left img-fluid" alt="">
+<img src="<?= clinicAssetUrl('assets/img/special/services_page_bg.webp') ?>" class="special_teeth_service img-fluid" alt="">
+<img src="<?= clinicAssetUrl('assets/img/special/smile.webp') ?>" class="special_teeth_edge_left img-fluid" alt="">
 
 <section class="vs-service-wrapper service_premium_section space-top space-md-bottom">
 
@@ -116,7 +116,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="assets/img/about/dental-implants-step-1.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -125,7 +125,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="assets/img/about/dental-implants-step-2.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -158,7 +158,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="assets/img/about/Dental-implants-step-3.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Dental-implants-step-3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -188,7 +188,7 @@ include 'header.php';
     </div>
 </section>
 
-<img src="assets/img/special/stand.webp" class="special_teeth_service_left img-fluid" alt="">
+<img src="<?= clinicAssetUrl('assets/img/special/stand.webp') ?>" class="special_teeth_service_left img-fluid" alt="">
 
 <section class="vs-team-wrapper space-md-bottom" style="background:#0066a3">
     <div class="container">
@@ -199,7 +199,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Dental_Implants_1.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_1.webp') ?>" alt="Team Area" class="w-100">
                         </div>
 
                     </div>
@@ -207,16 +207,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Dental_Implants_2.webp" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Dental_Implants_3.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_2.webp') ?>" alt="Team Area" class="w-100">
 
                         </div>
 
@@ -225,7 +216,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Dental_Implants_4.webp" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_3.webp') ?>" alt="Team Area" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_4.webp') ?>" alt="Team Area" class="w-100">
 
                         </div>
 

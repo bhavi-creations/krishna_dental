@@ -104,7 +104,7 @@ include 'header.php';
 
 
 <video autoplay muted loop playsinline class="banner-video">
-    <source src="assets/new_video.mp4" type="video/mp4">
+    <source src="<?= clinicAssetUrl('assets/new_video.mp4') ?>" type="video/mp4">
     Your browser does not support the video tag.
 </video>
 
@@ -182,7 +182,7 @@ include 'header.php';
 
           <div class="index_second_image_card">
             <img
-              src="assets/img/about/krishandentalcure_staff_and_hospital.webp"
+              src="<?= clinicAssetUrl('assets/img/about/krishandentalcure_staff_and_hospital.webp') ?>"
               alt="Krishna Denta Cure clinic and team"
               class="img-fluid index_second_main_image"
             >
@@ -490,10 +490,10 @@ include 'header.php';
       <div class="row g-0 index_third_cards">
       <div class="col-xl-3 col-md-6 col-12 mb-4 mb-xl-0 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/Root-canal-1.webp" alt="Root canal illustration"></div>
+          <div class="index_third_card_visual"><img src="<?= clinicAssetUrl('assets/img/about/Root-canal-1.webp') ?>" alt="Root canal illustration"></div>
           <div class="index_third_card_circle_icon">
             <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/root-canal (1).webp" style="height:45px; width:33px;" alt="" aria-hidden="true">
+            <img src="<?= clinicAssetUrl('assets/img/service img/root-canal (1).webp') ?>" style="height:45px; width:33px;" alt="" aria-hidden="true">
 
           </div>
           <div class="index_third_card_body">
@@ -506,10 +506,10 @@ include 'header.php';
       </div>
       <div class="col-xl-3 col-md-6 col-12 mb-4 mb-xl-0 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/Wisdom-teeth-removal-1.webp" alt="Wisdom tooth removal illustration"></div>
+          <div class="index_third_card_visual"><img src="<?= clinicAssetUrl('assets/img/about/Wisdom-teeth-removal-1.webp') ?>" alt="Wisdom tooth removal illustration"></div>
           <div class="index_third_card_circle_icon">
             <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/wisdom-tooth.webp" style="height:35px; width:40px;" alt="" aria-hidden="true">
+            <img src="<?= clinicAssetUrl('assets/img/service img/wisdom-tooth.webp') ?>" style="height:35px; width:40px;" alt="" aria-hidden="true">
 
           </div>
           <div class="index_third_card_body">
@@ -522,10 +522,10 @@ include 'header.php';
       </div>
       <div class="col-xl-3 col-md-6 col-12 mb-4 mb-md-0 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/kroshnadentacure_bad_breath_treatment_home.webp" alt="Bad breath treatment illustration"></div>
+          <div class="index_third_card_visual"><img src="<?= clinicAssetUrl('assets/img/about/kroshnadentacure_bad_breath_treatment_home.webp') ?>" alt="Bad breath treatment illustration"></div>
           <div class="index_third_card_circle_icon">
             <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/breath.webp" style="height:45px; width:40px;" alt="" aria-hidden="true">
+            <img src="<?= clinicAssetUrl('assets/img/service img/breath.webp') ?>" style="height:45px; width:40px;" alt="" aria-hidden="true">
           </div>
           <div class="index_third_card_body">
             <h3>Bad Breath<br>Treatment</h3>
@@ -537,10 +537,10 @@ include 'header.php';
       </div>
       <div class="col-xl-3 col-md-6 col-12 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/Gun-treatment-1.webp" alt="Gum treatment illustration"></div>
+          <div class="index_third_card_visual"><img src="<?= clinicAssetUrl('assets/img/about/Gun-treatment-1.webp') ?>" alt="Gum treatment illustration"></div>
           <div class="index_third_card_circle_icon">
             <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/dental-surgery.webp" style="height:45px; width:40px;" alt="" aria-hidden="true">
+            <img src="<?= clinicAssetUrl('assets/img/service img/dental-surgery.webp') ?>" style="height:45px; width:40px;" alt="" aria-hidden="true">
           </div>
           <div class="index_third_card_body">
             <h3>Gum Treatment</h3>
@@ -728,7 +728,7 @@ include 'header.php';
                 <div class="review_image_outer">
                     <div class="review_image_frame">
                         <div class="review_image_inner">
-                            <img src="assets/img/about/krishnadentacure_reviews.webp" alt="Krishna Denta Cure Reviews" class="img-fluid">
+                            <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_reviews.webp') ?>" alt="Krishna Denta Cure Reviews" class="img-fluid">
                         </div>
 
                         <div class="review_small_badge">
@@ -781,7 +781,7 @@ include 'header.php';
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_1.webp" class="test_img" alt="Jagu Sekhar">
+                                    <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_testmonial_review_1.webp') ?>" class="test_img" alt="Jagu Sekhar">
                                 </div>
                                 <h6 class="name review_author_name">Jagu Sekhar</h6>
                             </div>
@@ -807,7 +807,7 @@ include 'header.php';
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_2.webp" class="test_img" alt="Pulidandi Saikishore">
+                                    <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_testmonial_review_2.webp') ?>" class="test_img" alt="Pulidandi Saikishore">
                                 </div>
                                 <h6 class="name review_author_name">Pulidandi Saikishore</h6>
                             </div>
@@ -832,7 +832,7 @@ include 'header.php';
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_3.webp" class="test_img" alt="Prathyusha Vudatha">
+                                    <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_testmonial_review_3.webp') ?>" class="test_img" alt="Prathyusha Vudatha">
                                 </div>
                                 <h6 class="name review_author_name">Prathyusha Vudatha</h6>
                             </div>
@@ -858,7 +858,7 @@ include 'header.php';
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_4.webp" class="test_img" alt="Sriram Murthy Mamidi">
+                                    <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_testmonial_review_4.webp') ?>" class="test_img" alt="Sriram Murthy Mamidi">
                                 </div>
                                 <h6 class="name review_author_name">Sriram Murthy Mamidi</h6>
                             </div>
@@ -1045,7 +1045,7 @@ include 'header.php';
 
         <div class="col-lg-6 col-12 index_fourth_visual_col">
           <div class="index_fourth_visual">
-            <img src="assets/img/about/krishnadentalcure_equipment_chair.webp" alt="Modern dental treatment chair and equipment">
+            <img src="<?= clinicAssetUrl('assets/img/about/krishnadentalcure_equipment_chair.webp') ?>" alt="Modern dental treatment chair and equipment">
           </div>
         </div>
       </div>
@@ -1053,7 +1053,7 @@ include 'header.php';
   </div>
 
   <div class="container-fluid index_fourth_cta_outer">
-    <div class="index_fourth_cta" data-bg-src="assets/img/bg/letter1-1.webp">
+    <div class="index_fourth_cta" data-bg-src="<?= clinicAssetUrl('assets/img/bg/letter1-1.webp') ?>">
       <span class="index_fourth_hex h1"></span>
       <span class="index_fourth_hex h2"></span>
       <span class="index_fourth_hex h3"></span>
@@ -1062,7 +1062,7 @@ include 'header.php';
         <div class="row align-items-center h-100">
           <div class="col-md-3 col-12">
             <div class="index_fourth_hospital">
-              <img src="assets/img/widget/letter1-1.webp" alt="" aria-hidden="true">
+              <img src="<?= clinicAssetUrl('assets/img/widget/letter1-1.webp') ?>" alt="" aria-hidden="true">
             </div>
           </div>
 
@@ -1323,7 +1323,7 @@ include 'header.php';
       <div class="index_fifth_doctors">
         <div class="index_fifth_cards">
           <article class="index_fifth_card">
-            <img src="assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp" alt="About Image" class="img-fluid">
+            <img src="<?= clinicAssetUrl('assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="About Image" class="img-fluid">
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
               <h3>Dr. B.Suresh Kumar</h3>
@@ -1334,7 +1334,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp') ?>" alt="Dr. Malathi Chakravarthy"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Malathi Chakravarthy</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1344,7 +1344,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.webp" alt="Dr. R. SriLekhya"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.webp') ?>" alt="Dr. R. SriLekhya"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. R. SriLekhya</h3>
               <div class="index_fifth_role">Specialist</div>
@@ -1354,7 +1354,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/divya.webp" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/divya.webp') ?>" alt="Team Area" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Divya</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1364,7 +1364,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/sravani.webp" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/sravani.webp') ?>" alt="Team Area" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. sravani</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1453,7 +1453,9 @@ include 'header.php';
                     }
                     echo "<h5 class='card-title my-3'>" . htmlspecialchars($title) . "</h5>";
                     // Display a short portion of the blog content
-                    echo "<p class='card-text'>" . substr($main_content, 0, 90) . "...</p>";
+                    $excerpt = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) $main_content), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+                    $excerpt = function_exists('mb_substr') ? mb_substr($excerpt, 0, 90, 'UTF-8') : substr($excerpt, 0, 90);
+                    echo "<p class='card-text' style='color:#ffffff !important;'>" . htmlspecialchars($excerpt, ENT_QUOTES, 'UTF-8') . "...</p>";
 
                     // Link to full blog post
                     echo "<a href='{$blog_url}' class='btn-style7 v6 wow fadeInUp animated'>Read more</a>";

@@ -17,7 +17,7 @@
     </div>
 </div> -->
 
-<img src="./assets/img/bg/services_1.webp" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/services_1.webp') ?>" alt="about" class="img-fluid">
 
 
 <!-- <img src="assets/img/bg/ptn_top.webp" alt=""> -->
@@ -339,12 +339,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_root_canal_service.webp" alt="Root Canal">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_root_canal_service.webp') ?>" alt="Root Canal">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/root-canal (1).webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/root-canal (1).webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="root-canal-treatment-in-rajahmundry.php">Root Canal</a></h3>
@@ -361,12 +361,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_wisdom_toothremoval_sservice.webp" alt="Wisdom Tooth Removal">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_wisdom_toothremoval_sservice.webp') ?>" alt="Wisdom Tooth Removal">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/wisdom-tooth.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/wisdom-tooth.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="wisdom-teeth-treatment-in-rajahmundry.php">Wisdom Tooth Removal</a></h3>
@@ -383,12 +383,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_image.webp" alt="Bad Breath Treatment">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/kroshnadentacure_bad_breath_treatment_image.webp') ?>" alt="Bad Breath Treatment">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/breath.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/breath.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="bad-breath-treatment-in-rajahmundry.php">Bad Breath Treatment</a></h3>
@@ -405,12 +405,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_gum_treatment_service.webp" alt="Gum Treatment">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_gum_treatment_service.webp') ?>" alt="Gum Treatment">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/dental-surgery.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/dental-surgery.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="gum-care-treatment-in-rajahmundry.php">Gum Treatment</a></h3>
@@ -427,12 +427,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_teethcleaning__service.webp" alt="Teeth Cleaning">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_teethcleaning__service.webp') ?>" alt="Teeth Cleaning">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/teeth.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/teeth.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="teeth-cleaning-treatment-in-rajahmundry.php">Teeth Cleaning</a></h3>
@@ -449,12 +449,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_Orthodontic_service.webp" alt="Orthodontic Treatment">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_service.webp') ?>" alt="Orthodontic Treatment">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/dentist.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/dentist.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="orthodontic-treatment-in-rajahmundry.php">Orthodontic Treatment</a></h3>
@@ -471,12 +471,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_crownand_bridges.webp" alt="Dental Crown and Bridge">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_crownand_bridges.webp') ?>" alt="Dental Crown and Bridge">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/bridge.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/bridge.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="dental-crown-bridge-treatment-in-rajahmundry.php">Dental Crown &amp; Bridge</a></h3>
@@ -493,12 +493,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_dental_Veneers_service.webp" alt="Dental Veneers">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_dental_Veneers_service.webp') ?>" alt="Dental Veneers">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/veener.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/veener.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="dental-veneers-treatment-in-rajahmundry.php">Dental Veneers</a></h3>
@@ -515,12 +515,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_smilemakeover_service.webp" alt="Smile Makeover">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_smilemakeover_service.webp') ?>" alt="Smile Makeover">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/smile.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/smile.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="smile-makeover-treatment-in-rajahmundry.php">Smile Makeover</a></h3>
@@ -537,12 +537,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/keishnadentacure_teeth_whitening_service.webp" alt="Teeth Whitening">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/keishnadentacure_teeth_whitening_service.webp') ?>" alt="Teeth Whitening">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/tooth-whitening.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/tooth-whitening.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="teeth-whitening-treatment-in-rajahmundry.php">Teeth Whitening</a></h3>
@@ -559,12 +559,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_invisible_aligners_services.webp" alt="Invisible Aligners">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_invisible_aligners_services.webp') ?>" alt="Invisible Aligners">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/invisligners.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/invisligners.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="invisalign-aligners-treatment-in-rajahmundry.php">Invisible Aligners</a></h3>
@@ -581,12 +581,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_dental_implants_services.webp" alt="Dental Implants">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_dental_implants_services.webp') ?>" alt="Dental Implants">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/implant.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/implant.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="dental-implants-treatment-in-rajahmundry.php">Dental Implants</a></h3>
@@ -603,12 +603,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_dentures_treatment_services.webp" alt="Dentures">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_dentures_treatment_services.webp') ?>" alt="Dentures">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/denture.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/denture.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="dental-dentures-treatment-in-rajahmundry.php">Dentures</a></h3>
@@ -625,12 +625,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_Fluoride application strengthens _ service.webp" alt="Fluoride Application and Dental Sealant">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Fluoride application strengthens _ service.webp') ?>" alt="Fluoride Application and Dental Sealant">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/sealant.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/sealant.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php">Fluoride Application &amp; Dental Sealant</a></h3>
@@ -647,12 +647,12 @@
             <div class="col">
                 <article class="services_new_card h-100">
                     <div class="services_new_image">
-                        <img src="assets/img/about/krishnadentacure_fullmouthrestoration_service.webp" alt="Full Mouth Rehabilitation Treatment">
+                        <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_fullmouthrestoration_service.webp') ?>" alt="Full Mouth Rehabilitation Treatment">
                     </div>
 
                     <div class="services_new_body">
                         <div class="services_new_icon">
-                            <img src="assets/img/service img/dental.webp" alt="" aria-hidden="true">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/service-icons/cards/dental.webp') ?>" alt="" aria-hidden="true">
                         </div>
 
                         <h3><a href="full-mouth-rehabilitation-treatment-in-rajahmundry.php">Full Mouth Rehabilitation Treatment</a></h3>

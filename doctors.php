@@ -5,7 +5,7 @@ include 'header.php';
 
 
 
-<img src="./assets/img/bg/docote_1.webp" alt="about" class="img-fluid" width="1700" height="500">
+<img src="<?= clinicAssetUrl('./assets/img/bg/docote_1.webp') ?>" alt="about" class="img-fluid" width="1700" height="500">
 
 
 
@@ -129,7 +129,7 @@ include 'header.php';
           <div class="doctor_second_image_frame">
             <div class="doctor_second_image_inner">
               <img
-                src="assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp"
+                src="<?= clinicAssetUrl('assets/img/sized/doctors/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>"
                 alt="Dr. B. Suresh Kumar"
                 class="img-fluid doctor_second_image"
               >
@@ -407,7 +407,7 @@ include 'header.php';
       <div class="index_fifth_doctors">
         <div class="index_fifth_cards">
           <article class="index_fifth_card">
-            <img src="assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp" alt="About Image" class="img-fluid">
+            <img src="<?= clinicAssetUrl('assets/img/sized/team/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="About Image" class="img-fluid">
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
               <h3>Dr. B.Suresh Kumar</h3>
@@ -418,7 +418,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp') ?>" alt="Dr. Malathi Chakravarthy"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Malathi Chakravarthy</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -428,7 +428,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.webp" alt="Dr. R. SriLekhya"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/Dr-R-SriLekhya_krishnadentacure__doctor.webp') ?>" alt="Dr. R. SriLekhya"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. R. SriLekhya</h3>
               <div class="index_fifth_role">Specialist</div>
@@ -438,7 +438,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/divya.webp" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/divya.webp') ?>" alt="Team Area" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Divya</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -448,7 +448,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/sravani.webp" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/sravani.webp') ?>" alt="Team Area" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. sravani</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -474,7 +474,7 @@ include 'header.php';
 
 
 
-<img src="assets/img/about/krishnadental_team.webp" class="img-fluid w-100 d-block" alt="">
+<img src="<?= clinicAssetUrl('assets/img/about/krishnadental_team.webp') ?>" class="img-fluid w-100 d-block" alt="">
 
 
 

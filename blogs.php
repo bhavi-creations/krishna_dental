@@ -154,7 +154,7 @@ $result = $stmt->get_result();
 
               // ✅ Image path
               $image_path = !empty($row['main_image'])
-                ? "admin/uploads/photos/" . htmlspecialchars($row['main_image'])
+                ? clinicBlogImageUrl($row['main_image'])
                 : "default_image.png";
 
               // ✅ SEO URL (slug)

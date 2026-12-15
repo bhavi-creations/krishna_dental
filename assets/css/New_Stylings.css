@@ -17620,9 +17620,10 @@
   .about_fourth_section .about_fourth_feature_card {
     position: relative;
     min-height: 116px;
+    height: 100%;
     margin: 0 !important;
-    padding: 15px 20px;
-    gap: 18px;
+    padding: 14px 15px;
+    gap: 12px;
     border: 1.6px solid rgba(108, 236, 255, 0.96);
     border-radius: 20px;
     background:
@@ -17659,11 +17660,11 @@
   }
 
   .about_fourth_section .about_fourth_feature_icon {
+    --feature-icon-size: clamp(42px, 4.25vw, 52px);
     position: relative;
-    flex: 0 0 72px;
-    width: 72px;
-    height: 72px;
-    min-width: 72px;
+    flex: 0 0 var(--feature-icon-size);
+    width: var(--feature-icon-size);
+    height: var(--feature-icon-size);
     margin: 0 !important;
     display: inline-flex;
     align-items: center;
@@ -17690,17 +17691,22 @@
 
   .about_fourth_section .about_fourth_feature_icon i {
     color: #6df0ff !important;
-    font-size: 31px !important;
+    font-size: clamp(19px, 1.8vw, 22px);
     line-height: 1;
     text-shadow: 0 0 10px rgba(85, 231, 255, 0.38);
+  }
+
+  .about_fourth_section .about_fourth_feature_card .media-body {
+    min-width: 0;
   }
 
   .about_fourth_section .about_fourth_feature_card h3 {
     margin: 0 !important;
     color: #ffffff !important;
-    font-size: 20px;
-    line-height: 1.26;
+    font-size: clamp(15px, 1.34vw, 16px);
+    line-height: 1.3;
     font-weight: 700;
+    overflow-wrap: anywhere;
   }
 
   /* ==========================================================
@@ -18210,22 +18216,6 @@
     .about_fourth_section .about_fourth_feature_card {
       min-height: 102px;
       padding: 13px 15px;
-      gap: 14px;
-    }
-
-    .about_fourth_section .about_fourth_feature_icon {
-      flex-basis: 60px;
-      width: 60px;
-      height: 60px;
-      min-width: 60px;
-    }
-
-    .about_fourth_section .about_fourth_feature_icon i {
-      font-size: 26px !important;
-    }
-
-    .about_fourth_section .about_fourth_feature_card h3 {
-      font-size: 18px;
     }
 
     .about_fourth_section .about_fourth_team_image {
@@ -18376,21 +18366,6 @@
       min-height: 92px;
       border-radius: 16px;
       padding: 12px 14px;
-    }
-
-    .about_fourth_section .about_fourth_feature_icon {
-      flex-basis: 54px;
-      width: 54px;
-      height: 54px;
-      min-width: 54px;
-    }
-
-    .about_fourth_section .about_fourth_feature_icon i {
-      font-size: 24px !important;
-    }
-
-    .about_fourth_section .about_fourth_feature_card h3 {
-      font-size: 16px;
     }
 
     .about_fourth_section .about_fourth_image_frame {

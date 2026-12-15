@@ -139,7 +139,7 @@
 
         <div class="col-xl-3 col-lg-3 col-md-6 col-12 footer_brand_col">
           <div class="footer_logo_wrap">
-            <img src="assets/img/logo/krishna_new_logo-removebg-preview.webp" alt="Krishna Denta Cure logo">
+            <img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo-removebg-preview.webp') ?>" alt="Krishna Denta Cure logo">
           </div>
 
           <div class="footer_brand_tag">

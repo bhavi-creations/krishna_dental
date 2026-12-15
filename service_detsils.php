@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/assets/asset_url.php';
+clinicRefreshPageCache();
 
 // Database connection
 include './db.connection/db_connection.php';
@@ -97,28 +98,28 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
     <!-- libraries CSS -->
     <!-- <link rel="stylesheet" href="assets2/icon/flaticon_digicom.css"> -->
-    <link rel="stylesheet" href="assets2/icon/flaticon_err.css">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/icon/flaticon_err.css') ?>">
     <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/bootstrap/bootstrap.min.css') ?>">
-    <link rel="stylesheet" href="assets2/vendor/splide/splide.min.css">
-    <link rel="stylesheet" href="assets2/vendor/swiper/swiper-bundle.min.css">
-    <link rel="stylesheet" href="assets2/vendor/animate-wow/animate.min.css">
-    <link rel="stylesheet" href="assets2/vendor/slim-select/slimselect.css">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/splide/splide.min.css') ?>">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/swiper/swiper-bundle.min.css') ?>">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/animate-wow/animate.min.css') ?>">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/slim-select/slimselect.css') ?>">
 
     <!-- custom CSS -->
-    <link rel="stylesheet" href="assets2/css/style.css">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/css/style.css') ?>">
 
 
 
 
 
-    <link rel="shortcut icon" href="assets/img/logo/krishnadentacure_logo_orginal.webp" type="image/webp">
-    <link rel="icon" href="assets/img/logo/krishnadentacure_logo_orginal.webp" type="image/webp">
+    <link rel="shortcut icon" href="<?= clinicAssetUrl('assets/img/sized/logos/krishnadentacure_logo_orginal.webp') ?>" type="image/webp">
+    <link rel="icon" href="<?= clinicAssetUrl('assets/img/sized/logos/krishnadentacure_logo_orginal.webp') ?>" type="image/webp">
 </head>
 
 <body>
     <div class="preloader" id="preloader">
         <!-- <div class="loader"></div> -->
-        <img src="assets/img/logo/krishnadentacure_logo.webp" class="img-fluid" alt="">
+        <img src="<?= clinicAssetUrl('assets/img/sized/logos/krishnadentacure_logo.webp') ?>" class="img-fluid" alt="">
     </div>
 
     <!-- SIDEBAR SECTION START -->
@@ -127,7 +128,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
         <div class="ul-sidebar-header">
             <div class="ul-sidebar-header-logo">
                 <a href="index.html">
-                    <img src="assets/img/logo/krishna_new_logo.webp" alt="logo" class="logo">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" alt="logo" class="logo">
                 </a>
             </div>
             <!-- sidebar closer -->
@@ -206,7 +207,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 if (!empty($blogs)) {
                                     foreach (array_slice($blogs, 0, $left_count) as $row) {
                                         $image_path = !empty($row['main_image'])
-                                            ? "./admin/uploads/photos/{$row['main_image']}"
+                                            ? clinicBlogImageUrl($row['main_image'])
                                             : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
                                         echo "
               <a href='service_detsils.php?id={$row['id']}' class='blog-item d-flex align-items-center mb-3 text-decoration-none'>
@@ -232,7 +233,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                             $redirect_link = !empty($blog['logo_link']) ? htmlspecialchars($blog['logo_link']) : '#';
                             ?>
 
-                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a>
+                            <a href="https://krishnadentacureclinic.com/"> <img src="<?= clinicAssetUrl('./assets/img/sized/logos/krishna_new_logo.webp') ?>" alt="" class="img-fluid"></a>
 
 
                             <!-- Title -->
@@ -257,7 +258,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 if (!empty($blogs)) {
                                     foreach (array_slice($blogs, $left_count, $right_count) as $row) {
                                         $image_path = !empty($row['main_image'])
-                                            ? "./admin/uploads/photos/{$row['main_image']}"
+                                            ? clinicBlogImageUrl($row['main_image'])
                                             : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
                                         echo "
                         <a href='service_detsils.php?id={$row['id']}' class='more-blog-link blog-item d-flex align-items-center w-100 mb-3 text-decoration-none'>
@@ -294,7 +295,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                             $redirect_link = !empty($blog['logo_link']) ? htmlspecialchars($blog['logo_link']) : '#';
                             ?>
 
-                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a>
+                            <a href="https://krishnadentacureclinic.com/"> <img src="<?= clinicAssetUrl('./assets/img/sized/logos/krishna_new_logo.webp') ?>" alt="" class="img-fluid"></a>
 
 
                             <!-- Title -->
@@ -318,7 +319,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 if (!empty($blogs)) {
                                     foreach (array_slice($blogs, 0, $left_count) as $row) {
                                         $image_path = !empty($row['main_image'])
-                                            ? "./admin/uploads/photos/{$row['main_image']}"
+                                            ? clinicBlogImageUrl($row['main_image'])
                                             : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
                                         echo "
               <a href='service_detsils.php?id={$row['id']}' class='blog-item d-flex align-items-center mb-3 text-decoration-none'>
@@ -349,7 +350,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 if (!empty($blogs)) {
                                     foreach (array_slice($blogs, $left_count, $right_count) as $row) {
                                         $image_path = !empty($row['main_image'])
-                                            ? "./admin/uploads/photos/{$row['main_image']}"
+                                            ? clinicBlogImageUrl($row['main_image'])
                                             : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
                                         echo "
                         <a href='service_detsils.php?id={$row['id']}' class='more-blog-link blog-item d-flex align-items-center w-100 mb-3 text-decoration-none'>
@@ -378,7 +379,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                     <div class="col-lg-2 col-md-2 blogs_side_branding">
 
-                        <img src="./assets/img/service_side_image1.webp" alt="" class="img-fluid">
+                        <img src="<?= clinicAssetUrl('./assets/img/service_side_image1.webp') ?>" alt="" class="img-fluid">
 
 
 
@@ -463,7 +464,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                                         <?php if (!empty($blog['main_image'])): ?>
                                             <div class="col-12 col-md-6 mb-3 text-center d-flex">
-                                                <img src="./admin/uploads/photos/<?php echo htmlspecialchars($blog['main_image']); ?>"
+                                                <img src="<?= clinicBlogImageUrl($blog['main_image']) ?>"
                                                     alt="Main Image"
                                                     class="img-fluid rounded shadow-sm w-100"
                                                     style="max-height: 300px; object-fit: cover;">
@@ -532,7 +533,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                                 if (!empty($blog['section1_image']) && file_exists($section1_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:500px; height:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section1_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section1_image']) ?>"
                                             alt="Section 1 Image"
                                             style="width:100%; height:100%; object-fit:cover;">
                                     </div>
@@ -554,7 +555,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                                 if (!empty($blog['section2_image']) && file_exists($section2_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:500px; height:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section2_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section2_image']) ?>"
                                             alt="Section 2 Image"
                                             style="width:100%; height:100%; object-fit:cover;">
                                     </div>
@@ -573,7 +574,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                                 if (!empty($blog['section3_image']) && file_exists($section3_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:500px; height:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section3_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section3_image']) ?>"
                                             alt="Section 3 Image"
                                             style="width:100%; height:100%; object-fit:cover;">
                                     </div>
@@ -969,7 +970,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                     <div class="col-lg-2 col-md-2">
 
 
-                        <img src="./assets/img/service_side_image2.webp" alt="" class="img-fluid">
+                        <img src="<?= clinicAssetUrl('./assets/img/service_side_image2.webp') ?>" alt="" class="img-fluid">
 
 
                         <div class="card aligner-card" style="display:flex; justify-content:center; align-items:center; flex-direction:column; padding:8px 5px 5px 0px; border-radius:12px; background:linear-gradient(135deg, #f1f5ff, #ffffff); box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
@@ -982,7 +983,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
 
                             <a href="https://krishnadentacureclinic.com/" class="shake-link">
-                                <img src="./assets/img/logo/krishna_new_logo.webp"
+                                <img src="<?= clinicAssetUrl('./assets/img/sized/logos/krishna_new_logo.webp') ?>"
                                     alt="Vision Dental"
                                     class="img-fluid shake-img">
                             </a>
@@ -1026,7 +1027,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                             <!-- Logo -->
 
-                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a>
+                            <a href="https://krishnadentacureclinic.com/"> <img src="<?= clinicAssetUrl('./assets/img/sized/logos/krishna_new_logo.webp') ?>" alt="" class="img-fluid"></a>
 
 
 
@@ -1067,7 +1068,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 if (!empty($blogs)) {
                                     foreach (array_slice($blogs, 0, $left_count) as $row) {
                                         $image_path = !empty($row['main_image'])
-                                            ? "./admin/uploads/photos/{$row['main_image']}"
+                                            ? clinicBlogImageUrl($row['main_image'])
                                             : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
                                         echo "
                                     <a href='service_detsils.php?id={$row['id']}' class='blog-item d-flex align-items-center mb-3 text-decoration-none'>
@@ -1090,7 +1091,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                     <div class=" col-md-6 blogs_side_branding ">
 
-                        <img src="./assets/img/service_side_image1.webp" alt="" class="img-fluid">
+                        <img src="<?= clinicAssetUrl('./assets/img/service_side_image1.webp') ?>" alt="" class="img-fluid">
 
 
 
@@ -1188,7 +1189,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                                         <?php if (!empty($blog['main_image'])): ?>
                                             <div class="col-12 col-md-6 mb-3 text-center d-flex">
-                                                <img src="./admin/uploads/photos/<?php echo htmlspecialchars($blog['main_image']); ?>"
+                                                <img src="<?= clinicBlogImageUrl($blog['main_image']) ?>"
                                                     alt="Main Image"
                                                     class="img-fluid rounded shadow-sm w-100"
                                                     style="max-height: 300px; object-fit: cover;">
@@ -1246,7 +1247,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 $section1_image_path = './admin/uploads/photos/' . $blog['section1_image'];
                                 if (!empty($blog['section1_image']) && file_exists($section1_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:100%; max-width:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section1_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section1_image']) ?>"
                                             alt="Section 1 Image"
                                             style="width:100%; height:auto; object-fit:cover;">
                                     </div>
@@ -1268,7 +1269,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 $section2_image_path = './admin/uploads/photos/' . $blog['section2_image'];
                                 if (!empty($blog['section2_image']) && file_exists($section2_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:100%; max-width:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section2_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section2_image']) ?>"
                                             alt="Section 2 Image"
                                             style="width:100%; height:auto; object-fit:cover;">
                                     </div>
@@ -1287,7 +1288,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 $section3_image_path = './admin/uploads/photos/' . $blog['section3_image'];
                                 if (!empty($blog['section3_image']) && file_exists($section3_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:100%; max-width:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section3_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section3_image']) ?>"
                                             alt="Section 3 Image"
                                             style="width:100%; height:auto; object-fit:cover;">
                                     </div>
@@ -1684,7 +1685,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                     <div class=" col-md-6  blogs_side_branding">
 
 
-                        <img src="./assets/img/service_side_image2.webp" alt="" class="img-fluid">
+                        <img src="<?= clinicAssetUrl('./assets/img/service_side_image2.webp') ?>" alt="" class="img-fluid">
 
 
                         <div class="card aligner-card" style="display:flex; justify-content:center; align-items:center; flex-direction:column; padding:8px 5px 5px 0px; border-radius:12px; background:linear-gradient(135deg, #f1f5ff, #ffffff); box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
@@ -1694,7 +1695,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                             <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a> -->
 
                             <a href="https://krishnadentacureclinic.com/" class="shake-link">
-                                <img src="./assets/img/logo/krishna_new_logo.webp"
+                                <img src="<?= clinicAssetUrl('./assets/img/sized/logos/krishna_new_logo.webp') ?>"
                                     alt="Vision Dental"
                                     class="img-fluid shake-img">
                             </a>
@@ -1727,7 +1728,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 if (!empty($blogs)) {
                                     foreach (array_slice($blogs, $left_count, $right_count) as $row) {
                                         $image_path = !empty($row['main_image'])
-                                            ? "./admin/uploads/photos/{$row['main_image']}"
+                                            ? clinicBlogImageUrl($row['main_image'])
                                             : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
                                         echo "
                         <a href='service_detsils.php?id={$row['id']}' class='more-blog-link blog-item d-flex align-items-center w-100 mb-3 text-decoration-none'>
@@ -1815,7 +1816,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                                         <?php if (!empty($blog['main_image'])): ?>
                                             <div class="col-12 col-md-6 mb-3 text-center d-flex">
-                                                <img src="./admin/uploads/photos/<?php echo htmlspecialchars($blog['main_image']); ?>"
+                                                <img src="<?= clinicBlogImageUrl($blog['main_image']) ?>"
                                                     alt="Main Image"
                                                     class="img-fluid rounded shadow-sm w-100"
                                                     style="max-height: 300px; object-fit: cover;">
@@ -1873,7 +1874,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 $section1_image_path = './admin/uploads/photos/' . $blog['section1_image'];
                                 if (!empty($blog['section1_image']) && file_exists($section1_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:100%; max-width:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section1_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section1_image']) ?>"
                                             alt="Section 1 Image"
                                             style="width:100%; height:auto; object-fit:cover;">
                                     </div>
@@ -1895,7 +1896,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 $section2_image_path = './admin/uploads/photos/' . $blog['section2_image'];
                                 if (!empty($blog['section2_image']) && file_exists($section2_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:100%; max-width:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section2_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section2_image']) ?>"
                                             alt="Section 2 Image"
                                             style="width:100%; height:auto; object-fit:cover;">
                                     </div>
@@ -1914,7 +1915,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 $section3_image_path = './admin/uploads/photos/' . $blog['section3_image'];
                                 if (!empty($blog['section3_image']) && file_exists($section3_image_path)): ?>
                                     <div style="display:flex; justify-content:center; align-items:center; width:100%; max-width:500px; margin:auto; overflow:hidden; border:1px solid #ddd; border-radius:8px;">
-                                        <img src="<?php echo htmlspecialchars($section3_image_path); ?>"
+                                        <img src="<?= clinicBlogImageUrl($blog['section3_image']) ?>"
                                             alt="Section 3 Image"
                                             style="width:100%; height:auto; object-fit:cover;">
                                     </div>
@@ -2317,7 +2318,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                     <div class=" col-md-6 blogs_side_branding ">
 
-                        <img src="./assets/img/service_side_image1.webp" alt="" class="img-fluid">
+                        <img src="<?= clinicAssetUrl('./assets/img/service_side_image1.webp') ?>" alt="" class="img-fluid">
 
 
 
@@ -2347,7 +2348,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                     <div class=" col-md-6  blogs_side_branding">
 
 
-                        <img src="./assets/img/service_side_image2.webp" alt="" class="img-fluid">
+                        <img src="<?= clinicAssetUrl('./assets/img/service_side_image2.webp') ?>" alt="" class="img-fluid">
 
 
                         <div class="card aligner-card" style="display:flex; justify-content:center; align-items:center; flex-direction:column; padding:8px 5px 5px 0px; border-radius:12px; background:linear-gradient(135deg, #f1f5ff, #ffffff); box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
@@ -2357,7 +2358,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                             <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a> -->
 
                             <a href="https://krishnadentacureclinic.com/" class="shake-link">
-                                <img src="./assets/img/logo/krishna_new_logo.webp"
+                                <img src="<?= clinicAssetUrl('./assets/img/sized/logos/krishna_new_logo.webp') ?>"
                                     alt="Vision Dental"
                                     class="img-fluid shake-img">
                             </a>
@@ -2390,20 +2391,20 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
 
     <!-- libraries JS -->
-    <script src="assets2/vendor/bootstrap/bootstrap.bundle.min.js"></script>
-    <script src="assets2/vendor/splide/splide.min.js"></script>
-    <script src="assets2/vendor/splide/splide-extension-auto-scroll.min.js"></script>
-    <script src="assets2/vendor/swiper/swiper-bundle.min.js"></script>
-    <script src="assets2/vendor/animate-wow/wow.min.js"></script>
-    <script src="assets2/vendor/fslightbox/fslightbox.js"></script>
-    <script src="assets2/vendor/slim-select/slimselect.min.js"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/bootstrap/bootstrap.bundle.min.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/splide/splide.min.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/splide/splide-extension-auto-scroll.min.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/swiper/swiper-bundle.min.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/animate-wow/wow.min.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/fslightbox/fslightbox.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/vendor/slim-select/slimselect.min.js') ?>"></script>
 
 
     <!-- custom JS -->
-    <script src="assets2/js/main.js"></script>
-    <script src="assets2/js/tab.js"></script>
-    <script src="assets2/js/accordion.js"></script>
-    <script src="assets2/js/progressbar.js"></script>
+    <script src="<?= clinicAssetUrl('assets2/js/main.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/js/tab.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/js/accordion.js') ?>"></script>
+    <script src="<?= clinicAssetUrl('assets2/js/progressbar.js') ?>"></script>
 
     <script>
         /**
