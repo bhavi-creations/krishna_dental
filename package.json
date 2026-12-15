@@ -1,0 +1,12 @@
+{
+  "name": "krishna-dental-assets",
+  "private": true,
+  "scripts": {
+    "build:home-css": "node scripts/build-css.cjs",
+    "build:css": "node scripts/build-css.cjs --shared"
+  },
+  "devDependencies": {
+    "clean-css": "5.3.3",
+    "purgecss": "9.1.0"
+  }
+}

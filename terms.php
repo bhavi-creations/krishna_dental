@@ -1,7 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+$usesScrollAnimations = true;
+include 'header.php';
+?>
 
 <!-- <div class="breadcumb-wrapper ">
-    <div class="parallax" data-parallax-image="assets/img/about/service_cover.png"></div>
+    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_service_cover.webp"></div>
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
@@ -20,7 +23,7 @@
 
 
 <div class="breadcumb-wrapper ">
-    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_contact_slider.png"></div>
+    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_contact_slider.webp"></div>
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
@@ -54,7 +57,7 @@
             </div>
 
             <div class="col-12  col-lg-5   order-0  order-lg-1">
-                <img src="assets/img/about/root_canal_sm.png" alt="Service Image" class=" my-2 img-fluid ">
+                <img src="assets/img/about/root_canal_sm.webp" alt="Service Image" class=" my-2 img-fluid ">
             </div>
 
 
@@ -63,7 +66,7 @@
         <div class="col-12">
             <div class="service-content mb-30">
                 <div class="vs-surface wow" data-wow-delay="0.3s">
-                    <img src="assets/img/about/root_canal_lg.png" alt="Service Image" class="img-fluid my-5">
+                    <img src="assets/img/about/root_canal_lg.webp" alt="Service Image" class="img-fluid my-5">
                 </div>
 
                 <p>Monotonectally foster alternative technology vis-a-vis multifunctional leadership. Compellingly orchestrate standards compliant schemas for highly efficient interfaces. Uniquely impact orthogonal customer service whereas standards compliant services. Professionally communicate performance based niche markets without performance based information. Objectively plagiarize prospective networks via ubiquitous web-readiness. Credibly monetize process-centric synergy with intuitive strategic theme areas. Professionally provide access to optimal portals without dynamic supply chains. Enthusiastically re-engineer equity invested imperatives without leveraged alignments. Monotonectally scale parallel methods of empowerment rather than wireless sources. Competently scale robust relationships without maintainable synergy. Completely enhance best-of-breed models for ubiquitous applications. Quickly underwhelm bricks-and-clicks bandwidth with resource maximizing e-services. Appropriately incentivize out-of-the-box relationships after customized users. Continually productivate real-time testing procedures and backward-compatible scenarios. Holisticly predominate enabled ideas whereas future-proof content.</p>

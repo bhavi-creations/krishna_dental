@@ -77,8 +77,6 @@ $count_stmt->close();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($title) ?></title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         .fullblogs_section {
             padding-bottom: 30px;
@@ -566,7 +564,7 @@ $count_stmt->close();
                     $latest_sql = "SELECT id, title, slug, main_image FROM blogs ORDER BY created_at DESC LIMIT 10";
                     $latest_res = $conn->query($latest_sql);
                     while ($row = $latest_res->fetch_assoc()):
-                        $img = !empty($row['main_image']) ? "./admin/uploads/photos/" . $row['main_image'] : "placeholder.jpg";
+                        $img = !empty($row['main_image']) ? "./admin/uploads/photos/" . $row['main_image'] : "./assets/img/logo/krishna_new_logo.webp";
                         $link = !empty($row['slug']) ? (preg_match('/^[a-zA-Z0-9_-]+$/D', $row['slug']) ? './' : 'fullblog.php?slug=') . rawurlencode($row['slug']) : 'fullblog.php?id=' . (int) $row['id'];
                     ?>
                         <div class="swiper-slide">
@@ -637,7 +635,6 @@ $count_stmt->close();
     </section> -->
     <?php include 'footer.php'; ?>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
         // Language Logic
         const enBtn = document.getElementById("english-btn");
@@ -689,32 +686,6 @@ $count_stmt->close();
         likeBtn.onclick = () => castVote('like');
         dislikeBtn.onclick = () => castVote('dislike');
 
-        // Swiper
-        new Swiper(".blog-swiper", {
-            slidesPerView: 1,
-            spaceBetween: 20,
-            loop: true,
-            autoplay: {
-                delay: 3000,
-                disableOnInteraction: false
-            },
-            pagination: {
-                el: ".blog-swiper-pagination",
-                clickable: true
-            },
-            navigation: {
-                nextEl: ".blog-swiper-button-next",
-                prevEl: ".blog-swiper-button-prev"
-            },
-            breakpoints: {
-                768: {
-                    slidesPerView: 2
-                },
-                1024: {
-                    slidesPerView: 3
-                }
-            }
-        });
     </script>
 </body>
 

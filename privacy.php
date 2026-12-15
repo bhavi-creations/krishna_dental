@@ -1,7 +1,7 @@
 <?php include 'header.php'; ?>
 
 <!-- <div class="breadcumb-wrapper ">
-    <div class="parallax" data-parallax-image="assets/img/about/service_cover.png"></div>
+    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_service_cover.webp"></div>
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
@@ -19,7 +19,7 @@
 
 
 <div class="breadcumb-wrapper ">
-    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_contact_slider.png"></div>
+    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_contact_slider.webp"></div>
 
     <div class="container z-index-common">
         <div class="breadcumb-content">

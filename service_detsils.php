@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/assets/asset_url.php';
+
 // Database connection
 include './db.connection/db_connection.php';
 
@@ -96,7 +98,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
     <!-- libraries CSS -->
     <!-- <link rel="stylesheet" href="assets2/icon/flaticon_digicom.css"> -->
     <link rel="stylesheet" href="assets2/icon/flaticon_err.css">
-    <link rel="stylesheet" href="assets2/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/bootstrap/bootstrap.min.css') ?>">
     <link rel="stylesheet" href="assets2/vendor/splide/splide.min.css">
     <link rel="stylesheet" href="assets2/vendor/swiper/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets2/vendor/animate-wow/animate.min.css">
@@ -109,14 +111,14 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
 
 
-    <link rel="shortcut icon" href="assets/img/logo/krishnadentacure_logo_orginal.png" type="image/x-icon">
-    <link rel="icon" href="assets/img/logo/krishnadentacure_logo_orginal.png" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/img/logo/krishnadentacure_logo_orginal.webp" type="image/webp">
+    <link rel="icon" href="assets/img/logo/krishnadentacure_logo_orginal.webp" type="image/webp">
 </head>
 
 <body>
     <div class="preloader" id="preloader">
         <!-- <div class="loader"></div> -->
-        <img src="assets/img/logo/krishnadentacure_logo.png" class="img-fluid" alt="">
+        <img src="assets/img/logo/krishnadentacure_logo.webp" class="img-fluid" alt="">
     </div>
 
     <!-- SIDEBAR SECTION START -->
@@ -125,7 +127,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
         <div class="ul-sidebar-header">
             <div class="ul-sidebar-header-logo">
                 <a href="index.html">
-                    <img src="assets2/img/logo.svg" alt="logo" class="logo">
+                    <img src="assets/img/logo/krishna_new_logo.webp" alt="logo" class="logo">
                 </a>
             </div>
             <!-- sidebar closer -->
@@ -230,7 +232,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                             $redirect_link = !empty($blog['logo_link']) ? htmlspecialchars($blog['logo_link']) : '#';
                             ?>
 
-                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.png" alt="" class="img-fluid"></a>
+                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a>
 
 
                             <!-- Title -->
@@ -292,7 +294,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                             $redirect_link = !empty($blog['logo_link']) ? htmlspecialchars($blog['logo_link']) : '#';
                             ?>
 
-                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.png" alt="" class="img-fluid"></a>
+                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a>
 
 
                             <!-- Title -->
@@ -376,7 +378,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                     <div class="col-lg-2 col-md-2 blogs_side_branding">
 
-                        <img src="./assets/img/service_side_image1.png" alt="" class="img-fluid">
+                        <img src="./assets/img/service_side_image1.webp" alt="" class="img-fluid">
 
 
 
@@ -967,20 +969,20 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                     <div class="col-lg-2 col-md-2">
 
 
-                        <img src="./assets/img/service_side_image2.png" alt="" class="img-fluid">
+                        <img src="./assets/img/service_side_image2.webp" alt="" class="img-fluid">
 
 
                         <div class="card aligner-card" style="display:flex; justify-content:center; align-items:center; flex-direction:column; padding:8px 5px 5px 0px; border-radius:12px; background:linear-gradient(135deg, #f1f5ff, #ffffff); box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
 
 
 
-                            <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.png" alt="" class="img-fluid"></a> -->
+                            <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a> -->
 
 
 
 
                             <a href="https://krishnadentacureclinic.com/" class="shake-link">
-                                <img src="./assets/img/logo/krishna_new_logo.png"
+                                <img src="./assets/img/logo/krishna_new_logo.webp"
                                     alt="Vision Dental"
                                     class="img-fluid shake-img">
                             </a>
@@ -1024,7 +1026,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                             <!-- Logo -->
 
-                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.png" alt="" class="img-fluid"></a>
+                            <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a>
 
 
 
@@ -1037,7 +1039,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                                 </a>
                             <?php else: ?>
                                 <a href="<?php echo $redirect_link; ?>" target="_blank">
-                                    <img src="assets/img/default-logo.png"
+                                    <img src="assets/img/logo/krishna_new_logo.webp"
                                         class="img-fluid mb-3"
                                         alt="Default Logo"
                                         style="max-height:150px; width:auto;">
@@ -1088,7 +1090,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                     <div class=" col-md-6 blogs_side_branding ">
 
-                        <img src="./assets/img/service_side_image1.png" alt="" class="img-fluid">
+                        <img src="./assets/img/service_side_image1.webp" alt="" class="img-fluid">
 
 
 
@@ -1682,17 +1684,17 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                     <div class=" col-md-6  blogs_side_branding">
 
 
-                        <img src="./assets/img/service_side_image2.png" alt="" class="img-fluid">
+                        <img src="./assets/img/service_side_image2.webp" alt="" class="img-fluid">
 
 
                         <div class="card aligner-card" style="display:flex; justify-content:center; align-items:center; flex-direction:column; padding:8px 5px 5px 0px; border-radius:12px; background:linear-gradient(135deg, #f1f5ff, #ffffff); box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
 
 
 
-                            <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.png" alt="" class="img-fluid"></a> -->
+                            <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a> -->
 
                             <a href="https://krishnadentacureclinic.com/" class="shake-link">
-                                <img src="./assets/img/logo/krishna_new_logo.png"
+                                <img src="./assets/img/logo/krishna_new_logo.webp"
                                     alt="Vision Dental"
                                     class="img-fluid shake-img">
                             </a>
@@ -2315,7 +2317,7 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
 
                     <div class=" col-md-6 blogs_side_branding ">
 
-                        <img src="./assets/img/service_side_image1.png" alt="" class="img-fluid">
+                        <img src="./assets/img/service_side_image1.webp" alt="" class="img-fluid">
 
 
 
@@ -2345,17 +2347,17 @@ function displaySectionImage($imagePath, $alt = 'Section Image')
                     <div class=" col-md-6  blogs_side_branding">
 
 
-                        <img src="./assets/img/service_side_image2.png" alt="" class="img-fluid">
+                        <img src="./assets/img/service_side_image2.webp" alt="" class="img-fluid">
 
 
                         <div class="card aligner-card" style="display:flex; justify-content:center; align-items:center; flex-direction:column; padding:8px 5px 5px 0px; border-radius:12px; background:linear-gradient(135deg, #f1f5ff, #ffffff); box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
 
 
 
-                            <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.png" alt="" class="img-fluid"></a> -->
+                            <!-- <a href="https://krishnadentacureclinic.com/"> <img src="./assets/img/logo/krishna_new_logo.webp" alt="" class="img-fluid"></a> -->
 
                             <a href="https://krishnadentacureclinic.com/" class="shake-link">
-                                <img src="./assets/img/logo/krishna_new_logo.png"
+                                <img src="./assets/img/logo/krishna_new_logo.webp"
                                     alt="Vision Dental"
                                     class="img-fluid shake-img">
                             </a>

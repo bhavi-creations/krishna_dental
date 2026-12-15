@@ -1,6 +1,11 @@
-<?php include 'header.php'; ?>
+<?php
+$usesSlick = true;
+$usesScrollAnimations = true;
+$usesHomeStylesheet = true;
+include 'header.php';
+?>
 
-<!-- <section class="vs-hero-wrapper7 position-relative" data-bg-src="assets/img/bg/banner7-1.jpg">
+<!-- <section class="vs-hero-wrapper7 position-relative" data-bg-src="assets/img/bg/banner7-1.webp">
     <div class="banner-slider-v7">
         <div class="banner-slide-v7">
             <div class="container-style7">
@@ -9,12 +14,12 @@
                         <h1 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h1>
                         <div class="feature-content">
                             <div class="hero-feature-box one" data-animation-in="fadeInRight" data-delay-in="0.2">
-                                <div class="icon"><img src="assets/img/brand/banner7-2.svg" alt=""></div>
+                                <div class="icon"><img src="assets/img/brand/banner7-2.webp" alt=""></div>
                                 <h4 class="title-two">Regular Checkup</h4>
                                 <p>There are many variations of <br>passages of the way.</p>
                             </div>
                             <div class="hero-feature-box" data-animation-in="fadeInRight" data-delay-in="0.3">
-                                <div class="icon"><img src="assets/img/brand/banner7-3.svg" alt=""></div>
+                                <div class="icon"><img src="assets/img/brand/banner7-3.webp" alt=""></div>
                                 <h4 class="title-two">Always Available</h4>
                                 <p>There are many variations of <br>passages of the way.</p>
                             </div>
@@ -37,12 +42,12 @@
                         <h1 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h1>
                         <div class="feature-content">
                             <div class="hero-feature-box one" data-animation-in="fadeInRight" data-delay-in="0.2">
-                                <div class="icon"><img src="assets/img/brand/banner7-2.svg" alt=""></div>
+                                <div class="icon"><img src="assets/img/brand/banner7-2.webp" alt=""></div>
                                 <h4 class="title-two">Regular Checkup</h4>
                                 <p>There are many variations of <br>passages of the way.</p>
                             </div>
                             <div class="hero-feature-box" data-animation-in="fadeInRight" data-delay-in="0.3">
-                                <div class="icon"><img src="assets/img/brand/banner7-3.svg" alt=""></div>
+                                <div class="icon"><img src="assets/img/brand/banner7-3.webp" alt=""></div>
                                 <h4 class="title-two">Always Available</h4>
                                 <p>There are many variations of <br>passages of the way.</p>
                             </div>
@@ -65,12 +70,12 @@
                         <h1 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h1>
                         <div class="feature-content">
                             <div class="hero-feature-box one" data-animation-in="fadeInRight" data-delay-in="0.2">
-                                <div class="icon"><img src="assets/img/brand/banner7-2.svg" alt=""></div>
+                                <div class="icon"><img src="assets/img/brand/banner7-2.webp" alt=""></div>
                                 <h4 class="title-two">Regular Checkup</h4>
                                 <p>There are many variations of <br>passages of the way.</p>
                             </div>
                             <div class="hero-feature-box" data-animation-in="fadeInRight" data-delay-in="0.3">
-                                <div class="icon"><img src="assets/img/brand/banner7-3.svg" alt=""></div>
+                                <div class="icon"><img src="assets/img/brand/banner7-3.webp" alt=""></div>
                                 <h4 class="title-two">Always Available</h4>
                                 <p>There are many variations of <br>passages of the way.</p>
                             </div>
@@ -99,7 +104,7 @@
 
 
 <video autoplay muted loop playsinline class="banner-video">
-    <source src="assets/img/about/new_video.mp4" type="video/mp4">
+    <source src="assets/new_video.mp4" type="video/mp4">
     Your browser does not support the video tag.
 </video>
 
@@ -110,7 +115,7 @@
         <div class="row">
             <div class="col-lg-6 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
                 <div class="about-img-seven">
-                    <img src="assets/img/about/krishandentalcure_staff_and_hospital.png" alt="">
+                    <img src="assets/img/about/krishandentalcure_staff_and_hospital.webp" alt="">
                     <div class="about-exp-box top-animation">
                         <h2>27+</h2>
                         <span>Years Experience</span>
@@ -133,11 +138,11 @@
                     </div>
                     <div class="about-block-content seven">
                         <div class="about-block one">
-                            <div class="icon"><img src="assets/img/about/about7-1.svg" alt=""></div>
+                            <div class="icon"><img src="assets/img/about/about7-1.webp" alt=""></div>
                             <h4 class="title">Infection<br> Prevention</h4>
                         </div>
                         <div class="about-block">
-                            <div class="icon"><img src="assets/img/about/about7-2.svg" alt=""></div>
+                            <div class="icon"><img src="assets/img/about/about7-2.webp" alt=""></div>
                             <h4 class="title">Inpatient<br> Services</h4>
                         </div>
                     </div>
@@ -177,7 +182,7 @@
 
           <div class="index_second_image_card">
             <img
-              src="assets/img/about/krishandentalcure_staff_and_hospital.png"
+              src="assets/img/about/krishandentalcure_staff_and_hospital.webp"
               alt="Krishna Denta Cure clinic and team"
               class="img-fluid index_second_main_image"
             >
@@ -235,7 +240,7 @@
 
 
 
-<!-- <section class="specialist-section space" data-bg-src="assets/img/bg/specialist1-1.jpg">
+<!-- <section class="specialist-section space" data-bg-src="assets/img/bg/specialist1-1.webp">
     <div class="container-style7">
         <div class="title-area-three text-center light  wow fadeInUp" data-wow-delay="400ms">
 
@@ -245,8 +250,8 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_root_canal_home.png" alt="">
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <img src="assets/img/about/krishnadentacure_root_canal_home.webp" alt="">
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
 
                     </div>
                     <div class="specialist-content">
@@ -259,9 +264,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="500ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_wisdom_toothremoval_home.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_wisdom_toothremoval_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="wisdom-teeth-treatment-in-rajahmundry.php">Wisdom Tooth Removal</a></h6>
@@ -273,9 +278,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_home.png" alt="">
+                        <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="bad-breath-treatment-in-rajahmundry.php">Bad Breath Treatment</a></h6>
@@ -287,9 +292,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_gum_treatment.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_gum_treatment.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="gum-care-treatment-in-rajahmundry.php">Gum Treatment</a></h6>
@@ -301,9 +306,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_teethcleaning_home.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_teethcleaning_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="teeth-cleaning-treatment-in-rajahmundry.php">Teeth Cleaning </a></h6>
@@ -315,9 +320,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="500ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_dental_braces_treatment.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_dental_braces_treatment.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="orthodontic-treatment-in-rajahmundry.php">Orthodontic Treatment</a></h6>
@@ -329,9 +334,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_crown_and_bridges.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_crown_and_bridges.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="dental-crown-bridge-treatment-in-rajahmundry.php">Dental Crown & Bridge</a></h6>
@@ -343,9 +348,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_dental_veneers_treatment_home.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_dental_veneers_treatment_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="dental-veneers-treatment-in-rajahmundry.php">Dental Veneers</a></h6>
@@ -357,9 +362,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishandentacureSmile_Makeover_home.png" alt="">
+                        <img src="assets/img/about/krishandentacureSmile_Makeover_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="smile-makeover-treatment-in-rajahmundry.php"> Smile Makeover </a></h6>
@@ -371,9 +376,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/keishnadentacure_teeth_whitening_home.png" alt="">
+                        <img src="assets/img/about/keishnadentacure_teeth_whitening_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="teeth-whitening-treatment-in-rajahmundry.php">Teeth Whitening</a></h6>
@@ -388,9 +393,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_invisible_aligners_home.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_invisible_aligners_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="invisalign-aligners-treatment-in-rajahmundry.php"> Invisible Aligners </a></h6>
@@ -403,9 +408,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_dental_implants_home.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_dental_implants_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="dental-implants-treatment-in-rajahmundry.php"> Dental Implants </a></h6>
@@ -417,9 +422,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_dentures_treatment_homes.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_dentures_treatment_homes.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="dental-dentures-treatment-in-rajahmundry.php"> Dentures</a></h6>
@@ -431,9 +436,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_Fluoride application strengthens.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_Fluoride application strengthens.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php"> Fluoride Application & Dental Sealant</a></h6>
@@ -445,9 +450,9 @@
             <div class="col-lg-3 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="700ms">
                 <div class="specialist-card">
                     <div class="specialist-img">
-                        <img src="assets/img/about/krishnadentacure_fullmouthrestoration_home.png" alt="">
+                        <img src="assets/img/about/krishnadentacure_fullmouthrestoration_home.webp" alt="">
 
-                        <div class="icon-box"><img src="assets/img/about/circle_home.png" class="circle_img" alt=""></div>
+                        <div class="icon-box"><img src="assets/img/about/circle_home.webp" class="circle_img" alt=""></div>
                     </div>
                     <div class="specialist-content">
                         <h6 class="title"><a href="full-mouth-rehabilitation-treatment-in-rajahmundry.php"> Full Mouth Rehabilitation Treatment</a></h6>
@@ -485,10 +490,10 @@
       <div class="row g-0 index_third_cards">
       <div class="col-xl-3 col-md-6 col-12 mb-4 mb-xl-0 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/Root-canal-1.png" alt="Root canal illustration"></div>
+          <div class="index_third_card_visual"><img src="assets/img/about/Root-canal-1.webp" alt="Root canal illustration"></div>
           <div class="index_third_card_circle_icon">
-            <!-- <img src="assets/img/about/circle_home.png" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/root-canal (1).png" style="height:45px; width:33px;" alt="" aria-hidden="true">
+            <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
+            <img src="assets/img/service img/root-canal (1).webp" style="height:45px; width:33px;" alt="" aria-hidden="true">
 
           </div>
           <div class="index_third_card_body">
@@ -501,10 +506,10 @@
       </div>
       <div class="col-xl-3 col-md-6 col-12 mb-4 mb-xl-0 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/Wisdom-teeth-removal-1.png" alt="Wisdom tooth removal illustration"></div>
+          <div class="index_third_card_visual"><img src="assets/img/about/Wisdom-teeth-removal-1.webp" alt="Wisdom tooth removal illustration"></div>
           <div class="index_third_card_circle_icon">
-            <!-- <img src="assets/img/about/circle_home.png" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/wisdom-tooth.png" style="height:35px; width:40px;" alt="" aria-hidden="true">
+            <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
+            <img src="assets/img/service img/wisdom-tooth.webp" style="height:35px; width:40px;" alt="" aria-hidden="true">
 
           </div>
           <div class="index_third_card_body">
@@ -517,10 +522,10 @@
       </div>
       <div class="col-xl-3 col-md-6 col-12 mb-4 mb-md-0 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/kroshnadentacure_bad_breath_treatment_home.png" alt="Bad breath treatment illustration"></div>
+          <div class="index_third_card_visual"><img src="assets/img/about/kroshnadentacure_bad_breath_treatment_home.webp" alt="Bad breath treatment illustration"></div>
           <div class="index_third_card_circle_icon">
-            <!-- <img src="assets/img/about/circle_home.png" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/breath.png" style="height:45px; width:40px;" alt="" aria-hidden="true">
+            <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
+            <img src="assets/img/service img/breath.webp" style="height:45px; width:40px;" alt="" aria-hidden="true">
           </div>
           <div class="index_third_card_body">
             <h3>Bad Breath<br>Treatment</h3>
@@ -532,10 +537,10 @@
       </div>
       <div class="col-xl-3 col-md-6 col-12 index_third_slide">
         <article class="index_third_card">
-          <div class="index_third_card_visual"><img src="assets/img/about/Gun-treatment-1.png" alt="Gum treatment illustration"></div>
+          <div class="index_third_card_visual"><img src="assets/img/about/Gun-treatment-1.webp" alt="Gum treatment illustration"></div>
           <div class="index_third_card_circle_icon">
-            <!-- <img src="assets/img/about/circle_home.png" alt="" aria-hidden="true"> -->
-            <img src="assets/img/service img/dental-surgery.png" style="height:45px; width:40px;" alt="" aria-hidden="true">
+            <!-- <img src="assets/img/about/circle_home.webp" alt="" aria-hidden="true"> -->
+            <img src="assets/img/service img/dental-surgery.webp" style="height:45px; width:40px;" alt="" aria-hidden="true">
           </div>
           <div class="index_third_card_body">
             <h3>Gum Treatment</h3>
@@ -563,7 +568,7 @@
         <div class="row">
             <div class="col-lg-6 col-md-12 col-sm-12 wow fadeInUp need_center_part" data-wow-delay="400ms">
                 <div class="test-img7">
-                    <img src="assets/img/about/krishnadentacure_reviews.png" alt="">
+                    <img src="assets/img/about/krishnadentacure_reviews.webp" alt="">
 
                 </div>
             </div>
@@ -586,7 +591,7 @@
                             </p>
                             <div class="testi-auther">
                                 <div class="auther-img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_1.png" class="test_img" alt="">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_1.webp" class="test_img" alt="">
                                 </div>
                                 <h6 class="name">
                                     Jagu Sekhar</h6>
@@ -605,7 +610,7 @@
                             </p>
                             <div class="testi-auther">
                                 <div class="auther-img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_2.png" class="test_img" alt="">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_2.webp" class="test_img" alt="">
 
                                 </div>
                                 <h6 class="name"> Pulidandi Saikishore</h6>
@@ -625,7 +630,7 @@
                             </p>
                             <div class="testi-auther">
                                 <div class="auther-img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_3.png" class="test_img" alt="">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_3.webp" class="test_img" alt="">
 
                                 </div>
                                 <h6 class="name"> Prathyusha Vudatha</h6>
@@ -647,7 +652,7 @@
                             </p>
                             <div class="testi-auther">
                                 <div class="auther-img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_4.png" class="test_img" alt="">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_4.webp" class="test_img" alt="">
 
                                 </div>
                                 <h6 class="name"> sriram murthy mamidi</h6>
@@ -723,7 +728,7 @@
                 <div class="review_image_outer">
                     <div class="review_image_frame">
                         <div class="review_image_inner">
-                            <img src="assets/img/about/krishnadentacure_reviews.png" alt="Krishna Denta Cure Reviews" class="img-fluid">
+                            <img src="assets/img/about/krishnadentacure_reviews.webp" alt="Krishna Denta Cure Reviews" class="img-fluid">
                         </div>
 
                         <div class="review_small_badge">
@@ -776,7 +781,7 @@
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_1.png" class="test_img" alt="Jagu Sekhar">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_1.webp" class="test_img" alt="Jagu Sekhar">
                                 </div>
                                 <h6 class="name review_author_name">Jagu Sekhar</h6>
                             </div>
@@ -802,7 +807,7 @@
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_2.png" class="test_img" alt="Pulidandi Saikishore">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_2.webp" class="test_img" alt="Pulidandi Saikishore">
                                 </div>
                                 <h6 class="name review_author_name">Pulidandi Saikishore</h6>
                             </div>
@@ -827,7 +832,7 @@
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_3.png" class="test_img" alt="Prathyusha Vudatha">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_3.webp" class="test_img" alt="Prathyusha Vudatha">
                                 </div>
                                 <h6 class="name review_author_name">Prathyusha Vudatha</h6>
                             </div>
@@ -853,7 +858,7 @@
 
                             <div class="testi-auther review_author_box">
                                 <div class="auther-img review_author_img">
-                                    <img src="assets/img/about/krishnadentacure_testmonial_review_4.png" class="test_img" alt="Sriram Murthy Mamidi">
+                                    <img src="assets/img/about/krishnadentacure_testmonial_review_4.webp" class="test_img" alt="Sriram Murthy Mamidi">
                                 </div>
                                 <h6 class="name review_author_name">Sriram Murthy Mamidi</h6>
                             </div>
@@ -902,7 +907,7 @@
 ================================== -->
 
 <!-- why-choose-section -->
-<!-- <section class="why-choose-section7 space-top" data-bg-src="assets/img/bg/why-choose1-1.jpg">
+<!-- <section class="why-choose-section7 space-top" data-bg-src="assets/img/bg/why-choose1-1.webp">
     <div class="container-style7">
         <div class="row">
             <div class="col-lg-6 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
@@ -961,7 +966,7 @@
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="500ms">
                 <div class="choose-img">
-                    <img src="assets/img/about//krishnadentalcure_equipment_chair.png" alt="">
+                    <img src="assets/img/about/krishnadentalcure_equipment_chair.webp" alt="">
                 </div>
             </div>
         </div>
@@ -1011,7 +1016,7 @@
               <div class="col-sm-6 col-12">
                 <div class="index_fourth_feature">
                   <div class="index_fourth_feature_icon">
-                    <i class="fas fa-user-doctor" aria-hidden="true"></i>
+                    <i class="fas fa-user-md" aria-hidden="true"></i>
                   </div>
                   <h4>Specialised Doctors</h4>
                 </div>
@@ -1040,7 +1045,7 @@
 
         <div class="col-lg-6 col-12 index_fourth_visual_col">
           <div class="index_fourth_visual">
-            <img src="assets/img/about/krishnadentalcure_equipment_chair.png" alt="Modern dental treatment chair and equipment">
+            <img src="assets/img/about/krishnadentalcure_equipment_chair.webp" alt="Modern dental treatment chair and equipment">
           </div>
         </div>
       </div>
@@ -1048,7 +1053,7 @@
   </div>
 
   <div class="container-fluid index_fourth_cta_outer">
-    <div class="index_fourth_cta" data-bg-src="assets/img/bg/letter1-1.jpg">
+    <div class="index_fourth_cta" data-bg-src="assets/img/bg/letter1-1.webp">
       <span class="index_fourth_hex h1"></span>
       <span class="index_fourth_hex h2"></span>
       <span class="index_fourth_hex h3"></span>
@@ -1057,7 +1062,7 @@
         <div class="row align-items-center h-100">
           <div class="col-md-3 col-12">
             <div class="index_fourth_hospital">
-              <img src="assets/img/widget/letter1-1.png" alt="" aria-hidden="true">
+              <img src="assets/img/widget/letter1-1.webp" alt="" aria-hidden="true">
             </div>
           </div>
 
@@ -1088,11 +1093,11 @@
 <!-- news-letter-section -->
 <!-- <section class="news-letter-section-two">
     <div class="container-style7">
-        <div class="news-letter-box-two" data-bg-src="assets/img/bg/letter1-1.jpg">
+        <div class="news-letter-box-two" data-bg-src="assets/img/bg/letter1-1.webp">
             <div class="row align-items-end">
                 <div class="col-xl-9 col-lg-12 col-md-12 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
                     <div class="news-content7">
-                        <img src="assets/img/widget/letter1-1.png" alt="">
+                        <img src="assets/img/widget/letter1-1.webp" alt="">
                         <div class="news-letter-title">
                             <span class="sub-title7">Quality & Excellence</span>
                             <h2>Expect Nothing But The Best From Our Team</h2>
@@ -1124,7 +1129,7 @@
                 <div class="swiper-slide"> Swiper Slide
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-B-Ratna-Vineela_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-B-Ratna-Vineela_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. B Ratna Vineela</a></h4>
@@ -1136,7 +1141,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-B-Sai-Sruthi_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-B-Sai-Sruthi_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. B Sai Sruthi</a></h4>
@@ -1148,7 +1153,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-G-Niharika_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-G-Niharika_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. G Niharika</a></h4>
@@ -1160,7 +1165,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-Jyothsna-Kalepu_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-Jyothsna-Kalepu_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. Jyothsna Kalepu</a></h4>
@@ -1172,7 +1177,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. Malathi Chakravarthy</a></h4>
@@ -1183,7 +1188,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-M-Ganesh_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-M-Ganesh_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. M Ganesh</a></h4>
@@ -1194,7 +1199,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. R. SriLekhya</a></h4>
@@ -1212,7 +1217,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/divya.png" alt="">
+                            <img src="assets/img/about/divya.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. Divya</a></h4>
@@ -1225,7 +1230,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/sravani.png" alt="">
+                            <img src="assets/img/about/sravani.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. sravani</a></h4>
@@ -1238,7 +1243,7 @@
                 <div class="swiper-slide">
                     <div class="team-card-three">
                         <div class="team-img-three">
-                            <img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.png" alt="">
+                            <img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.webp" alt="">
                         </div>
                         <div class="info-box">
                             <h4 class="name"><a href="doctors.php">Dr. R. SriLekhya</a></h4>
@@ -1318,8 +1323,8 @@
       <div class="index_fifth_doctors">
         <div class="index_fifth_cards">
           <article class="index_fifth_card">
-            <img src="assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.png" alt="About Image" class="img-fluid">
-            <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.png" alt="Dr. Malathi Chakravarthy"></div> -->
+            <img src="assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp" alt="About Image" class="img-fluid">
+            <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
               <h3>Dr. B.Suresh Kumar</h3>
               <div class="index_fifth_role">MDD(Ortho)</div>
@@ -1329,7 +1334,7 @@
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.png" alt="Dr. Malathi Chakravarthy"></div>
+            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Malathi Chakravarthy</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1339,7 +1344,7 @@
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.png" alt="Dr. R. SriLekhya"></div>
+            <div class="index_fifth_card_img"><img src="assets/img/about/Dr-R-SriLekhya_krishnadentacure__doctor.webp" alt="Dr. R. SriLekhya"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. R. SriLekhya</h3>
               <div class="index_fifth_role">Specialist</div>
@@ -1349,7 +1354,7 @@
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/divya.png" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="assets/img/about/divya.webp" alt="Team Area" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Divya</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1359,7 +1364,7 @@
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="assets/img/about/sravani.png" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="assets/img/about/sravani.webp" alt="Team Area" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. sravani</h3>
               <div class="index_fifth_role">Surgeon</div>

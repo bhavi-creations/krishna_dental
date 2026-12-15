@@ -1,18 +1,18 @@
 <!-- Footer Area -->
 
  <!-- <div class="image-container">
-     <img src="assets/img/special/cutie_cleaning.png" class="cleaning_teeth img-fluid" alt="">
+     <img src="assets/img/special/cutie_cleaning.webp" class="cleaning_teeth img-fluid" alt="">
  </div> -->
 
 
- <!-- <footer class="footer-wrapper footer-layout7" data-bg-src="assets/img/bg/footer-bg-7-1.jpg">
+ <!-- <footer class="footer-wrapper footer-layout7" data-bg-src="assets/img/bg/footer-bg-7-1.webp">
      <div class="widget-area v7">
          <div class="container">
              <div class="row gx-0 gy-4">
                  <div class=" col-md-8  col-lg-3  wow fadeInUp" data-wow-delay="400ms">
                      <div class="widget footer-widget">
                          <div class="vs-widget-about-seven">
-                             <div class="footer-logo"><img src="assets/img/logo/krishna_new_logo-removebg-preview.png" alt="logo"></div>
+                             <div class="footer-logo"><img src="assets/img/logo/krishna_new_logo-removebg-preview.webp" alt="logo"></div>
 
                              <p class="footer-text">
                                  <i class="far fa-map-marker-alt"></i> Krishna denta cure, 29-33-9/10, Alluri Sita rama raju junction, Devichowk,
@@ -114,7 +114,7 @@
                              <p class="mini_text last_text mb-0 me-2" style="color: black; line-height: 1; font-size: 16px;">
                                  <strong>Branding By @</strong>
                              </p>
-                             <img src="assets/img/bhavi_logo/Bhavi_Branding_Stamp.png" alt="Brand Logo" style="height: 54px; width: auto;" />
+                             <img src="assets/img/bhavi_logo/Bhavi_Branding_Stamp.webp" alt="Brand Logo" style="height: 54px; width: auto;" />
                          </a>
                      </div>
                  </div>
@@ -139,7 +139,7 @@
 
         <div class="col-xl-3 col-lg-3 col-md-6 col-12 footer_brand_col">
           <div class="footer_logo_wrap">
-            <img src="assets/img/logo/krishna_new_logo-removebg-preview.png" alt="Krishna Denta Cure logo">
+            <img src="assets/img/logo/krishna_new_logo-removebg-preview.webp" alt="Krishna Denta Cure logo">
           </div>
 
           <div class="footer_brand_tag">
@@ -291,37 +291,18 @@
  <!--==============================
         All Js File
     ============================== -->
- <!-- Jquery -->
- <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
- <!-- Slick Slider -->
- <script src="assets/js/slick.min.js"></script>
- <script src="assets/js/slick-animation.min.js"></script>
- <!-- <script src="assets/js/app.min.js"></script> -->
- <!-- Layerslider -->
- <script src="assets/js/layerslider.utils.js"></script>
- <script src="assets/js/layerslider.transitions.js"></script>
- <script src="assets/js/layerslider.kreaturamedia.jquery.js"></script>
- <!-- Bootstrap -->
- <script src="assets/js/bootstrap.min.js"></script>
- <!-- jQuery Datepicker -->
- <script src="assets/js/jquery.datetimepicker.min.js"></script>
- <!-- Magnific Popup -->
- <script src="assets/js/jquery.magnific-popup.min.js"></script>
- <!-- Isotope Filter -->
- <script src="assets/js/imagesloaded.pkgd.min.js"></script>
- <script src="assets/js/isotope.pkgd.min.js"></script>
- <!-- Parallax Scroll -->
- <script src="assets/js/universal-parallax.min.js"></script>
- <!-- WOW Animation -->
- <script src="assets/js/wow.min.js"></script>
- <!-- Custom Carousel -->
- <script src="assets/js/vscustom-carousel.min.js"></script>
- <!-- Form Js -->
- <script src="assets/js/ajax-mail.js"></script>
- <!-- Main Js File -->
- <script src="assets/js/main.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+ <?php require_once __DIR__ . '/assets/asset_url.php'; ?>
+ <script src="<?= clinicAssetUrl('assets/js/vendor/jquery-3.6.0.min.js') ?>"></script>
+ <script src="<?= clinicAssetUrl('assets2/vendor/bootstrap/bootstrap.bundle.min.js') ?>"></script>
+ <?php if (!empty($usesSlick)): ?>
+     <script src="<?= clinicAssetUrl('assets/js/slick.min.js') ?>"></script>
+ <?php endif; ?>
+ <script src="<?= clinicAssetUrl('assets/js/universal-parallax.min.js') ?>"></script>
+ <?php if (!empty($usesScrollAnimations)): ?>
+     <script src="<?= clinicAssetUrl('assets/js/wow.min.js') ?>"></script>
+ <?php endif; ?>
+ <script src="<?= clinicAssetUrl('assets/js/ajax-mail.js') ?>"></script>
+ <script src="<?= clinicAssetUrl('assets/js/main.js') ?>"></script>
 
 
 

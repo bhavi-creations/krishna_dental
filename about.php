@@ -1,10 +1,10 @@
 <?php include 'header.php'; ?>
 
-<img src="./assets/img/bg/about_1.png" alt="about" class="img-fluid">
+<img src="./assets/img/bg/about_1.webp" alt="about" class="img-fluid">
 
 
 <!-- <div class="breadcumb-wrapper ">
-    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_about_slider.png"></div>
+    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_about_slider.webp"></div>
     <div class="container z-index-common">
         <div class="breadcumb-content">
             <h1 class="breadcumb-title">About Us</h1>
@@ -27,7 +27,7 @@
             <div class="col-lg-6 mb-40 mb-lg-0">
                 <div class="vs-surface wow" data-wow-delay="0.3s">
                     <div class="about-img3 position-relative">
-                        <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_image_building_hospital.png" alt="About Image" class="w-100">
+                        <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_image_building_hospital.webp" alt="About Image" class="w-100">
 
                         <div class="exp-box-bottom bg-white">
                             <div class="exp-year text-theme">
@@ -194,7 +194,7 @@
                     <div class="about_second_visual_glow" aria-hidden="true"></div>
 
                     <div class="about_second_image_card">
-                                                <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_image_building_hospital.png" alt="About Image" class="w-100">
+                                                <img src="assets/img/about/kroshnadentacure_bad_breath_treatment_image_building_hospital.webp" alt="About Image" class="w-100">
 
                     </div>
 
@@ -215,7 +215,7 @@
 
 
 <div class="pb-30 pb-lg-0">
-    <div class="parallax" data-parallax-image="assets/img/bg/bg-8.jpg"></div>
+    <div class="parallax" data-parallax-image="assets/img/bg/bg-8.webp"></div>
 
     <!-- <section class="vs-skill-wrapper  ">
         <div class="container">
@@ -298,7 +298,7 @@
                         <span class="ripple-icon hover-style2 about_third_icon">
 
                             <!-- <i class="flaticon-discuss"></i> -->
-                             <i class="fa-solid fa-award"></i>
+                             <i class="fas fa-award"></i>
 
                         </span>
 
@@ -333,7 +333,7 @@
                         <span class="ripple-icon hover-style2 about_third_icon">
 
                             <!-- <i class="flaticon-medical-equipment"></i> -->
-                             <i class="fa-solid fa-user-doctor"></i>
+                             <i class="fas fa-user-md"></i>
 
                         </span>
 
@@ -368,7 +368,7 @@
                         <span class="ripple-icon hover-style2 about_third_icon">
 
                             <!-- <i class="flaticon-healthcare"></i> -->
-                             <i class="fa-solid fa-face-smile"></i>
+                             <i class="fas fa-smile"></i>
 
                         </span>
 
@@ -450,7 +450,7 @@
                 <div class="col-xl-8">
                     <div class="vs-accordion accordion accordion-style2" id="vsaccordion">
 
-                        <img src="assets/img/about/krishnadentacure-team.png" class='img-fluid' alt="">
+                        <img src="assets/img/about/krishnadentacure-team.webp" class='img-fluid' alt="">
                     </div>
                 </div>
             </div>
@@ -529,7 +529,7 @@
                         <div class="col-sm-6 col-12">
                             <div class="d-flex align-items-center mb-25 about_fourth_feature_card">
                                 <span class="text-theme mr-20 about_fourth_feature_icon">
-                                    <i class="fa-solid fa-user-doctor fa-2x lh-1" aria-hidden="true"></i>
+                                    <i class="fas fa-user-md fa-2x lh-1" aria-hidden="true"></i>
                                 </span>
                                 <div class="media-body">
                                     <h3 class="h5 mb-2 pb-1">Specialised<br>Doctors</h3>
@@ -568,7 +568,7 @@
                 <div class="vs-accordion accordion accordion-style2 about_fourth_visual" id="vsaccordion">
 
                     <div class="about_fourth_image_frame">
-                        <img src="assets/img/about/krishnadentacure-team.png" class="img-fluid about_fourth_team_image" alt="Krishna Denta Cure Team">
+                        <img src="assets/img/about/krishnadentacure-team.webp" class="img-fluid about_fourth_team_image" alt="Krishna Denta Cure Team">
 
                         <div class="about_fourth_image_caption">
                             <span>A TEAM DEDICATED TO</span>

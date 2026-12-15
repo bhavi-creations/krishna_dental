@@ -1,10 +1,13 @@
-<?php include 'header.php'; ?>
+<?php
+$usesTeamSlider = true;
+include 'header.php';
+?>
 
 
-<img src="./assets/img/bg/fluoride_application_dental_sealant_1.png" alt="about" class="img-fluid">
+<img src="./assets/img/bg/fluoride_application_dental_sealant_1.webp" alt="about" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
-    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Fluoride_Application_Dental_Sealant.png"></div>
+    <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Fluoride_Application_Dental_Sealant.webp"></div>
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
@@ -19,8 +22,8 @@
         </div>
     </div>
 </div> -->
-<img src="assets/img/special/services_page_bg.png" class="special_teeth_service img-fluid" alt="">
-<img src="assets/img/special/smile.png" class="special_teeth_edge_left img-fluid" alt="">
+<img src="assets/img/special/services_page_bg.webp" class="special_teeth_service img-fluid" alt="">
+<img src="assets/img/special/smile.webp" class="special_teeth_edge_left img-fluid" alt="">
 
 
 <section class="vs-service-wrapper service_premium_section space-top space-md-bottom">
@@ -113,7 +116,7 @@
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="assets/img/services_steps/krishnadentacure_services_fluoride_applications_dental_sealants_1.png" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="assets/img/services_steps/krishnadentacure_services_fluoride_applications_dental_sealants_1.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -122,7 +125,7 @@
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="assets/img/services_steps/krishnadentacure_services_fluoride_applications_dental_sealants_2.png" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="assets/img/services_steps/krishnadentacure_services_fluoride_applications_dental_sealants_2.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -155,7 +158,7 @@
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="assets/img/services_steps/krishnadentacure_services_fluoride_applications_dental_sealants_3.png" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="assets/img/services_steps/krishnadentacure_services_fluoride_applications_dental_sealants_3.webp" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -184,7 +187,7 @@
 
     </div>
 </section>
-<img src="assets/img/special/stand.png" class="special_teeth_service_left img-fluid" alt="">
+<img src="assets/img/special/stand.webp" class="special_teeth_service_left img-fluid" alt="">
 
 
 
@@ -192,12 +195,12 @@
     <div class="container">
 
         <!-- Swiper Container -->
-        <div class="swiper-container team-slider">
+        <div class="swiper swiper-container team-slider">
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_1.png" alt="Team Area" class="w-100">
+                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_1.webp" alt="Team Area" class="w-100">
                         </div>
 
                     </div>
@@ -205,16 +208,7 @@
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_2.png" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_3.png" alt="Team Area" class="w-100">
+                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_2.webp" alt="Team Area" class="w-100">
 
                         </div>
 
@@ -223,7 +217,16 @@
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_4.png" alt="Team Area" class="w-100">
+                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_3.webp" alt="Team Area" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="assets/img/service_sliders/krishnadentacure_ Fluoride_Application_Dental_Sealant_4.webp" alt="Team Area" class="w-100">
 
                         </div>
 
@@ -234,41 +237,8 @@
 
     </div>
 </section>
-<!-- <img src="assets/img/special/slider_edge.jpg" class="special_teeth_edge img-fluid" alt=""> -->
+<!-- <img src="assets/img/special/slider_edge.webp" class="special_teeth_edge img-fluid" alt=""> -->
 
 
-
-<!-- Swiper JS Initialization -->
-<script>
-    var swiper = new Swiper(".team-slider", {
-        slidesPerView: 3, // Show exactly 3 slides
-        spaceBetween: 30, // Adjust space between slides
-        loop: true,
-        centeredSlides: false, // Ensure it aligns properly
-        autoplay: {
-            delay: 3000,
-            disableOnInteraction: false,
-        },
-        navigation: {
-            nextEl: ".swiper-button-next",
-            prevEl: ".swiper-button-prev",
-        },
-        pagination: {
-            el: ".swiper-pagination",
-            clickable: true,
-        },
-        breakpoints: {
-            1024: {
-                slidesPerView: 3
-            },
-            768: {
-                slidesPerView: 2
-            },
-            0: {
-                slidesPerView: 1
-            }
-        }
-    });
-</script>
 
 <?php include 'footer.php'; ?>

@@ -4,3 +4,10 @@ RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^([^/.]+)$ fullblog.php?slug=$1 [B,L,QSA]
+
+<IfModule mod_headers.c>
+    <FilesMatch "(?i)\.(?:avif|gif|ico|jpe?g|png|svg|webp|css|js|mjs|eot|otf|ttf|woff2?|mp4|webm)$">
+        Header onsuccess unset Cache-Control "expr=%{REQUEST_STATUS} =~ /^(200|203|206|304)$/"
+        Header always set Cache-Control "public, max-age=2592000" "expr=%{REQUEST_STATUS} =~ /^(200|203|206|304)$/"
+    </FilesMatch>
+</IfModule>

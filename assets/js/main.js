@@ -12,8 +12,6 @@
   06. Set Background Image & Color
   07. Popup Sidemenu
   08. Search Box Popup
-  09. Hero Slider Active
-  10. Magnific Popup
   11. Blog Card Animation
   12. Count Down
   13. Section Position
@@ -22,13 +20,11 @@
   16. Quantity Adder
   17. Woocommerce Toggle
   18. Shop Big Image Src Set
-  19. Filter Menu
-  20. Date & Time Picker
   21. Parallax Effect
   22. WOW Js
   23. Woocommerce Toggle
   24. Service Circle Toggle
-  25. Service Slider Active
+  25. Testimonial and Team Sliders
 */
 /*=================================
     JS Index End
@@ -293,138 +289,6 @@ if($dataV >= 51){
 
 
 
-  /*----------- 09. Hero Slider Active ----------*/
-  $('.vs-hero-carousel').each(function () {
-    var vsHslide = $(this);
-
-    // Get Data From Dom
-    function d(data) {
-      return vsHslide.data(data)
-    }
-
-    // Custom Style Set    
-    vsHslide.on('sliderWillLoad', function (event, slider) {
-
-      // Define Variable
-      var respLayer = jQuery(this).find('.ls-responsive'),
-        lsDesktop = 'ls-desktop',
-        lsMobile = 'ls-mobile',
-        lsTablet = 'ls-tablet',
-        lsLaptop = 'ls-laptop',
-        windowWid = jQuery(window).width(),
-        lgDevice = 1025,
-        mdDevice = 993,
-        smDevice = 768;
-
-      // Set Style on each Layer
-      respLayer.each(function () {
-        var layer = jQuery(this);
-
-        function lsd(data) {
-          return (layer.data(data) === '') ? layer.data(null) : layer.data(data);
-        }
-        // var respStyle = (windowWid < smDevice) ? ((lsd(lsMobile)) ? lsd(lsMobile) : lsd(lsTablet)) : ((windowWid < mdDevice) ? ((lsd(lsTablet)) ? lsd(lsTablet) : lsd(lsDesktop)) : lsd(lsDesktop)),
-        var respStyle = (windowWid < smDevice) ? lsd(lsMobile) : ((windowWid < mdDevice ? lsd(lsTablet) : ((windowWid < lgDevice) ? lsd(lsLaptop) : lsd(lsDesktop)))),
-        mainStyle = (layer.attr('style') !== undefined) ? layer.attr('style') : ' ';
-        layer.attr('style', mainStyle + respStyle);
-      });
-
-    }).on('sliderDidLoad', function(event, slider) {
-
-      setTimeout(() => {
-        /* Custom Thumb Navigation Select */
-        var navDom = 'data-slide-go';
-        var customNav = '.ls-custom-dot';
-    
-        var currentSlide = slider.slides.current.index; // current Slide index 
-        var i = 1;
-      
-        // Set Attribute 
-        vsHslide.find(customNav).each(function () {
-          $(this).attr(navDom, i)
-          i++
-        // On Click Thumb, Change slide
-          $(this).on('click', function (e) {
-            e.preventDefault();       
-            var sliderdsf = $(this).closest('.ls-container');
-            var target = $(this).attr(navDom);
-            sliderdsf.layerSlider(parseFloat(target));
-          })
-        });     
-      
-        // custom arrow js      
-        vsHslide.find(".ls-custom-arrow").each(function () {
-          $(this).on("click", function (e) {
-            e.preventDefault();
-            var gotarget = $(this).attr("data-change-slide");
-            $(this).closest('.ls-container').layerSlider(gotarget);
-          });
-        });
-
-        // Add class To current Thumb
-        var currentNav = customNav + '[' + navDom + '="' + currentSlide + '"';
-        $(currentNav).addClass('active');
-
-      }, 1000);     
-      
-    }).on('slideChangeDidComplete', function( event, slider ) {
-			var currentActive = slider.slides.current.index; // After change Current Index
-      var currentNav = '.ls-custom-dot[data-slide-go="' + currentActive + '"';
-      $(currentNav).addClass('active')
-      .siblings().removeClass('active');			
-    });
-
-    // Custom Arrow 
-    vsHslide.find('[data-ls-go]').each(function () {
-      $(this).on('click', function (e) {
-        e.preventDefault();
-        var target = $(this).data('ls-go');
-        vsHslide.layerSlider(target)
-      });
-    });
-
-    vsHslide.layerSlider({
-      allowRestartOnResize: true,
-      maxRatio: (d('maxratio') ? d('maxratio') : 1),
-      type: (d('slidertype') ? d('slidertype') : 'responsive'),
-      pauseOnHover: false,
-      navPrevNext: (d('navprevnext') ? true : false),
-      hoverPrevNext: (d('hoverprevnext') ? true : false),
-      hoverBottomNav: (d('hoverbottomnav') ? true : false),
-      navStartStop: (d('navstartstop') ? true : false),
-      navButtons: (d('navbuttons') ? true : false),
-      loop: ((d('loop') === false) ? false : true),
-      autostart: (d('autostart') ? true : false),
-      height: (d('height') ? d('height') : 1080),
-      responsiveUnder: (d('responsiveunder') ? d('responsiveunder') : 1220),
-      layersContainer: (d('container') ? d('container') : 1220),
-      showCircleTimer: (d('showcircletimer') ? true : false),
-      skinsPath: 'layerslider/skins/',
-      thumbnailNavigation: ((d('thumbnailnavigation') === false) ? false : true),
-      globalBGImage: (d('globalbgimage') ? d('globalbgimage') : false),
-      globalBGSize: (d('globalbgsize') ? d('globalbgsize') : false),
-    });
-  });
-
-
-
-
-  /*----------- 10. Magnific Popup ----------*/
-  /* magnificPopup img view */
-  $('.popup-image').magnificPopup({
-    type: 'image',
-    gallery: {
-      enabled: true
-    }
-  });
-
-  /* magnificPopup video view */
-  $('.popup-video').magnificPopup({
-    type: 'iframe'
-  });
-
-
-
   /*----------- 11. Blog Card Animation  ----------*/
   // $.fn.cardHoverAni = function (box) {
   //   $(this).each(function () {
@@ -663,84 +527,14 @@ if($dataV >= 51){
   }
 
 
-   /*----------- 19. Filter Menu ----------*/
-  $('.filter-active').imagesLoaded(function () {
-    var $filter = '.filter-active',
-      $filterItem = '.filter-item',
-      $filterMenu = '.filter-menu-active';
-
-    if ($($filter).length > 0) {
-      var $grid = $($filter).isotope({
-        itemSelector: $filterItem,
-        filter: '*',
-        masonry: {
-          // use outer width of grid-sizer for columnWidth
-          columnWidth: $filterItem
-        }
-      });
-
-      // filter items on button click
-      $($filterMenu).on('click', 'button', function () {
-        var filterValue = $(this).attr('data-filter');
-        $grid.isotope({
-          filter: filterValue
-        });
-      });
-
-      // Menu Active Class 
-      $($filterMenu).on('click', 'button', function (event) {
-        event.preventDefault();
-        $(this).addClass('active');
-        $(this).siblings('.active').removeClass('active');
-      });
-    };
-  });
-
-
-
-
-   /*---------- 20. Date & Time Picker ----------*/
-   // Time And Date Picker
-   $('.dateTime-pick').datetimepicker({
-     timepicker: true,
-     datepicker: true,
-     format: 'y-m-d H:i',
-     hours12: false,
-     step: 30
-    });
-    
-    // Only Date Picker
-    $('.date-pick').datetimepicker({
-      timepicker: false,
-      datepicker: true,
-      format: 'm-d-y',
-      step: 10
-    });
-    
-    // Only Time Picker
-    $('.time-pick').datetimepicker({
-      datepicker: false,
-      timepicker: true,
-      format: 'H:i',
-      hours12: false,
-      step: 10
-    });
-    
-    
     /*---------- 21. Parallax Effect ----------*/
     new universalParallax().init();
 
     
     /*---------- 22. WOW Js ----------*/
-    var wow = new WOW({
-      boxClass: 'wow',      // default
-      animateClass: 'animated', // default
-      offset: 0,          // default
-      mobile: true,       // default
-      live: true,        // default
-      resetAnimation: false
-    });
-    wow.init();
+    if (typeof WOW === "function") {
+      new WOW({ resetAnimation: false }).init();
+    }
  
 
 
@@ -817,202 +611,18 @@ if($dataV >= 51){
 
 
 
-  /*----------- 25. Service Slider Active ----------*/
-  $('.service-slider1').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    dots: true,
-    arrows: true,
-    infinite: true,
-    autoplay: false,
-    fade: false,
-    speed: 1000,
-    slidesToShow: 5,
-    slidesToScroll: 1,
-    prevArrow: '<button type="button" class="slick-prev"><i class="far fa-long-arrow-left"></i></button>',
-    nextArrow: '<button type="button" class="slick-next"><i class="far fa-long-arrow-right"></i></button>',
-    appendArrows: $('#slidenav1'),
-    appendDots: $('#slidenav1'),
-    responsive: [{
-      breakpoint: 1600,
-      settings: {
-          slidesToShow: 4,
-        }
-      }, {
-        breakpoint: 1400,
-        settings: {
-          slidesToShow: 3,
-        }
-      }, {
-        breakpoint: 1200,
-        settings: {
-          slidesToShow: 3,
-        }
-      }, {
-        breakpoint: 992,
-        settings: {
-          slidesToShow: 2,
-        }
-      }, {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-        }
-      }, {
-        breakpoint: 576,
-        settings: {
-          slidesToShow: 1,
-        }
-      }
-      // You can unslick at a given breakpoint now by adding:
-      // settings: "unslick"
-      // instead of a settings object
-    ]
-  });
-
-  $('.service-slider-7').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    dots: false,
-    arrows: false,
-    infinite: true,
-    autoplay: false,
-    fade: false,
-    speed: 1000,
-    slidesToShow: 3,
-    slidesToScroll: 1,
-    responsive: [{
-      breakpoint: 1600,
-      settings: {
-          slidesToShow: 2,
-        }
-      }, {
-        breakpoint: 1400,
-        settings: {
-          slidesToShow: 2,
-        }
-      }, {
-        breakpoint: 1200,
-        settings: {
-          slidesToShow: 2,
-        }
-      }, {
-        breakpoint: 992,
-        settings: {
-          slidesToShow: 1,
-        }
-      }, {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-        }
-      }, {
-        breakpoint: 576,
-        settings: {
-          slidesToShow: 1,
-        }
-      }
-      // You can unslick at a given breakpoint now by adding:
-      // settings: "unslick"
-      // instead of a settings object
-    ]
-  });
-
-
-  $('.specialist-slider').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    dots: true,
-    arrows: false,
-    infinite: true,
-    autoplay: false,
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    responsive: [{
-      breakpoint: 1600,
-      settings: {
-          slidesToShow: 4,
-        }
-      }, {
-        breakpoint: 1400,
-        settings: {
-          slidesToShow: 3,
-        }
-      }, {
-        breakpoint: 1200,
-        settings: {
-          slidesToShow: 3,
-        }
-      }, {
-        breakpoint: 992,
-        settings: {
-          slidesToShow: 2,
-        }
-      }, {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-        }
-      }, {
-        breakpoint: 576,
-        settings: {
-          slidesToShow: 1,
-        }
-      }
-      // You can unslick at a given breakpoint now by adding:
-      // settings: "unslick"
-      // instead of a settings object
-    ]
-  });
-
-  $('.banner-slider-v7').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    autoplay: false,
-    slidesToScroll: 1,
-    slidesToShow: 1,
-    arrows: false,
-    draggable:true,
-    dots: false
-    }).slickAnimation();
-
-  $('.banner-slide-eight').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    autoplay: false,
-    slidesToScroll: 1,
-    slidesToShow: 1,
-    arrows: false,
-    draggable:true,
-    dots: true,
-    appendDots: $('#slidenav3')
-    }).slickAnimation();
-
-  $('.testi-slider').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    dots: false,
-    arrows: true,
-    infinite: true,
-    autoplay: false,
-    slidesToShow: 1,
-    slidesToScroll: 1
-  });
-
-  $('.testi-slider-eight').slick({
-    pauseOnHover: false,
-    pauseOnDotsHover: false,
-    dots: true,
-    arrows: false,
-    infinite: true,
-    autoplay: false,
-    slidesToShow: 1,
-    appendDots: $('#slidenav4'),
-    slidesToScroll: 1
-  });
-
-
-
+  if ($.fn.slick) {
+    $('.testi-slider').slick({
+      pauseOnHover: false,
+      pauseOnDotsHover: false,
+      dots: false,
+      arrows: true,
+      infinite: true,
+      autoplay: false,
+      slidesToShow: 1,
+      slidesToScroll: 1
+    });
+  }
 
   /*----------- 00. Right Click Disable ----------*/
   // window.addEventListener('contextmenu', function (e) {
@@ -1042,3 +652,20 @@ if($dataV >= 51){
 
 
 })(jQuery);
+document.addEventListener("DOMContentLoaded", function () {
+  const teamSlider = document.querySelector(".team-slider");
+  if (!teamSlider || typeof Swiper !== "function") return;
+
+  new Swiper(teamSlider, {
+    slidesPerView: 1,
+    spaceBetween: 30,
+    loop: true,
+    autoplay: { delay: 3000, disableOnInteraction: false },
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+    pagination: { el: ".swiper-pagination", clickable: true },
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+});

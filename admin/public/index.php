@@ -100,7 +100,7 @@ $username = isset($_SESSION['username']) ? $_SESSION['username'] : 'Guest';
                                     if ($result->num_rows > 0) {
                                         while ($row = $result->fetch_assoc()) {
                                             // Directly use the image path in the src attribute
-                                            $image_path = !empty($row['main_image']) ?  "../uploads/photos/{$row['main_image']}" : 'path_to_placeholder_image.jpg'; // Replace with your placeholder image path
+                                            $image_path = !empty($row['main_image']) ?  "../uploads/photos/{$row['main_image']}" : '../../assets/img/logo/krishna_new_logo.webp';
 
                                             // Output the blog card
                                             echo "
