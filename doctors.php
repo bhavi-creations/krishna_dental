@@ -1,8 +1,11 @@
-<?php include 'header.php'; ?>
+<?php
+$usesDoctorsStylesheet = true;
+include 'header.php';
+?>
 
 
 
-<img src="./assets/img/bg/docote_1.webp" alt="about" class="img-fluid">
+<img src="./assets/img/bg/docote_1.webp" alt="about" class="img-fluid" width="1700" height="500">
 
 
 

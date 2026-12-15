@@ -1,5 +1,7 @@
 RewriteEngine On
 
+RewriteRule ^(?:index\.php)?$ home.php [L]
+
 # URL చివర .php లేకుండా ఉండటానికి
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f

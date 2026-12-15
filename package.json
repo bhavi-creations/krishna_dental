@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build:home-css": "node scripts/build-css.cjs",
+    "build:doctors-css": "node scripts/build-css.cjs --doctors",
     "build:css": "node scripts/build-css.cjs --shared"
   },
   "devDependencies": {

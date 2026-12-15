@@ -455,6 +455,11 @@ Best dental specialist in Rajahmundry">
 
     <?php if (!empty($usesHomeStylesheet) && is_file(__DIR__ . '/assets/css/home.min.css')): ?>
         <link rel="stylesheet" href="<?= clinicAssetUrl('assets/css/home.min.css') ?>">
+    <?php elseif (!empty($usesDoctorsStylesheet) && is_file(__DIR__ . '/assets/css/doctors.min.css') && is_readable(__DIR__ . '/assets/css/doctors-critical.min.css')): ?>
+        <style><?php readfile(__DIR__ . '/assets/css/doctors-critical.min.css'); ?></style>
+        <?php $doctorsCssUrl = clinicAssetUrl('assets/css/doctors.min.css'); ?>
+        <link rel="stylesheet" href="<?= $doctorsCssUrl ?>" media="print" onload="this.media='all'">
+        <noscript><link rel="stylesheet" href="<?= $doctorsCssUrl ?>"></noscript>
     <?php else: ?>
         <link rel="stylesheet" href="<?= clinicAssetUrl('assets2/vendor/bootstrap/bootstrap.min.css') ?>">
         <link rel="stylesheet" href="<?= clinicAssetUrl('assets/css/fontawesome.min.css') ?>">
