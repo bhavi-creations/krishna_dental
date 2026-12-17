@@ -6,6 +6,15 @@ clinicRefreshPageCache();
 <html class="no-js" lang="zxx">
 
 <head>
+
+
+
+
+
+
+
+
+
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>KrishnaDentaCure</title>
@@ -405,6 +414,19 @@ Best dental specialist in Rajahmundry">
 <html class="no-js" lang="zxx">
 
 <head>
+
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-EDBRQGVEF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+
+
+
+
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>KrishnaDentaCure</title>
@@ -543,6 +565,7 @@ Best dental specialist in Rajahmundry">
   gtag('js', new Date());
 
   gtag('config', 'AW-18194143256');
+  gtag('config', 'G-EDBRQGVEF2');
 </script>
 
 </head>
