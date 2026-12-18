@@ -1,5 +1,42 @@
 RewriteEngine On
 
+# NOTE: https and www -> non-www redirects are done in Cloudflare (Always Use HTTPS +
+# Redirect Rule), not here, to avoid a redirect loop behind Cloudflare.
+
+# ---------- SEO redirects (301) ----------
+
+# Homepage duplicates -> /
+RewriteCond %{THE_REQUEST} \s/(index|home)\.php[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+RewriteRule ^home/?$ / [R=301,L]
+
+# Clean URLs from the old sitemap -> working .php pages
+RewriteRule ^about/?$ /about.php [R=301,L]
+RewriteRule ^doctors/?$ /doctors.php [R=301,L]
+RewriteRule ^services/?$ /services.php [R=301,L]
+RewriteRule ^contact/?$ /contact.php [R=301,L]
+RewriteRule ^appointment/?$ /appointment.php [R=301,L]
+RewriteRule ^blogs/?$ /blogs.php [R=301,L]
+RewriteRule ^terms/?$ /terms.php [R=301,L]
+RewriteRule ^privacy/?$ /privacy.php [R=301,L]
+RewriteRule ^(root-canal|wisdom-teeth|bad-breath|gum-care|teeth-cleaning|orthodontic|dental-crown-bridge|dental-veneers|smile-makeover|teeth-whitening|invisalign-aligners|dental-dentures|fluoride-application-and-dental-sealant|full-mouth-rehabilitation|dental-implants)-treatment-in-rajahmundry/?$ /$1-treatment-in-rajahmundry.php [R=301,L]
+
+# Broken and old URLs -> correct pages
+# (case-sensitive on purpose: /Invisalign-aligners-treatment-in-rajahmundry is a blog post and stays as is)
+RewriteRule ^dentalimplents_treatment_in_rajahmundry\.php$ /dental-implants-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^teethcleaning_treatment_in_rajahmundry/?$ /teeth-cleaning-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^teethwhitening_treatment_in_rajahmundry/?$ /teeth-whitening-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^dentalveneers_treatment_in_rajahmundry/?$ /dental-veneers-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^invisalignaligners_clearaligners_treatment_in_rajahmundry/?$ /invisalign-aligners-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^gum/?$ /gum-care-treatment-in-rajahmundry.php [R=301,L]
+# /gum.php: enable only after confirming on the live server that it has no unique content
+# RewriteRule ^gum\.php$ /gum-care-treatment-in-rajahmundry.php [R=301,L]
+
+# sitemap.xml is generated from the database (static pages + all blog posts)
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# ---------- end SEO redirects ----------
+
 RewriteRule ^(?:index\.php)?$ home.php [L]
 
 # URL చివర .php లేకుండా ఉండటానికి

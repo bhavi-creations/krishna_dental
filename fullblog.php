@@ -6,6 +6,7 @@ include './db.connection/db_connection.php';
 $blog_input = $_GET['slug'] ?? $_GET['id'] ?? '';
 
 if (!is_string($blog_input) || $blog_input === '') {
+    http_response_code(404);
     echo "<h1 style='color:gold; text-align:center; margin-top:50px;'>Invalid Blog Request</h1>";
     exit;
 }
@@ -37,9 +38,22 @@ if (!$blog && !isset($_GET['slug']) && ctype_digit($blog_input)) {
 }
 
 if (!$blog) {
+    // No blog for this slug/id: send a real 404 so unknown URLs are not soft 404s.
+    http_response_code(404);
     echo "<h1 style='color:gold; text-align:center; margin-top:50px;'>Blog Not Found!</h1>";
     exit;
 }
+
+// Canonical for this post (same URL format the site links to).
+$canonicalBase = 'https://krishnadentacureclinic.com';
+if (!empty($blog['slug']) && preg_match('/^[a-zA-Z0-9_-]+$/D', $blog['slug'])) {
+    $canonical = $canonicalBase . '/' . rawurlencode($blog['slug']);
+} elseif (!empty($blog['slug'])) {
+    $canonical = $canonicalBase . '/fullblog.php?slug=' . rawurlencode($blog['slug']);
+} else {
+    $canonical = $canonicalBase . '/fullblog.php?id=' . (int) $blog['id'];
+}
+$canonicalPrinted = true; // printed in this page's <head>; header.php skips its own tag
 
 // Data mapping
 $blog_id = $blog['id'];
@@ -77,6 +91,7 @@ $count_stmt->close();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($title) ?></title>
+    <link rel="canonical" href="<?= htmlspecialchars($canonical, ENT_QUOTES) ?>" />
     <style>
         .fullblogs_section {
             padding-bottom: 30px;

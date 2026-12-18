@@ -1,8 +1,5 @@
 User-agent: *
+Allow: /admin/uploads/
 Disallow: /admin/
-Disallow: /wp-admin/
-Disallow: /wp-login.php
-Disallow: /private/
-Allow: /
 
-Sitemap: https://krishnadentacure.com/sitemap.xml
+Sitemap: https://krishnadentacureclinic.com/sitemap.xml

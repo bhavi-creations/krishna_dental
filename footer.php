@@ -263,8 +263,8 @@
   <div class="footer_bottom">
     <div class="footer_bottom_inner">
       <div class="footer_copy">
-        <span class="footer_copy_icon">C</span>
-        <span>2024 Krishna Denta Cure. All Rights Reserved.</span>
+        <span class="footer_copy_icon">&copy;</span>
+        <span><?= date('Y') ?> Krishna Denta Cure. All Rights Reserved.</span>
       </div>
       <div class="footer_bottom_links">
         <a href="privacy.php">Privacy Policy</a>
@@ -283,7 +283,7 @@
  <!-- Scroll To Top -->
  <a href="#" class="scrollToTop scroll-bottom  style2"><i class="fas fa-arrow-alt-up"></i></a>
 
- <a href="https://api.whatsapp.com/send?phone=9246658770" style="color: #fff;" class="whatsapp-link"
+ <a href="https://api.whatsapp.com/send?phone=919246658770" style="color: #fff;" class="whatsapp-link"
      target="_blank">
      <i class="fab fa-whatsapp"></i>
  </a>
