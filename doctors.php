@@ -51,7 +51,7 @@ include 'header.php';
                     <span class="sec-subtitle text-theme h3 mb-2 mb-md-0">About</span>
                     <div class="row">
                         <div class="col-xl-10">
-                            <h2 class="h1 mb-3">Dr. B. Suresh Kumar MDD(Ortho)</h2>
+                            <h2 class="h1 mb-3">Dr. B. Suresh Kumar MDS (Ortho)</h2>
                         </div>
                         <div class="col-xl-10">
                             <p class="mb-4">Dr. B Suresh Kumar is a highly respected dentist based in Rajahmundry with over 27 years of experience. He specializes in dental surgery, orthodontics, dentofacial orthopedics, and implants. Dr. Kumar completed his BDS from Karnataka Dental College in 1998 and his MDS in Orthodontics and Dentofacial Orthopedics from Lenora Institute of Dental Sciences in 2018. He is the founder of Krishna Denta Cure.</p>
@@ -99,7 +99,7 @@ include 'header.php';
 
           <h2 class="doctor_second_title">
             Dr. B. Suresh Kumar
-            <span>MDD(Ortho)</span>
+            <span>MDS (Ortho)</span>
           </h2>
 
           <p class="doctor_second_description">
@@ -214,7 +214,7 @@ include 'header.php';
                                 </div>
                                 <div class="team-body">
                                     <h3 class="h4 mb-0"><a class="text-reset"> Dr. B.Suresh Kumar</a></h3>
-                                    <p class="fs-xs degi text-theme mb-2">MDD(Ortho)</p>
+                                    <p class="fs-xs degi text-theme mb-2">MDS (Ortho)</p>
                                 </div>
                             </div>
                            
@@ -411,7 +411,7 @@ include 'header.php';
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
               <h3>Dr. B.Suresh Kumar</h3>
-              <div class="index_fifth_role">MDD(Ortho)</div>
+              <div class="index_fifth_role">MDS (Ortho)</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
               <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>

@@ -1327,7 +1327,7 @@ include 'header.php';
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
               <h3>Dr. B.Suresh Kumar</h3>
-              <div class="index_fifth_role">MDD(Ortho)</div>
+              <div class="index_fifth_role">MDS (Ortho)</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
               <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
