@@ -24,6 +24,18 @@ RewriteRule ^dentalveneers_treatment_in_rajahmundry/?$ /dental-veneers-treatment
 RewriteRule ^invisalignaligners_clearaligners_treatment_in_rajahmundry/?$ /invisalign-aligners-treatment-in-rajahmundry.php [R=301,L]
 RewriteRule ^gum/?$ /gum-care-treatment-in-rajahmundry.php [R=301,L]
 
+
+
+# Old blog URLs -> working blog pages
+RewriteCond %{QUERY_STRING} ^id=([0-9]+)$
+RewriteRule ^fullblog$ /fullblog.php?id=%1 [R=301,L]
+RewriteCond %{QUERY_STRING} ^id=([0-9]+)$
+RewriteRule ^service_detsils(\.php)?$ /fullblog.php?id=%1 [R=301,L]
+
+# Duplicate gum page
+RewriteRule ^gum\.php$ /gum-care-treatment-in-rajahmundry.php [R=301,L]
+
+
 # sitemap.xml is generated from the database
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 

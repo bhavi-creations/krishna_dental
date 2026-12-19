@@ -189,14 +189,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <button class="vs-menu-toggle"><i class="fal fa-times"></i></button>
             <div class="mobile-logo">
                 <!-- <a href="home.php"><img src="assets/img/logo-mobile.webp" alt="Medixi"></a> -->
-                <a href="home.php"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Logo"></a>
+                <a href="/"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Logo"></a>
 
             </div>
 
             <div class="vs-mobile-menu">
                 <ul>
                     <li class=" ">
-                        <a href="home.php">Home</a>
+                        <a href="/">Home</a>
 
                     </li>
                     <li>
@@ -554,7 +554,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- Logo -->
                             <div class="col-auto header_section_logo_col">
                                 <div class="header_section_logo">
-                                    <a href="home.php" aria-label="Krishna Denta Cure Home">
+                                    <a href="/" aria-label="Krishna Denta Cure Home">
                                         <img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Krishna Denta Cure Logo">
                                     </a>
                                 </div>
@@ -564,7 +564,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="col header_section_nav_col">
                                 <nav class="header_section_nav d-none d-lg-block" aria-label="Main navigation">
                                     <ul>
-                                        <li><a href="home.php"><span>Home</span></a></li>
+                                        <li><a href="/"><span>Home</span></a></li>
                                         <li><a href="about.php"><span>About</span></a></li>
                                         <li><a href="doctors.php"><span>Doctors</span></a></li>
 
