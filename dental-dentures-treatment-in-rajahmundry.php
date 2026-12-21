@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Dentures in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Dentures to replace missing teeth and restore chewing at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Dentures</h1>
+            <h2 class="breadcumb-title">Dentures</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -97,7 +99,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Dentures <span>in Rajahmundry</span> <br> Restore Your Smile with Comfort</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we provide high-quality dentures in Rajahmundry to replace missing teeth, ensuring a natural look and improved oral function.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality dentures in Rajahmundry to replace missing teeth, ensuring a natural look and improved oral function.</p>
         </div>
 
         <!-- STEP 01 -->

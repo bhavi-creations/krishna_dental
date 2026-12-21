@@ -24,9 +24,11 @@ if (!empty($service)) {
 
 $stmt->execute();
 $result = $stmt->get_result();
-?>
 
-<?php include 'header.php'; ?>
+$pageTitle = 'Dental Care Blog | Krishna Denta Cure';
+$pageDescription = 'Answers on implants, braces, aligners, root canals and everyday oral care from the dental team at Krishna Denta Cure, Rajahmundry.';
+include 'header.php';
+?>
 
 <style>
   /* 1. Main Container Background Theme */
@@ -144,6 +146,7 @@ $result = $stmt->get_result();
 
 <main class="blog_section_stylings">
   <div class="container blog-sidebar-list" style="padding-top: 20px; padding-bottom: 20px;">
+    <h1 class="text-center text-white mb-4">Dental Care Blog</h1>
     <div class="row">
       <div class="col-lg-12">
         <div class="grid row">

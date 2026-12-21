@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Teeth Whitening in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Professional in-clinic teeth whitening at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Teeth Whitening</h1>
+            <h2 class="breadcumb-title">Teeth Whitening</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -99,7 +101,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Teeth Whitening <span>in Rajahmundry</span> <br> Brighten Your Smile Instantly</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we offer professional teeth whitening in Rajahmundry to remove stains and discoloration, giving you a whiter, more confident smile.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer professional teeth whitening in Rajahmundry to remove stains and discoloration, giving you a whiter, more confident smile.</p>
         </div>
 
         <!-- STEP 01 -->

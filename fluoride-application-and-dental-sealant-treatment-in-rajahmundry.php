@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Fluoride & Dental Sealants Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Fluoride application and dental sealants to protect children’s teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Fluoride Application & Dental Sealant</h1>
+            <h2 class="breadcumb-title">Fluoride Application & Dental Sealant</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -97,7 +99,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Fluoride Application & Dental Sealant <span>in Rajahmundry</span> – Protect Your Teeth</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we provide fluoride applications and dental sealants in Rajahmundry to strengthen teeth and prevent cavities, especially in children.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide fluoride applications and dental sealants in Rajahmundry to strengthen teeth and prevent cavities, especially in children.</p>
         </div>
 
         <!-- STEP 01 -->

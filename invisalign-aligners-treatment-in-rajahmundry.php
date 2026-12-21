@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Invisalign & Clear Aligners Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Straighten teeth with clear aligners, including Invisalign, at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Invisible Aligners</h1>
+            <h2 class="breadcumb-title">Invisible Aligners</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -98,7 +100,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Invisible Aligners <span>in Rajahmundry</span> <br> Discreet & Comfortable Teeth Straightening</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we provide high-quality invisible aligners in Rajahmundry for a confident, straighter smile. Our advanced aligners offer a comfortable and nearly invisible alternative to traditional braces.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality invisible aligners in Rajahmundry for a confident, straighter smile. Our advanced aligners offer a comfortable and nearly invisible alternative to traditional braces.</p>
         </div>
 
         <!-- STEP 01 -->
@@ -137,7 +139,7 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
                         <h3>Aligner Fabrication and Fitting</h3>
-                        <p>At Krishna Dental Cure, we offer expert wisdom tooth removal in Rajahmundry to relieve pain and prevent dental complications. Our painless procedure ensures a smooth recovery and improved oral health.</p>
+                        <p>Your 3D scans are used to make a series of custom clear aligners. At your fitting, the orthodontist checks that the first set sits comfortably on your teeth and shows you how to insert and remove the aligners.</p>
                     </div>
                 </div>
             </div>

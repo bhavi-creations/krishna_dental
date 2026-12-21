@@ -1,13 +1,17 @@
- <?php include 'header.php'; ?>
+<?php
+$pageTitle = 'Contact Us – Dental Clinic Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Krishna Denta Cure, Devi Chowk Circle, Jampet, Rajahmundry. Call or WhatsApp 92466 58770. Mon–Sat 10 AM–9 PM, Sun 10 AM–1 PM.';
+include 'header.php';
+?>
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/contact_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/contact_1.webp') ?>" alt="" class="img-fluid">
 
  <!-- <div class="breadcumb-wrapper ">
      <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_contact_slider.webp"></div>
 
      <div class="container z-index-common">
          <div class="breadcumb-content">
-             <h1 class="breadcumb-title">Contact Us</h1>
+             <h2 class="breadcumb-title">Contact Us</h2>
              <div class="breadcumb-menu-wrap">
                  <i class="far fa-home-lg"></i>
                  <ul class="breadcumb-menu">
@@ -135,7 +139,7 @@
 
         <!-- Heading -->
         <div class="contact_new_heading text-center">
-            <div class="contact_new_eyebrow">GET IN TOUCH</div>
+            <h1 class="contact_new_eyebrow">Contact Krishna Denta Cure</h1>
 
             <h2>We are here <span>for you!</span></h2>
 

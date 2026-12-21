@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Root Canal Treatment in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Root canal treatment to save an infected or painful tooth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Root Canal</h1>
+            <h2 class="breadcumb-title">Root Canal</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -28,13 +30,13 @@ include 'header.php';
 <!-- <section class="vs-service-wrapper space-top space-md-bottom">
     <div class="container">
 
-        <h1 class="text-center mb-5">
+        <h2 class="text-center mb-5">
 
-            Root Canal Treatment in Rajahmundry <br> Painless & Effective Dental Care</h1>
-        </h1>
+            Root Canal Treatment in Rajahmundry <br> Painless & Effective Dental Care
+        </h2>
         <p class="fs-md text-title mb-4 pb-2 text-center">
 
-            At Krishna Dental Cure, we offer advanced root canal treatment in Rajahmundry to save infected teeth and relieve pain. Our expert procedure restores your tooth’s function while ensuring a comfortable and painless experience.</p>
+            At Krishna Denta Cure, we offer advanced root canal treatment in Rajahmundry to save infected teeth and relieve pain. Our expert procedure restores your tooth’s function while ensuring a comfortable and painless experience.</p>
 
 
 
@@ -176,7 +178,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Dental Cure, we offer advanced root canal treatment in Rajahmundry to save infected teeth and relieve pain. Our expert procedure restores your tooth’s function while ensuring a comfortable and painless experience.
+                At Krishna Denta Cure, we offer advanced root canal treatment in Rajahmundry to save infected teeth and relieve pain. Our expert procedure restores your tooth’s function while ensuring a comfortable and painless experience.
             </p>
         </div>
 

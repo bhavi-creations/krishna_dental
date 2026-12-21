@@ -1,4 +1,8 @@
-<?php include 'header.php'; ?>
+<?php
+$pageTitle = 'About Us – Dentist in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'About Krishna Denta Cure, Devi Chowk, Rajahmundry: our team and approach to dental care, led by orthodontist Dr. B. Suresh Kumar. Call 92466 58770.';
+include 'header.php';
+?>
 
 <img src="<?= clinicAssetUrl('./assets/img/bg/about_1.webp') ?>" alt="about" class="img-fluid">
 
@@ -7,7 +11,7 @@
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_about_slider.webp"></div>
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">About Us</h1>
+            <h2 class="breadcumb-title">About Us</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -135,12 +139,13 @@
                     </div>
 
                     <div class="about_second_content">
-                        <div class="about_second_kicker">
-                            <span>About</span>
-                            <i></i>
-                        </div>
-
-                        <h2>Krishna <span>Denta Cure</span></h2>
+                        <h1>
+                            <span class="about_second_kicker">
+                                <span>About</span>
+                                <i></i>
+                            </span>
+                            Krishna <span>Denta Cure</span>
+                        </h1>
 
                         <p>
                             At Krishna Denta Cure, Rajahmundry, we deliver exceptional

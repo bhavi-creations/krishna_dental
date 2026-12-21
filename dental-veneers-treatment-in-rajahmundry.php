@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Dental Veneers in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Dental veneers to improve the shape and colour of front teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Dental Veneers</h1>
+            <h2 class="breadcumb-title">Dental Veneers</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -97,7 +99,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Dental Veneers <span>in Rajahmundry</span> – Transform Your Smile with Precision</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we offer high-quality dental veneers in Rajahmundry to enhance your smile by correcting discoloration, chips, and minor misalignment.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer high-quality dental veneers in Rajahmundry to enhance your smile by correcting discoloration, chips, and minor misalignment.</p>
         </div>
 
         <!-- STEP 01 -->

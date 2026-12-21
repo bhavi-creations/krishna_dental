@@ -1,11 +1,16 @@
 <?php
 $usesDoctorsStylesheet = true;
+$pageTitle = 'Dr. B. Suresh Kumar, Orthodontist | Krishna Denta Cure';
+$pageDescription = 'Meet Dr. B. Suresh Kumar, BDS, MDS (Orthodontics and Dentofacial Orthopedics), founder of Krishna Denta Cure, Devi Chowk, Rajahmundry.';
 include 'header.php';
 ?>
 
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/docote_1.webp') ?>" alt="about" class="img-fluid" width="1700" height="500">
+<div class="doctors_banner">
+    <img src="<?= clinicAssetUrl('./assets/img/bg/docote_1.webp') ?>" alt="" class="img-fluid" width="1700" height="500">
+    <h1>Our Dentists in Rajahmundry</h1>
+</div>
 
 
 
@@ -15,7 +20,7 @@ include 'header.php';
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentalcure_doctors_sider.webp"></div>
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title"> Doctors</h1>
+            <h2 class="breadcumb-title"> Doctors</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">

@@ -2,6 +2,8 @@
 $usesSlick = true;
 $usesScrollAnimations = true;
 $usesHomeStylesheet = true;
+$pageTitle = 'Best Dental Hospital in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Krishna Denta Cure, dental hospital at Devi Chowk, Rajahmundry, led by Dr. B. Suresh Kumar (MDS Orthodontics). Implants, root canal, braces. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
             <div class="container-style7">
                 <div class="banner-slide-content">
                     <div class="hero-content7">
-                        <h1 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h1>
+                        <h2 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h2>
                         <div class="feature-content">
                             <div class="hero-feature-box one" data-animation-in="fadeInRight" data-delay-in="0.2">
                                 <div class="icon"><img src="assets/img/brand/banner7-2.webp" alt=""></div>
@@ -39,7 +41,7 @@ include 'header.php';
             <div class="container-style7">
                 <div class="banner-slide-content">
                     <div class="hero-content7">
-                        <h1 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h1>
+                        <h2 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h2>
                         <div class="feature-content">
                             <div class="hero-feature-box one" data-animation-in="fadeInRight" data-delay-in="0.2">
                                 <div class="icon"><img src="assets/img/brand/banner7-2.webp" alt=""></div>
@@ -67,7 +69,7 @@ include 'header.php';
             <div class="container-style7">
                 <div class="banner-slide-content">
                     <div class="hero-content7">
-                        <h1 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h1>
+                        <h2 class="title" data-animation-in="fadeInRight" data-delay-in="0.1">Your Health<br> is Our Priority</h2>
                         <div class="feature-content">
                             <div class="hero-feature-box one" data-animation-in="fadeInRight" data-delay-in="0.2">
                                 <div class="icon"><img src="assets/img/brand/banner7-2.webp" alt=""></div>
@@ -126,7 +128,7 @@ include 'header.php';
                 <div class="about-content7">
                     <div class="title-area-three seven">
                         <span class="sub-title7">Welcome To</span>
-                        <h1>Krishna Denta Cure </h1>
+                        <h2>Krishna Denta Cure </h2>
 
                         <p>
                             At Krishna Denta Cure, Rajahmundry, we deliver exceptional dental care combining expertise, technology, and compassion. Led by Dr. B. Suresh Kumar (MDS, Orthodontist)—one of the best dentists in Rajahmundry—our skilled team ensures personalized and high-quality treatments for every patient. We use advanced dental technology for accurate diagnosis and painless procedures suitable for all age groups.</p>
@@ -207,7 +209,7 @@ include 'header.php';
             <span class="index_second_welcome_line" aria-hidden="true"></span>
           </div>
 
-          <h2 class="index_second_title">Krishna Denta Cure</h2>
+          <h1 class="index_second_title">Krishna Denta Cure – Dental Hospital in Rajahmundry</h1>
 
           <p class="index_second_text">
             At Krishna Denta Cure, Rajahmundry, we deliver exceptional dental care combining expertise, technology, and compassion. Led by Dr. B. Suresh Kumar (MDS, Orthodontist)—one of the best dentists in Rajahmundry—our skilled team ensures personalized and high-quality treatments for every patient. We use advanced dental technology for accurate diagnosis and painless procedures suitable for all age groups.
@@ -1323,7 +1325,7 @@ include 'header.php';
       <div class="index_fifth_doctors">
         <div class="index_fifth_cards">
           <article class="index_fifth_card">
-            <img src="<?= clinicAssetUrl('assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="About Image" class="img-fluid">
+            <img src="<?= clinicAssetUrl('assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="Dr. B. Suresh Kumar at Krishna Denta Cure" class="img-fluid">
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
               <h3>Dr. B.Suresh Kumar</h3>
@@ -1354,7 +1356,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/divya.webp') ?>" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/divya.webp') ?>" alt="Dr. Divya" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Divya</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1364,7 +1366,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/sravani.webp') ?>" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/sravani.webp') ?>" alt="Dr. Sravani" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. sravani</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -1426,7 +1428,7 @@ include 'header.php';
                 while ($row = $result->fetch_assoc()) {
                     $blog_id = $row['id'];
                     $blog_url = !empty($row['slug']) ? (preg_match('/^[a-zA-Z0-9_-]+$/D', $row['slug']) ? './' : 'fullblog.php?slug=') . rawurlencode($row['slug']) : 'fullblog.php?id=' . (int) $blog_id;
-                    $title = $row['title'];
+                    $title = htmlspecialchars($row['title'], ENT_QUOTES, 'UTF-8');
                     $main_content = $row['main_content'];
                     $main_image = $row['main_image'];
                     $video = $row['video'];
@@ -1449,9 +1451,9 @@ include 'header.php';
                     // If no video, display main image
                     elseif (!empty($main_image)) {
                         $main_image_path = clinicAssetUrl("./admin/uploads/photos/{$main_image}");
-                        echo "<img class='card-img-top img-fluid' src='{$main_image_path}' alt='Blog Image'>";
+                        echo "<img class='card-img-top img-fluid' src='{$main_image_path}' alt='{$title}'>";
                     }
-                    echo "<h5 class='card-title my-3'>" . htmlspecialchars($title) . "</h5>";
+                    echo "<h5 class='card-title my-3'>{$title}</h5>";
                     // Display a short portion of the blog content
                     $excerpt = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) $main_content), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
                     $excerpt = function_exists('mb_substr') ? mb_substr($excerpt, 0, 90, 'UTF-8') : substr($excerpt, 0, 90);

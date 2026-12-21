@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Wisdom Tooth Removal in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Wisdom tooth check-up and removal when a wisdom tooth causes pain or crowding, at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Wisdom Tooth Removal</h1>
+            <h2 class="breadcumb-title">Wisdom Tooth Removal</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -32,12 +34,12 @@ include 'header.php';
 
     <div class="container">
 
-        <h1 class="text-center mb-5">
+        <h2 class="text-center mb-5">
             Wisdom Tooth Removal in Rajahmundry <br> Safe & Painless Extraction
 
-        </h1>
+        </h2>
         <p class="fs-md text-title mb-4 pb-2 text-center">
-            At Krishna Dental Cure, we offer expert wisdom tooth removal in Rajahmundry to relieve pain and prevent dental complications. Our painless procedure ensures a smooth recovery and improved oral health.
+            At Krishna Denta Cure, we offer expert wisdom tooth removal in Rajahmundry to relieve pain and prevent dental complications. Our painless procedure ensures a smooth recovery and improved oral health.
 
         </p>
 
@@ -175,7 +177,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-            At Krishna Dental Cure, we offer expert wisdom tooth removal in Rajahmundry to relieve pain and prevent dental complications. Our painless procedure ensures a smooth recovery and improved oral health.
+            At Krishna Denta Cure, we offer expert wisdom tooth removal in Rajahmundry to relieve pain and prevent dental complications. Our painless procedure ensures a smooth recovery and improved oral health.
             </p>
         </div>
 

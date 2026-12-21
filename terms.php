@@ -1,5 +1,7 @@
 <?php
 $usesScrollAnimations = true;
+$pageTitle = 'Terms and Conditions | Krishna Denta Cure';
+$pageDescription = 'Terms and conditions for using the Krishna Denta Cure website and booking appointments online.';
 include 'header.php';
 ?>
 
@@ -8,12 +10,12 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Terms & Conditions</h1>
+            <h2 class="breadcumb-title">Terms and Conditions</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
                     <li><a href="home.php">Home</a></li>
-                    <li class="active">Terms & Conditions</li>
+                    <li class="active">Terms and Conditions</li>
                 </ul>
             </div>
         </div>
@@ -27,12 +29,12 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Terms & Conditions</h1>
+            <h1 class="breadcumb-title">Terms and Conditions</h1>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
                     <li><a href="home.php">Home</a></li>
-                    <li class="active">Terms & Conditions</li>
+                    <li class="active">Terms and Conditions</li>
                 </ul>
             </div>
         </div>
@@ -79,7 +81,7 @@ include 'header.php';
 
 <section>
     <div class="container">
-        <h1>Terms and Conditions</h1>
+        <h2 class="h1">Terms and Conditions</h2>
         <p>Last updated: October 25, 2025</p>
         <p>Please read these terms and conditions carefully before using Our Service.</p>
         <h2>Interpretation and Definitions</h2>
@@ -95,7 +97,7 @@ include 'header.php';
                 <p><strong>Country</strong> refers to: Andhra Pradesh, India</p>
             </li>
             <li>
-                <p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to krishna dental cure clinic.</p>
+                <p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to Krishna Denta Cure clinic.</p>
             </li>
             <li>
                 <p><strong>Device</strong> means any device that can access the Service such as a computer, a cell phone or a digital tablet.</p>
@@ -110,7 +112,7 @@ include 'header.php';
                 <p><strong>Third-party Social Media Service</strong> means any services or content (including data, information, products or services) provided by a third-party that may be displayed, included or made available by the Service.</p>
             </li>
             <li>
-                <p><strong>Website</strong> refers to krishna dental cure clinic, accessible from <a href="https://krishnadentacureclinic.com/" rel="external nofollow noopener" target="_blank">https://krishnadentacureclinic.com/</a></p>
+                <p><strong>Website</strong> refers to Krishna Denta Cure clinic, accessible from <a href="https://krishnadentacureclinic.com/" rel="external nofollow noopener" target="_blank">https://krishnadentacureclinic.com/</a></p>
             </li>
             <li>
                 <p><strong>You</strong> means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.</p>

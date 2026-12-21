@@ -16,20 +16,22 @@ $slots = [
     "07:00 PM - 08:00 PM",
     "08:00 PM - 09:00 PM"
 ];
-?>
 
-<?php include 'header.php'; ?>
+$pageTitle = 'Book a Dental Appointment in Rajahmundry';
+$pageDescription = 'Book your visit at Krishna Denta Cure, Devi Chowk, Rajahmundry, online or call 92466 58770. Mon–Sat 10 AM–9 PM, Sun 10 AM–1 PM.';
+include 'header.php';
+?>
 
 <img src="<?= clinicAssetUrl('./assets/img/bg/appointment_1.webp') ?>" alt="about" class="img-fluid">
 
 <!-- <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
-    <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;">Appointment</h1>
+    <h2 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;">Appointment</h2>
 </section> -->
 
 <section class="my-5 card_wrapper">
     <div class="container">
-        <h1 class="text-center">Appointment Form</h1>
+        <h1 class="text-center">Book an Appointment</h1>
         <div class="row">
             <div class="col-12">
                 <form id="appointmentForm" method="POST" action="save_appointment.php" class="row appointment-form mx-auto">

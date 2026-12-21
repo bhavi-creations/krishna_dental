@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Dental Crowns & Bridges in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Dental crowns and bridges to restore damaged or missing teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Dental Crown & Bridge</h1>
+            <h2 class="breadcumb-title">Dental Crown & Bridge</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -98,7 +100,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Dental Crown & Bridge <span>in Rajahmundry</span> <br> Restore Your Smile with Confidence</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we provide high-quality dental crowns and bridges in Rajahmundry to restore damaged or missing teeth, ensuring durability and a natural look.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality dental crowns and bridges in Rajahmundry to restore damaged or missing teeth, ensuring durability and a natural look.</p>
         </div>
 
         <!-- STEP 01 -->

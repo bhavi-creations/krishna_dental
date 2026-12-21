@@ -5680,6 +5680,7 @@
 
   .index_second_title {
     margin: 0 0 22px;
+    text-wrap: balance;
     color: #ffffff;
     font-size: clamp(48px, 4vw, 72px);
     line-height: 1.03;
@@ -7389,7 +7390,7 @@
     background: linear-gradient(90deg, #165a88, rgba(22, 90, 136, .08));
   }
 
-  .about_second_section .about_second_content h2 {
+  .about_second_section .about_second_content h1 {
     margin: 0 0 20px;
     color: #123d74;
     font-family: var(--title-font, "Quicksand", sans-serif);
@@ -7399,7 +7400,7 @@
     letter-spacing: -1.4px;
   }
 
-  .about_second_section .about_second_content h2 span {
+  .about_second_section .about_second_content h1 > span:last-child {
     color: #05aee4;
   }
 
@@ -7658,7 +7659,7 @@
       column-gap: 28px;
     }
 
-    .about_second_section .about_second_content h2 {
+    .about_second_section .about_second_content h1 {
       font-size: 46px;
     }
 
@@ -7710,7 +7711,7 @@
       font-size: 14px;
     }
 
-    .about_second_section .about_second_content h2 {
+    .about_second_section .about_second_content h1 {
       font-size: 41px;
     }
 
@@ -7857,7 +7858,7 @@
       width: 65px;
     }
 
-    .about_second_section .about_second_content h2 {
+    .about_second_section .about_second_content h1 {
       font-size: 37px;
       margin-bottom: 16px;
     }
@@ -7966,7 +7967,7 @@
       font-size: 31px;
     }
 
-    .about_second_section .about_second_content h2 {
+    .about_second_section .about_second_content h1 {
       font-size: 32px;
       letter-spacing: -.7px;
     }
@@ -8021,7 +8022,7 @@
       padding-right: 14px;
     }
 
-    .about_second_section .about_second_content h2 {
+    .about_second_section .about_second_content h1 {
       font-size: 28px;
     }
 
@@ -8361,7 +8362,7 @@
     line-height: 1.25;
   }
 
-  .services_new_section .services_new_heading h2 {
+  .services_new_section .services_new_heading h1 {
     margin: 0;
     color: #fff;
     font-family: var(--title-font, "Quicksand", sans-serif);
@@ -8372,7 +8373,8 @@
     text-shadow: 0 3px 15px rgba(0, 27, 80, .35);
   }
 
-  .services_new_section .services_new_heading h2 span {
+  .services_new_section .services_new_heading h1 span {
+    display: inline-block;
     color: #43dff5;
   }
 
@@ -8630,7 +8632,7 @@
       padding-right: 28px;
     }
 
-    .services_new_section .services_new_heading h2 {
+    .services_new_section .services_new_heading h1 {
       font-size: 43px;
     }
 
@@ -8666,7 +8668,7 @@
       padding-top: 44px;
     }
 
-    .services_new_section .services_new_heading h2 {
+    .services_new_section .services_new_heading h1 {
       font-size: 40px;
     }
 
@@ -8698,7 +8700,7 @@
       margin-bottom: 24px;
     }
 
-    .services_new_section .services_new_heading h2 {
+    .services_new_section .services_new_heading h1 {
       font-size: 38px;
     }
 
@@ -8741,7 +8743,7 @@
       padding-right: 18px;
     }
 
-    .services_new_section .services_new_heading h2 {
+    .services_new_section .services_new_heading h1 {
       font-size: 33px;
     }
 
@@ -8788,7 +8790,7 @@
       margin-bottom: 21px;
     }
 
-    .services_new_section .services_new_heading h2 {
+    .services_new_section .services_new_heading h1 {
       font-size: 29px;
     }
 
@@ -8856,7 +8858,7 @@
       padding-right: 14px;
     }
 
-    .services_new_section .services_new_heading h2 {
+    .services_new_section .services_new_heading h1 {
       font-size: 26px;
     }
 
@@ -9123,6 +9125,7 @@
   }
 
   .contact_new_section .contact_new_eyebrow {
+    text-transform: uppercase;
     color: #bceffc;
     font-size: 14px;
     font-weight: 600;
@@ -9982,7 +9985,7 @@
 
     .contact_new_section .contact_new_eyebrow {
       font-size: 10px;
-      letter-spacing: 5px;
+      letter-spacing: 1vw;
     }
 
     .contact_new_section .contact_new_heading_mark i {
@@ -13663,6 +13666,23 @@
    Root class: .doctor_second_section
    Designed to closely match the supplied reference image.
 ========================================================== */
+
+  .doctors_banner {
+    position: relative;
+    max-width: 1700px;
+    margin: 0 auto;
+  }
+
+  .doctors_banner h1 {
+    position: absolute;
+    top: 60.5%;
+    width: 100%;
+    margin: 0;
+    transform: translateY(-50%);
+    color: #021e48;
+    font-size: clamp(12px, 1.8vw, 32px);
+    text-align: center;
+  }
 
   .doctor_second_section {
     position: relative;

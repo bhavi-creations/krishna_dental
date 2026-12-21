@@ -21,12 +21,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <?php endif; ?>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>KrishnaDentaCure</title>
+    <title><?= htmlspecialchars($pageTitle ?? 'Krishna Denta Cure | Dental Hospital in Rajahmundry', ENT_QUOTES, 'UTF-8') ?></title>
     <meta name="author" content="Vecuro">
-    <meta name="description" content="Krishna Denta Cure, led by Dr. B. Suresh Kumar, offers comprehensive dental services in Rajahmundry, including implants, orthodontics, and cosmetic dentistry, utilizing advanced technology for painless treatments.">
+    <meta name="description" content="<?= htmlspecialchars($pageDescription ?? 'Krishna Denta Cure, dental hospital in Rajahmundry led by Dr. B. Suresh Kumar.', ENT_QUOTES, 'UTF-8') ?>">
 <?php
-    // Canonical: this page's own URL (Task 1). A page may set $canonical before including
-    // this header; a page that already printed its own tag sets $canonicalPrinted = true.
+    // A page can set its own canonical URL before including this header.
     if (!isset($canonical)) {
         $canonicalBase = 'https://krishnadentacureclinic.com';
         $canonicalPath = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
@@ -49,9 +48,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
     }
     ?>
-<?php if (empty($canonicalPrinted)): ?>
     <link rel="canonical" href="<?= htmlspecialchars($canonical, ENT_QUOTES) ?>" />
-<?php endif; ?>
 
     <meta name="robots" content="INDEX,FOLLOW">
 
@@ -189,7 +186,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <button class="vs-menu-toggle"><i class="fal fa-times"></i></button>
             <div class="mobile-logo">
                 <!-- <a href="home.php"><img src="assets/img/logo-mobile.webp" alt="Medixi"></a> -->
-                <a href="/"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Logo"></a>
+                <a href="/"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Krishna Denta Cure logo"></a>
 
             </div>
 
@@ -335,7 +332,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="row align-items-center justify-content-between">
                             <div class="col-auto">
                                 <div class="header8-logo">
-                                    <a href="home.php"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Logo"></a>
+                                    <a href="home.php"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Krishna Denta Cure logo"></a>
 
                                 </div>
                             </div>

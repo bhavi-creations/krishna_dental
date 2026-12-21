@@ -53,7 +53,6 @@ if (!empty($blog['slug']) && preg_match('/^[a-zA-Z0-9_-]+$/D', $blog['slug'])) {
 } else {
     $canonical = $canonicalBase . '/fullblog.php?id=' . (int) $blog['id'];
 }
-$canonicalPrinted = true; // printed in this page's <head>; header.php skips its own tag
 
 // Data mapping
 $blog_id = $blog['id'];
@@ -82,16 +81,14 @@ while ($row = $res->fetch_assoc()) {
     if ($row['reaction'] == 'dislike') $dislikes_count = $row['total'];
 }
 $count_stmt->close();
+
+$pageTitle = $title;
+$summary = html_entity_decode(strip_tags((string) $main_content), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+$summary = trim(preg_replace('/\s+/u', ' ', $summary));
+$pageDescription = preg_replace('/^(.{158}).{2,}$/u', '$1…', $summary !== '' ? $summary : $title);
+include 'header.php';
 ?>
 
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($title) ?></title>
-    <link rel="canonical" href="<?= htmlspecialchars($canonical, ENT_QUOTES) ?>" />
     <style>
         .fullblogs_section {
             padding-bottom: 30px;
@@ -507,11 +504,6 @@ $count_stmt->close();
             }
         }
     </style>
-</head>
-
-<body>
-
-    <?php include 'header.php'; ?>
 
     <main class="fullblogs_section">
         <section class="fullblog_hero">
@@ -648,8 +640,6 @@ $count_stmt->close();
             </div>
         </div>
     </section> -->
-    <?php include 'footer.php'; ?>
-
     <script>
         // Language Logic
         const enBtn = document.getElementById("english-btn");
@@ -702,7 +692,5 @@ $count_stmt->close();
         dislikeBtn.onclick = () => castVote('dislike');
 
     </script>
-</body>
-
-</html>
+<?php include 'footer.php'; ?>
 

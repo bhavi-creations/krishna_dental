@@ -1,5 +1,7 @@
 <?php
 $usesTeamSlider = true;
+$pageTitle = 'Dental Implants in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Replace missing teeth with dental implants at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
 include 'header.php';
 ?>
 
@@ -11,7 +13,7 @@ include 'header.php';
 
     <div class="container z-index-common">
         <div class="breadcumb-content">
-            <h1 class="breadcumb-title">Dental Implants</h1>
+            <h2 class="breadcumb-title">Dental Implants</h2>
             <div class="breadcumb-menu-wrap">
                 <i class="far fa-home-lg"></i>
                 <ul class="breadcumb-menu">
@@ -97,7 +99,7 @@ include 'header.php';
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">Dental Implants <span>in Rajahmundry</span> <br> Permanent Solution for Missing Teeth</h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Dental Cure, we provide high-quality dental implants in Rajahmundry to restore missing teeth with a natural look and long-lasting durability.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality dental implants in Rajahmundry to restore missing teeth with a natural look and long-lasting durability.</p>
         </div>
 
         <!-- STEP 01 -->
