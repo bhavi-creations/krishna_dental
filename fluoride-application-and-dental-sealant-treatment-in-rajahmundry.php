@@ -124,7 +124,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_1.webp') ?>" alt="Tooth cleaning and preparation for fluoride or sealant" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -133,7 +133,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_2.webp') ?>" alt="Fluoride treatment and dental sealant application" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -168,7 +168,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_3.webp') ?>" alt="Sealant curing, drying and final dental check" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

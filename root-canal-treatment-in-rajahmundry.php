@@ -200,7 +200,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_rootcanal_treatment_step1.webp') ?>"
-                         alt=""
+                         alt="Root canal diagnosis and dental X-ray preparation"
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
@@ -211,7 +211,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/root-canal-step-2.webp') ?>"
-                         alt=""
+                         alt="Root canal cleaning and disinfection procedure"
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
@@ -250,7 +250,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Root-canal-step-3.webp') ?>"
-                         alt=""
+                         alt="Root canal filling and tooth sealing step"
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>

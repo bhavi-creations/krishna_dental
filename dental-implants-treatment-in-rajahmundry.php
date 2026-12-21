@@ -122,7 +122,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-1.webp') ?>" alt="Dental implant placement in the jawbone" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -131,7 +131,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-2.webp') ?>" alt="Dental implant healing and osseointegration stage" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -166,7 +166,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Dental-implants-step-3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Dental-implants-step-3.webp') ?>" alt="Final dental crown attachment on implant" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

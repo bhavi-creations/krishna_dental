@@ -121,7 +121,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_1.webp') ?>" alt="Orthodontic consultation and bite assessment" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -130,7 +130,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_2.webp') ?>" alt="Dental braces and clear aligner placement" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -165,7 +165,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_3.webp') ?>" alt="Orthodontic review adjustments and retainers" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

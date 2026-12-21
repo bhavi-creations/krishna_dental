@@ -480,7 +480,7 @@ include 'header.php';
 
 
 
-<img src="<?= clinicAssetUrl('assets/img/about/krishnadental_team.webp') ?>" class="img-fluid w-100 d-block" alt="">
+<img src="<?= clinicAssetUrl('assets/img/about/krishnadental_team.webp') ?>" class="img-fluid w-100 d-block" alt="Dental team at Krishna Denta Cure in Rajahmundry">
 
 
 

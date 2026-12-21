@@ -120,7 +120,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_1.webp') ?>" alt="Dental scaling for plaque and tartar removal" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -129,7 +129,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Tooth polishing for surface stain removal" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -162,7 +162,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="Protective fluoride application after teeth cleaning" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
