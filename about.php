@@ -196,7 +196,7 @@ include 'header.php';
                     <div class="about_second_visual_glow" aria-hidden="true"></div>
 
                     <div class="about_second_image_card">
-                                                <img src="<?= clinicAssetUrl('assets/img/sized/hospital/kroshnadentacure_bad_breath_treatment_image_building_hospital.webp') ?>" alt="About Image" class="w-100">
+                                                <img src="<?= clinicAssetUrl('assets/img/sized/hospital/kroshnadentacure_bad_breath_treatment_image_building_hospital.webp') ?>" alt="Krishna Denta Cure clinic entrance and sign" class="w-100">
 
                     </div>
 

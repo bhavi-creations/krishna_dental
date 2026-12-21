@@ -122,7 +122,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_dentures_1.webp') ?>" alt="Oral examination and dental denture impressions" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_dentures_1.webp') ?>" alt="Dentist examining a patient with a dental mirror" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -131,7 +131,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_dentures_2.webp') ?>" alt="Denture trial fitting and bite adjustments" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_dentures_2.webp') ?>" alt="Lower denture displayed in a case" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -166,7 +166,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_dentures_3.webp') ?>" alt="Final custom denture placement and fit check" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_dentures_3.webp') ?>" alt="Lower denture positioned above implant attachments" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

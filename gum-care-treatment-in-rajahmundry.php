@@ -122,7 +122,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_gum_treatment_1.webp') ?>" alt="Gum disease diagnosis and deep cleaning" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_gum_treatment_1.webp') ?>" alt="Person pointing to the gums below the lower front teeth" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -131,7 +131,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_gum_treatment_2.webp') ?>" alt="Gum infection medication and clinical treatment" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_gum_treatment_2.webp') ?>" alt="Dental instrument removing deposits near the gumline" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -164,7 +164,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_gum_treatment_3.webp') ?>" alt="Long-term gum care and follow-up checkup" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_gum_treatment_3.webp') ?>" alt="Dentist examining teeth with a dental mirror" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

@@ -256,7 +256,7 @@ include 'header.php';
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step3.webp"
                          alt=""
                          class="my-2 img-fluid service_border_radius_images"> -->
-                <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_3.webp') ?>" alt="Wisdom tooth extraction healing and aftercare" class=" my-2 img-fluid service_border_radius_images">
+                <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_3.webp') ?>" alt="Diagram showing a blood clot in the socket after tooth extraction" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

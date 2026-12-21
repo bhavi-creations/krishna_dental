@@ -221,7 +221,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="Close-up of clean teeth and gums after cleaning" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="Close-up of the gumline above the upper teeth" class="w-100">
 
                         </div>
 
@@ -230,7 +230,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Teeth being polished with a rotating polishing cup" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="" class="w-100">
 
                         </div>
 

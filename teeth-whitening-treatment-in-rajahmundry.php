@@ -168,7 +168,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_whitneing_3.webp') ?>" alt="Teeth whitening light activation and final polishing" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_whitneing_3.webp') ?>" alt="Whitening lamp directed at the front teeth" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

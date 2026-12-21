@@ -123,7 +123,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_1.webp') ?>" alt="Comprehensive oral evaluation for full mouth rehabilitation" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_1.webp') ?>" alt="Close-up of discoloured and damaged front teeth" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -167,7 +167,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_3.webp') ?>" alt="Final bite adjustments and full mouth restoration check" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_3.webp') ?>" alt="Smile showing the upper and lower front teeth" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -225,7 +225,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_3.webp') ?>" alt="Types of dentures: complete, implant-retained and implant-supported" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_3.webp') ?>" alt="Complete, implant-retained and fixed or removable implant-supported dentures" class="w-100">
 
                         </div>
 
@@ -234,7 +234,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_4.webp') ?>" alt="Teeth with gaps before treatment and after treatment" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_4.webp') ?>" alt="Two views comparing the alignment and colour of front teeth" class="w-100">
 
                         </div>
 

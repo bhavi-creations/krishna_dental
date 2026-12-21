@@ -169,7 +169,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_3.webp') ?>" alt="Final dental crown and bridge bite fitting" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_3.webp') ?>" alt="Dental bridge supported by two neighbouring teeth" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>

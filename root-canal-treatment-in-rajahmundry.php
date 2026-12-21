@@ -250,7 +250,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Root-canal-step-3.webp') ?>"
-                         alt="Root canal filling and tooth sealing step"
+                         alt="Cross-section of a tooth showing the pulp and root canals"
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>

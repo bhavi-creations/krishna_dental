@@ -121,7 +121,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_1.webp') ?>" alt="Smile makeover assessment and treatment planning" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_1.webp') ?>" alt="Front teeth with gaps and uneven edges" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -165,7 +165,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_3.webp') ?>" alt="Final smile makeover adjustments and review" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_3.webp') ?>" alt="Close-up of a smile showing the upper front teeth" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
