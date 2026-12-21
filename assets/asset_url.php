@@ -50,9 +50,11 @@ function clinicRefreshPageCache(): void
         'samesite' => 'Lax',
     ])) {
         header('Cache-Control: private, no-store');
-        header('Clear-Site-Data: "cache"');
+        // header('Clear-Site-Data: "cache"');
     }
 }
+
+
 
 function clinicBlogImageUrl(string $filename): string
 {
