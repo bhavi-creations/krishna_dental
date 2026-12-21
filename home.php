@@ -103,8 +103,8 @@ include 'header.php';
 
 
 
-<video autoplay muted loop playsinline class="banner-video">
-    <source src="<?= clinicAssetUrl('assets/new_video.mp4') ?>" type="video/mp4" poster="assets/new_video_poster.jpg">
+<video  poster="assets/new_video_poster.jpg" autoplay muted loop playsinline class="banner-video">
+    <source src="<?= clinicAssetUrl('assets/new_video.mp4') ?>" type="video/mp4" >
     Your browser does not support the video tag.
 </video>
 
