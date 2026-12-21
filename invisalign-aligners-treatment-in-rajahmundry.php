@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
-$pageTitle = 'Invisalign & Clear Aligners Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Straighten teeth with clear aligners, including Invisalign, at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageTitle = 'Clear Aligners in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Explore clear aligners at Krishna Denta Cure in Rajahmundry. Learn about the 3D scan, how trays are fitted and how your dentist reviews tooth movement.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/invisible_aligners_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/invisible_aligners_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_wishdomteethremoval.webp"></div>
@@ -98,9 +98,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Invisible Aligners <span>in Rajahmundry</span> <br> Discreet & Comfortable Teeth Straightening</h1>
+            <h1 class="mb-0">
+                Clear Aligners <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality invisible aligners in Rajahmundry for a confident, straighter smile. Our advanced aligners offer a comfortable and nearly invisible alternative to traditional braces.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                Clear aligners are removable trays designed to move teeth gradually. At Krishna Denta Cure, we assess your bite and discuss whether aligners fit your treatment goals.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -112,14 +116,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
                         <h3>Consultation and 3D Scanning</h3>
-                        <p>Our experts assess your teeth and take precise 3D scans to design custom aligners that fit perfectly and align your teeth effectively.</p>
+                        <p>
+                            Your dentist assesses your bite and takes a 3D scan of your teeth to plan a series of clear aligners.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_invisible_aligners_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_invisible_aligners_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -128,7 +134,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_invisible_aligners_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_invisible_aligners_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -154,14 +160,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Progress Monitoring and Final Results</h3>
-                        <p>Regular check-ups track progress, and adjustments are made if needed. After treatment, retainers help maintain your perfect smile.</p>
+                        <p>
+                            At review visits, your dentist checks how your teeth are moving and adjusts the plan if needed. You will also discuss retainers.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_invisible_aligners_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_invisible_aligners_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -202,7 +210,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_1.webp') ?>" alt="Clear aligner being placed over the upper teeth" class="w-100">
                         </div>
 
                     </div>
@@ -210,16 +218,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_2.webp') ?>" alt="Clear aligner held above a dental model" class="w-100">
 
                         </div>
 
@@ -228,7 +227,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_3.webp') ?>" alt="Clear aligner being removed from the upper teeth" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Invisible_Aligners_4.webp') ?>" alt="Hand holding a clear aligner tray" class="w-100">
 
                         </div>
 

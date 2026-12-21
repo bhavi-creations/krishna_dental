@@ -2,8 +2,8 @@
 $usesSlick = true;
 $usesScrollAnimations = true;
 $usesHomeStylesheet = true;
-$pageTitle = 'Best Dental Hospital in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Krishna Denta Cure, dental hospital at Devi Chowk, Rajahmundry, led by Dr. B. Suresh Kumar (MDS Orthodontics). Implants, root canal, braces. Call 92466 58770.';
+$pageTitle = 'Dental Clinic in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Visit Krishna Denta Cure at Devi Chowk, Rajahmundry for dental checkups, root canal treatment, braces and implants. Meet the team or request a visit.';
 include 'header.php';
 ?>
 
@@ -191,8 +191,9 @@ include 'header.php';
           </div>
 
           <div class="index_second_experience_card top-animation">
+            <div class="index_second_experience_name">Dr. B. Suresh Kumar</div>
             <div class="index_second_experience_number">27+</div>
-            <div class="index_second_experience_text">Years Experience</div>
+            <div class="index_second_experience_text">Years of Dental Experience</div>
           </div>
 
           <div class="index_second_image_corner index_second_image_corner_one" aria-hidden="true"></div>
@@ -209,10 +210,10 @@ include 'header.php';
             <span class="index_second_welcome_line" aria-hidden="true"></span>
           </div>
 
-          <h1 class="index_second_title">Krishna Denta Cure – Dental Hospital in Rajahmundry</h1>
+          <h1 class="index_second_title">Dental Clinic in Rajahmundry</h1>
 
           <p class="index_second_text">
-            At Krishna Denta Cure, Rajahmundry, we deliver exceptional dental care combining expertise, technology, and compassion. Led by Dr. B. Suresh Kumar (MDS, Orthodontist)—one of the best dentists in Rajahmundry—our skilled team ensures personalized and high-quality treatments for every patient. We use advanced dental technology for accurate diagnosis and painless procedures suitable for all age groups.
+            Krishna Denta Cure is a dental clinic at Devi Chowk in Rajahmundry. Dr. B. Suresh Kumar and the team provide dental checkups, preventive care, orthodontics and treatment for damaged or missing teeth.
           </p>
 
           <p class="index_second_text index_second_text_second">
@@ -757,7 +758,7 @@ include 'header.php';
 
                     <div class="title-area-three seven review_title_area">
                         <span class="sub-title7 review_subtitle">know what our clients says</span>
-                        <h2>Here Are The <span>Reviews</span> Of Our Clients Have Shared With Us.</h2>
+                        <h2>What Our <span>Patients</span> Say</h2>
                     </div>
 
                     <div class="review_quote_mark">”</div>
@@ -1038,7 +1039,7 @@ include 'header.php';
                   <div class="index_fourth_feature_icon">
                     <i class="fas fa-tooth" aria-hidden="true"></i>
                   </div>
-                  <h4>Painless Treatments</h4>
+                  <h4>Comfort During Treatment</h4>
                 </div>
               </div>
             </div>
@@ -1300,7 +1301,7 @@ include 'header.php';
   <div class="container-fluid index_fifth_container">
     <div class="index_fifth_heading">
       <div class="eyebrow">Meet Our Team</div>
-      <h2>Certified and experienced<br><span>doctors</span> in our clinic</h2>
+      <h2>Meet Our <span>Dentists</span></h2>
       <p>Skilled Hands <b>|</b> Caring Hearts <b>|</b> Healthier Smiles</p>
     </div>
 
@@ -1328,7 +1329,7 @@ include 'header.php';
             <img src="<?= clinicAssetUrl('assets/img/about/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="Dr. B. Suresh Kumar at Krishna Denta Cure" class="img-fluid">
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
-              <h3>Dr. B.Suresh Kumar</h3>
+              <h3>Dr. B. Suresh Kumar</h3>
               <div class="index_fifth_role">MDS (Ortho)</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
               <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
@@ -1368,7 +1369,7 @@ include 'header.php';
           <article class="index_fifth_card">
             <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/about/sravani.webp') ?>" alt="Dr. Sravani" class="w-100"></div>
             <div class="index_fifth_card_body">
-              <h3>Dr. sravani</h3>
+              <h3>Dr. Sravani</h3>
               <div class="index_fifth_role">Surgeon</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
               <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
@@ -1406,7 +1407,7 @@ include 'header.php';
             <div class="col-md-10 col-lg-8 col-xl-6 wow fadeIn" data-wow-delay="400ms">
                 <div class="title-area-three text-center">
                     <span class="sub-title7">Our Blogs</span>
-                    <h2>You get every single<br> news feeds.</h2>
+                    <h2>Latest Dental Articles</h2>
                 </div>
             </div>
         </div>
@@ -1428,7 +1429,8 @@ include 'header.php';
                 while ($row = $result->fetch_assoc()) {
                     $blog_id = $row['id'];
                     $blog_url = !empty($row['slug']) ? (preg_match('/^[a-zA-Z0-9_-]+$/D', $row['slug']) ? './' : 'fullblog.php?slug=') . rawurlencode($row['slug']) : 'fullblog.php?id=' . (int) $blog_id;
-                    $title = htmlspecialchars($row['title'], ENT_QUOTES, 'UTF-8');
+                    require_once __DIR__ . '/blog_overrides.php';
+                    $title = htmlspecialchars(html_entity_decode(blog_display_title((int) $row['id'], (string) $row['title']), ENT_QUOTES | ENT_HTML5, 'UTF-8'), ENT_QUOTES, 'UTF-8');
                     $main_content = $row['main_content'];
                     $main_image = $row['main_image'];
                     $video = $row['video'];
@@ -1728,7 +1730,7 @@ include 'header.php';
                 <span></span>
             </div>
 
-            <h2>Frequently Ask Question <b>(FAQ)</b></h2>
+            <h2>Frequently Asked Questions</h2>
             <p class="index_sixth_subtitle">Clear Answers for a Healthier, Brighter Smile</p>
         </div>
 
@@ -1793,7 +1795,7 @@ include 'header.php';
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Yes, Krishna Denta Cure offers advanced, painless root canal treatments using modern techniques and equipment.
+                                Yes. Krishna Denta Cure offers root canal treatment in Rajahmundry. Your dentist will examine the tooth and explain the procedure and options for managing discomfort.
                             </div>
                         </div>
                     </div>
@@ -1825,12 +1827,12 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Who is the best dentist in Rajahmundry<br class="d-none d-md-block"> for clear aligners?</span>
+                            <span class="index_sixth_question">Who can I speak to about<br class="d-none d-md-block"> clear aligners?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Dr. B. Suresh Kumar, with over 25 years of experience, is a trusted name in Rajahmundry for orthodontics and cosmetic dental treatments, including clear aligners.
+                                Dr. B. Suresh Kumar has 27+ years of experience in dentistry. At a consultation, he can assess your teeth and bite and discuss whether clear aligners are suitable for you.
                             </div>
                         </div>
                     </div>

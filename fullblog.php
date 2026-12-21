@@ -1,6 +1,7 @@
 <?php
 // 1. Database Connection - Include path ni check cheskondi
 include './db.connection/db_connection.php';
+require_once __DIR__ . '/blog_overrides.php';
 
 // Identifier capture
 $blog_input = $_GET['slug'] ?? $_GET['id'] ?? '';
@@ -67,6 +68,17 @@ $telugu_full_content = $blog['telugu_full_content'];
 $section1_image = $blog['section1_image'];
 $service = $blog['service'];
 
+// Per-article SEO title, description, English H1 and link fixes (blog_overrides.php).
+$blog_override = blog_override((int) $blog_id);
+$stored_title = $title;
+$title = blog_display_title((int) $blog_id, (string) $title);
+if (!empty($blog_override['en'])) {
+    [[$main_content, $full_content]] = blog_apply_edits([$main_content, $full_content], $blog_override['en']);
+}
+if (!empty($blog_override['te'])) {
+    [[$telugu_main_content, $telugu_full_content]] = blog_apply_edits([$telugu_main_content, $telugu_full_content], $blog_override['te']);
+}
+
 $stmt->close();
 
 // 3. Fetch Likes/Dislikes
@@ -82,10 +94,10 @@ while ($row = $res->fetch_assoc()) {
 }
 $count_stmt->close();
 
-$pageTitle = $title;
+$pageTitle = $blog_override['seo_title'] ?? html_entity_decode(strip_tags((string) $title), ENT_QUOTES | ENT_HTML5, 'UTF-8');
 $summary = html_entity_decode(strip_tags((string) $main_content), ENT_QUOTES | ENT_HTML5, 'UTF-8');
-$summary = trim(preg_replace('/\s+/u', ' ', $summary));
-$pageDescription = preg_replace('/^(.{158}).{2,}$/u', '$1…', $summary !== '' ? $summary : $title);
+// Saved description first; otherwise complete sentences from the article (never cut mid-sentence).
+$pageDescription = $blog_override['description'] ?? blog_summary_description($summary, html_entity_decode(strip_tags((string) $title), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
 include 'header.php';
 ?>
 
@@ -524,7 +536,7 @@ include 'header.php';
 
                 <h1 class="blog-title">
                     <span id="title-en"><?= $title ?></span>
-                    <span id="title-te" style="display:none;"><?= $telugu_TeTitle = !empty($telugu_title) ? $telugu_title : $title ?></span>
+                    <span id="title-te" style="display:none;"><?= $telugu_TeTitle = !empty($telugu_title) ? $telugu_title : $stored_title ?></span>
                 </h1>
             </div>
         </section>
@@ -611,7 +623,8 @@ include 'header.php';
                     if ($result->num_rows > 0) {
                         while ($row = $result->fetch_assoc()) {
                             $sidebar_image_path = !empty($row['main_image']) ? "./admin/uploads/photos/" . rawurlencode($row['main_image']) : "https://mailrelay.com/wp-content/uploads/2018/03/que-es-un-blog-1.png";
-                            $title_short = strlen($row['title']) > 50 ? substr($row['title'], 0, 50) . '...' : $row['title'];
+                            $row_title = blog_display_title((int) $row['id'], (string) $row['title']);
+                            $title_short = mb_strlen($row_title) > 50 ? mb_substr($row_title, 0, 50) . '...' : $row_title;
                             $related_title = htmlspecialchars($title_short, ENT_QUOTES, 'UTF-8');
                             $related_image = htmlspecialchars($sidebar_image_path, ENT_QUOTES, 'UTF-8');
                             $related_url = !empty($row['slug']) ? (preg_match('/^[a-zA-Z0-9_-]+$/D', $row['slug']) ? './' : 'fullblog.php?slug=') . rawurlencode($row['slug']) : 'fullblog.php?id=' . (int) $row['id'];

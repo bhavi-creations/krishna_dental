@@ -1,11 +1,11 @@
 <?php
 $usesTeamSlider = true;
-$pageTitle = 'Braces & Orthodontics in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Braces and orthodontic treatment by orthodontist Dr. B. Suresh Kumar at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageTitle = 'Braces and Orthodontics in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Explore braces and clear aligners at Krishna Denta Cure in Rajahmundry. See how the team plans orthodontic care, reviews progress and discusses retainers.';
 include 'header.php';
 ?>
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/Orthodontic_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/Orthodontic_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Orthodontic_Treatment.webp"></div>
@@ -96,9 +96,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Orthodontic Treatment <span>in Rajahmundry</span> <br> Perfectly Aligned Teeth for a Confident Smile</h1>
+            <h1 class="mb-0">
+                Braces and Orthodontic Treatment <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer expert orthodontic treatment in Rajahmundry to correct misaligned teeth and jaw issues, improving both aesthetics and function.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                At Krishna Denta Cure, we examine how your teeth meet and discuss whether braces or clear aligners suit your needs. Your plan includes review visits and advice on retainers.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -117,7 +121,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -126,7 +130,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -152,14 +156,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Regular Adjustments and Retention</h3>
-                        <p>Periodic check-ups ensure proper progress. After treatment, retainers help maintain your newly aligned smile.</p>
+                        <p>
+                            At review visits, your orthodontist checks how your teeth are moving. At the end of treatment, you can discuss a retainer plan.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_Orthodontic_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -200,7 +206,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_1.webp') ?>" alt="Metal braces with an elastic band attached to the brackets" class="w-100">
                         </div>
 
                     </div>
@@ -208,7 +214,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_2.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_2.webp') ?>" alt="Close-up of metal brackets and archwire on the front teeth" class="w-100">
                         </div>
 
                     </div>
@@ -216,7 +222,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_3.webp') ?>" alt="Dental model with braces beside orthodontic instruments" class="w-100">
                         </div>
 
                     </div>
@@ -224,7 +230,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Orthodontic_Treatment_4.webp') ?>" alt="Dentist checking braces with a mouth mirror" class="w-100">
                         </div>
 
                     </div>

@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Dental Veneers in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Dental veneers to improve the shape and colour of front teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Considering veneers for chips or discolouration? Learn how Krishna Denta Cure in Rajahmundry assesses your teeth, prepares veneers and checks the fit.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/dental-veneers_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/dental-veneers_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Dental_Veneers.webp"></div>
@@ -97,9 +97,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Dental Veneers <span>in Rajahmundry</span> – Transform Your Smile with Precision</h1>
+            <h1 class="mb-0">
+                Dental Veneers <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer high-quality dental veneers in Rajahmundry to enhance your smile by correcting discoloration, chips, and minor misalignment.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                At Krishna Denta Cure, we discuss the changes you would like to make to the shape or colour of your teeth. We then check whether veneers are a suitable option.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -118,7 +122,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_veneers_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_veneers_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -127,7 +131,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_veneers_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_veneers_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -153,14 +157,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Bonding and Final Adjustments</h3>
-                        <p>The veneers are securely bonded to your teeth, ensuring a natural appearance and long-lasting durability.</p>
+                        <p>
+                            Your dentist checks the shape and shade of the veneers with you before bonding them and reviewing your bite.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_veneers_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_veneers_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -201,7 +207,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_1.webp') ?>" alt="Thin veneers positioned in front of the upper front teeth" class="w-100">
                         </div>
 
                     </div>
@@ -209,16 +215,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_2.webp') ?>" alt="Veneer held on an applicator before bonding to a front tooth" class="w-100">
 
                         </div>
 
@@ -227,7 +224,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_3.webp') ?>" alt="Close-up of a veneer on an upper front tooth" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Veneers_4.webp') ?>" alt="Veneer being placed on an upper front tooth with an applicator" class="w-100">
 
                         </div>
 

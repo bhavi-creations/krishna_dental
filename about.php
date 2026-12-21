@@ -1,10 +1,10 @@
 <?php
-$pageTitle = 'About Us – Dentist in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'About Krishna Denta Cure, Devi Chowk, Rajahmundry: our team and approach to dental care, led by orthodontist Dr. B. Suresh Kumar. Call 92466 58770.';
+$pageTitle = 'About Krishna Denta Cure | Rajahmundry Dental Clinic';
+$pageDescription = 'Get to know Krishna Denta Cure in Rajahmundry, meet founder Dr. B. Suresh Kumar and see how the team approaches dental care at Devi Chowk.';
 include 'header.php';
 ?>
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/about_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/about_1.webp') ?>" alt="" class="img-fluid">
 
 
 <!-- <div class="breadcumb-wrapper ">
@@ -148,12 +148,9 @@ include 'header.php';
                         </h1>
 
                         <p>
-                            At Krishna Denta Cure, Rajahmundry, we deliver exceptional
-                            dental care combining expertise, technology, and compassion.
-                            Led by Dr. B. Suresh Kumar (MDS, Orthodontist), our skilled
-                            team ensures personalized and high-quality treatments. We use
-                            advanced dental technology for accurate diagnosis and painless
-                            procedures for all age groups.
+                            Dr. B. Suresh Kumar founded Krishna Denta Cure in Rajahmundry.
+                            Our team explains the findings from each examination, discusses
+                            treatment options and answers questions about care at home.
                         </p>
 
                         <p>
@@ -309,12 +306,16 @@ include 'header.php';
 
                         <div class="media-body about_third_stat_content">
 
+                            <p class="text-title fs-md fw-medium mb-3">
+                                Dr. B. Suresh Kumar
+                            </p>
+
                             <h2 class="mt-n2 mb-0 text-theme">
                                 27+
                             </h2>
 
                             <p class="text-title fs-md fw-medium mb-0">
-                                Years Of Experience
+                                Years of Dental Experience
                             </p>
 
                         </div>
@@ -559,7 +560,7 @@ include 'header.php';
                                     <i class="fas fa-tooth" aria-hidden="true"></i>
                                 </span>
                                 <div class="media-body">
-                                    <h3>Painless<br>Treatments</h3>
+                                    <h3>Comfort During<br>Treatment</h3>
                                 </div>
                             </div>
                         </div>

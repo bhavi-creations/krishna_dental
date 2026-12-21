@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Dental Treatments in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Implants, root canal, braces, aligners, crowns, veneers, whitening and more at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Explore dental treatments at Krishna Denta Cure in Rajahmundry, from cleaning and gum care to braces, crowns and implants. Choose a service to see the steps.';
 include 'header.php';
 ?>
 
@@ -21,7 +21,7 @@ include 'header.php';
     </div>
 </div> -->
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/services_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/services_1.webp') ?>" alt="" class="img-fluid">
 
 
 <!-- <img src="assets/img/bg/ptn_top.webp" alt=""> -->

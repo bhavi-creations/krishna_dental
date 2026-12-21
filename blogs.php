@@ -1,5 +1,6 @@
 <?php
 include './db.connection/db_connection.php';
+require_once __DIR__ . '/blog_overrides.php';
 
 // Service filter
 $service = isset($_GET['service']) ? $_GET['service'] : '';
@@ -25,8 +26,8 @@ if (!empty($service)) {
 $stmt->execute();
 $result = $stmt->get_result();
 
-$pageTitle = 'Dental Care Blog | Krishna Denta Cure';
-$pageDescription = 'Answers on implants, braces, aligners, root canals and everyday oral care from the dental team at Krishna Denta Cure, Rajahmundry.';
+$pageTitle = 'Dental Care Blog | Krishna Denta Cure, Rajahmundry';
+$pageDescription = 'Read the Krishna Denta Cure blog in English or Telugu. Explore oral hygiene, aligners, tooth replacement and questions to ask at your next dental visit.';
 include 'header.php';
 ?>
 
@@ -83,7 +84,7 @@ include 'header.php';
   }
 
   /* 4. Blog Titles Styling */
-  main.blog_section_stylings h5.box-title,
+  main.blog_section_stylings h2.box-title,
   main.blog_section_stylings a.box-title {
     color: #ffffff !important;
     font-size: 18px !important;
@@ -169,19 +170,22 @@ include 'header.php';
               // ✅ Safe preview (Quill content → text)
               $preview = substr(strip_tags(html_entity_decode($row['main_content'])), 0, 100);
 
+              // ✅ Revised English heading (blog_overrides.php), also used as the thumbnail alt text
+              $card_title = htmlspecialchars(html_entity_decode(strip_tags(blog_display_title((int) $row['id'], (string) $row['title'])), ENT_QUOTES | ENT_HTML5, 'UTF-8'), ENT_QUOTES, 'UTF-8');
+
               echo "
               <div class='grid-item col-sm-12 col-lg-4 mb-5'>
                   <div class='post-box card_bg_div_box'>
                       <figure>
                           <a href='{$final_url}'>
-                              <img src='{$image_path}' alt='Blog Image' class='img-fluid blog_box_image'>
+                              <img src='{$image_path}' alt='{$card_title}' class='img-fluid blog_box_image'>
                           </a>
                       </figure>
 
                       <div class='box-content'>
-                          <h5 class='box-title'>
-                              <a class='box-title' href='{$final_url}'>" . htmlspecialchars($row['title']) . "</a>
-                          </h5>
+                          <h2 class='box-title'>
+                              <a class='box-title' href='{$final_url}'>{$card_title}</a>
+                          </h2>
 
                           <p class='post-desc mt-3' style='text-align: justify;'>
                               {$preview}...

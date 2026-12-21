@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Privacy Policy | Krishna Denta Cure';
-$pageDescription = 'How Krishna Denta Cure, Rajahmundry, collects, uses and protects the personal details you share on this website.';
+$pageDescription = 'Read how the Krishna Denta Cure website collects and uses personal data, how information is shared and how to contact the clinic about privacy.';
 include 'header.php';
 ?>
 
@@ -40,7 +40,6 @@ include 'header.php';
 </div>
 <section>
     <div class="container">
-        <h2 class="h1">Privacy Policy</h2>
         <p>Last updated: October 25, 2025</p>
         <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
         <p>We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the <a href="https://www.termsfeed.com/privacy-policy-generator/" target="_blank">Privacy Policy Generator</a>.</p>

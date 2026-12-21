@@ -1,7 +1,7 @@
 <?php
 $usesDoctorsStylesheet = true;
-$pageTitle = 'Dr. B. Suresh Kumar, Orthodontist | Krishna Denta Cure';
-$pageDescription = 'Meet Dr. B. Suresh Kumar, BDS, MDS (Orthodontics and Dentofacial Orthopedics), founder of Krishna Denta Cure, Devi Chowk, Rajahmundry.';
+$pageTitle = 'Our Dentists in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Dr. B. Suresh Kumar has 27+ years of experience in dentistry. Meet him and the dental team at Krishna Denta Cure in Rajahmundry.';
 include 'header.php';
 ?>
 
@@ -59,7 +59,7 @@ include 'header.php';
                             <h2 class="h1 mb-3">Dr. B. Suresh Kumar MDS (Ortho)</h2>
                         </div>
                         <div class="col-xl-10">
-                            <p class="mb-4">Dr. B Suresh Kumar is a highly respected dentist based in Rajahmundry with over 27 years of experience. He specializes in dental surgery, orthodontics, dentofacial orthopedics, and implants. Dr. Kumar completed his BDS from Karnataka Dental College in 1998 and his MDS in Orthodontics and Dentofacial Orthopedics from Lenora Institute of Dental Sciences in 2018. He is the founder of Krishna Denta Cure.</p>
+                            <p class="mb-4">Dr. B. Suresh Kumar has 27+ years of experience in dentistry. He specializes in dental surgery, orthodontics, dentofacial orthopedics, and implants. Dr. Kumar completed his BDS from Karnataka Dental College in 1998 and his MDS in Orthodontics and Dentofacial Orthopedics from Lenora Institute of Dental Sciences in 2018. He is the founder of Krishna Denta Cure.</p>
                         </div>
                     </div>
 
@@ -108,7 +108,7 @@ include 'header.php';
           </h2>
 
           <p class="doctor_second_description">
-            Dr. B Suresh Kumar is a highly respected dentist based in Rajahmundry with over 27 years of experience. He specializes in dental surgery, orthodontics, dentofacial orthopedics, and implants. Dr. Kumar completed his BDS from Karnataka Dental College in 1998 and his MDS in Orthodontics and Dentofacial Orthopedics from Lenora Institute of Dental Sciences in 2018. He is the founder of Krishna Denta Cure.
+            Dr. B. Suresh Kumar has 27+ years of experience in dentistry. He specializes in dental surgery, orthodontics, dentofacial orthopedics, and implants. Dr. Kumar completed his BDS from Karnataka Dental College in 1998 and his MDS in Orthodontics and Dentofacial Orthopedics from Lenora Institute of Dental Sciences in 2018. He is the founder of Krishna Denta Cure.
           </p>
 
           <div class="doctor_second_note_left" aria-hidden="true">
@@ -145,8 +145,9 @@ include 'header.php';
             <span class="doctor_second_star doctor_second_star_frame_right" aria-hidden="true"></span>
 
             <div class="doctor_second_experience">
+              <small>Dr. B. Suresh Kumar</small>
               <strong>27+</strong>
-              <span>Years of Experience</span>
+              <span>Years of Dental Experience</span>
               <i></i>
             </div>
           </div>
@@ -387,7 +388,7 @@ include 'header.php';
   <div class="container-fluid index_fifth_container">
     <div class="index_fifth_heading">
       <div class="eyebrow">Meet Our Team</div>
-      <h2>Certified and experienced<br><span>doctors</span> in our clinic</h2>
+      <h2>Meet Our <span>Dentists</span></h2>
       <p>Skilled Hands <b>|</b> Caring Hearts <b>|</b> Healthier Smiles</p>
     </div>
 
@@ -412,10 +413,10 @@ include 'header.php';
       <div class="index_fifth_doctors">
         <div class="index_fifth_cards">
           <article class="index_fifth_card">
-            <img src="<?= clinicAssetUrl('assets/img/sized/team/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="About Image" class="img-fluid">
+            <img src="<?= clinicAssetUrl('assets/img/sized/team/Dr-B-Suresh-Kumar-MDS_krishnadentacure__doctor.webp') ?>" alt="Dr. B. Suresh Kumar" class="img-fluid">
             <!-- <div class="index_fifth_card_img"><img src="assets/img/about/Dr-Malathi-Chakravarthy_krishnadentacure__doctor.webp" alt="Dr. Malathi Chakravarthy"></div> -->
             <div class="index_fifth_card_body">
-              <h3>Dr. B.Suresh Kumar</h3>
+              <h3>Dr. B. Suresh Kumar</h3>
               <div class="index_fifth_role">MDS (Ortho)</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
               <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
@@ -443,7 +444,7 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/divya.webp') ?>" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/divya.webp') ?>" alt="Dr. Divya" class="w-100"></div>
             <div class="index_fifth_card_body">
               <h3>Dr. Divya</h3>
               <div class="index_fifth_role">Surgeon</div>
@@ -453,9 +454,9 @@ include 'header.php';
           </article>
 
           <article class="index_fifth_card">
-            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/sravani.webp') ?>" alt="Team Area" class="w-100"></div>
+            <div class="index_fifth_card_img"><img src="<?= clinicAssetUrl('assets/img/sized/team/sravani.webp') ?>" alt="Dr. Sravani" class="w-100"></div>
             <div class="index_fifth_card_body">
-              <h3>Dr. sravani</h3>
+              <h3>Dr. Sravani</h3>
               <div class="index_fifth_role">Surgeon</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
               <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>

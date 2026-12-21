@@ -505,7 +505,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="col-lg-3">
                         <div class="header_section_hours">
                             <i class="far fa-clock" aria-hidden="true"></i>
-                            <span>Monday - Saturday 10:00 — 9:00</span>
+                            <span>Monday to Saturday, 10:00 a.m. to 9:00 p.m.<br>Sunday, 10:00 a.m. to 1:00 p.m.</span>
                         </div>
                     </div>
 

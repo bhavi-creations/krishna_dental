@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Wisdom Tooth Removal in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Wisdom tooth check-up and removal when a wisdom tooth causes pain or crowding, at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Considering wisdom tooth removal in Rajahmundry? Read how Krishna Denta Cure assesses the tooth, plans the extraction and explains care after the visit.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/wisdom_tooth_removal_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/wisdom_tooth_removal_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_wishdomteethremoval.webp"></div>
@@ -173,11 +173,11 @@ include 'header.php';
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">
-                Wisdom Tooth Removal <span>in Rajahmundry</span> <br> Safe & Painless Extraction
+                Wisdom Tooth Removal <span>in Rajahmundry</span>
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-            At Krishna Denta Cure, we offer expert wisdom tooth removal in Rajahmundry to relieve pain and prevent dental complications. Our painless procedure ensures a smooth recovery and improved oral health.
+                At Krishna Denta Cure, we examine the position of your wisdom tooth and discuss whether removal is needed. If it is, we explain the procedure and aftercare.
             </p>
         </div>
 
@@ -191,7 +191,7 @@ include 'header.php';
                         <div class="service_premium_step_label">Step 1:</div>
                         <h3>Diagnosis and Preparation</h3>
                         <p>
-                            We assess your wisdom tooth with X-rays to determine its position. Local anesthesia is administered to ensure a painless procedure.
+                            Your dentist checks the position of the wisdom tooth on an X-ray and discusses the anaesthetic plan with you.
                         </p>
                     </div>
                 </div>
@@ -200,9 +200,9 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step1.webp"
-                         alt="Service Image"
+                         alt=""
                          class="my-2 img-fluid service_border_radius_images"> -->
-                   <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                   <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
 
                 </div>
             </div>
@@ -213,9 +213,9 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step2.webp"
-                         alt="Service Image"
+                         alt=""
                          class="my-2 img-fluid service_border_radius_images"> -->
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
 
                 </div>
             </div>
@@ -245,7 +245,7 @@ include 'header.php';
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Healing and Aftercare</h3>
                         <p>
-                          The area is cleaned, and stitches are placed if required. We provide aftercare instructions to ensure a quick and smooth recovery.
+                            Your dentist cleans the area and places stitches if needed. You will receive aftercare instructions and advice on when to contact the clinic.
                         </p>
                     </div>
                 </div>
@@ -254,9 +254,9 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <!-- <img src="assets/img/services_steps/krishnadentacure_services_rootcanal_treatment_step3.webp"
-                         alt="Service Image"
+                         alt=""
                          class="my-2 img-fluid service_border_radius_images"> -->
-                <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_wisdomtooth_removal_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -297,7 +297,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_1.webp') ?>" alt="Wisdom tooth erupting at an angle behind the lower molars" class="w-100">
                         </div>
 
                     </div>
@@ -305,7 +305,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_2_image.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_2_image.webp') ?>" alt="Diagram of an impacted wisdom tooth behind the first and second molars" class="w-100">
                         </div>
 
                     </div>
@@ -313,7 +313,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_3.webp') ?>" alt="X-ray style illustration of a painful impacted wisdom tooth" class="w-100">
                         </div>
 
                     </div>
@@ -321,7 +321,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Wisdom_Tooth_Removal_4.webp') ?>" alt="Dental forceps removing a wisdom tooth" class="w-100">
                         </div>
 
                     </div>

@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Smile Makeover in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Smile makeover combining whitening, veneers, aligners or crowns at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Plan a smile makeover at Krishna Denta Cure in Rajahmundry. Explore how the team assesses your goals and combines cosmetic and restorative options.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/smile_makeover_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/smile_makeover_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Smile_Makeover.webp"></div>
@@ -96,9 +96,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Smile Makeover <span>in Rajahmundry</span> <br> Achieve a Perfect, Radiant Smile</h1>
+            <h1 class="mb-0">
+                Smile Makeover <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer customized smile makeovers in Rajahmundry to enhance your smile using advanced cosmetic and restorative treatments.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                A smile makeover starts with what you would like to change. At Krishna Denta Cure, we assess your teeth and discuss which cosmetic or restorative treatments may suit you.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -117,7 +121,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -126,7 +130,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -152,14 +156,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Final Adjustments and Smile Reveal</h3>
-                        <p>We ensure proper fit and aesthetics, making final refinements for a stunning and confident smile.</p>
+                        <p>
+                            Your dentist checks how the restorations look and how your teeth meet, then discusses any final adjustments with you.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_smile_akeover_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -201,7 +207,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_1.webp') ?>" alt="Smile design guide lines drawn over a smile" class="w-100">
                         </div>
 
                     </div>
@@ -209,16 +215,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_2.webp') ?>" alt="Discoloured, uneven teeth shown above a smile after treatment" class="w-100">
 
                         </div>
 
@@ -227,7 +224,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_3.webp') ?>" alt="Close-up of a smile with even, white teeth" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Smile_Makeover_4.webp') ?>" alt="Crooked, discoloured teeth shown above the same teeth after treatment" class="w-100">
 
                         </div>
 

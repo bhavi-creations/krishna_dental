@@ -1,11 +1,11 @@
 <?php
 $usesTeamSlider = true;
-$pageTitle = 'Teeth Cleaning & Scaling in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Teeth cleaning and scaling to remove plaque and tartar and keep gums healthy at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageTitle = 'Teeth Cleaning in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Find out what happens during teeth cleaning at Krishna Denta Cure in Rajahmundry, including scaling to remove tartar and polishing for surface stains.';
 include 'header.php';
 ?>
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/teeth_cleanaing_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/teeth_cleanaing_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_teethcleaning.webp"></div>
@@ -95,9 +95,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Teeth Cleaning <span>in Rajahmundry</span> <br> Brighten Your Smile with Expert Care</h1>
+            <h1 class="mb-0">
+                Teeth Cleaning and Scaling <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer professional teeth cleaning in Rajahmundry to remove plaque, tartar, and stains, ensuring a healthy and radiant smile.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                At Krishna Denta Cure, professional teeth cleaning focuses on plaque and tartar removal. Your dentist can also discuss polishing for surface stains and care between visits.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -116,7 +120,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -125,7 +129,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -158,7 +162,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -200,7 +204,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_1.webp') ?>" alt="Ultrasonic scaler removing tartar and stains from the lower front teeth" class="w-100">
                         </div>
 
                     </div>
@@ -208,16 +212,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Teeth being polished with a rotating polishing cup" class="w-100">
 
                         </div>
 
@@ -226,7 +221,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_3.webp') ?>" alt="Close-up of clean teeth and gums after cleaning" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_teeth_cleaning_2.webp') ?>" alt="Teeth being polished with a rotating polishing cup" class="w-100">
 
                         </div>
 

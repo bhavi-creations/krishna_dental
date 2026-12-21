@@ -1,11 +1,11 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Dental Implants in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Replace missing teeth with dental implants at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Considering dental implants in Rajahmundry? See how Krishna Denta Cure explains implant placement, healing and fitting a crown to replace a missing tooth.';
 include 'header.php';
 ?>
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/dental_implants_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/dental_implants_1.webp') ?>" alt="" class="img-fluid">
 
 
 <!-- <div class="breadcumb-wrapper ">
@@ -97,9 +97,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Dental Implants <span>in Rajahmundry</span> <br> Permanent Solution for Missing Teeth</h1>
+            <h1 class="mb-0">
+                Dental Implants <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality dental implants in Rajahmundry to restore missing teeth with a natural look and long-lasting durability.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                At Krishna Denta Cure, we assess your teeth, gums and jaw before discussing an implant. Your dentist will explain placement, healing and how a replacement tooth is fitted.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -118,7 +122,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -127,7 +131,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/dental-implants-step-2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -138,7 +142,9 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
                         <h3>Healing and Osseointegration</h3>
-                        <p>The implant fuses with the jawbone over a few months, ensuring stability and strength.</p>
+                        <p>
+                            As the area heals, your dentist checks how the implant is integrating with the surrounding bone before planning the next stage.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -160,7 +166,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Dental-implants-step-3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Dental-implants-step-3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -201,7 +207,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_1.webp') ?>" alt="Single tooth implant diagram showing the implant post, abutment and crown" class="w-100">
                         </div>
 
                     </div>
@@ -209,16 +215,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_2.webp') ?>" alt="Cross-section of a dental implant placed in the jawbone between natural teeth" class="w-100">
 
                         </div>
 
@@ -227,7 +224,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_3.webp') ?>" alt="Full-arch denture attached to implants in the lower jaw" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Dental_Implants_4.webp') ?>" alt="Implant post in a gap in the lower front teeth before the crown is fitted" class="w-100">
 
                         </div>
 

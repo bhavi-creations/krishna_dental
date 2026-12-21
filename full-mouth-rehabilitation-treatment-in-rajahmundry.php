@@ -1,13 +1,13 @@
 <?php
 $usesTeamSlider = true;
-$pageTitle = 'Full Mouth Rehabilitation Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Full mouth rehabilitation to restore many damaged or missing teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageTitle = 'Full Mouth Rehabilitation, Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Learn how Krishna Denta Cure in Rajahmundry plans full mouth rehabilitation, from checking your bite to discussing crowns, bridges and other restorations.';
 include 'header.php';
 ?>
 
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/full_mouth_rehabilitation_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/full_mouth_rehabilitation_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Full_Mouth_Rehabilitation_Treatment.webp"></div>
@@ -98,9 +98,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Full Mouth Rehabilitation <span>in Rajahmundry</span> – Restore Your Smile & Function</h1>
+            <h1 class="mb-0">
+                Full Mouth Rehabilitation <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we offer full mouth rehabilitation in Rajahmundry to restore damaged teeth, improve bite alignment, and enhance oral health.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                When several teeth need care, it helps to plan how they will work together. At Krishna Denta Cure, we assess your bite and discuss the order of any recommended treatments.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -119,7 +123,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -128,7 +132,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -154,14 +158,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Final Adjustments and Smile Enhancement</h3>
-                        <p>We ensure proper bite alignment and aesthetics for a long-lasting, confident smile.</p>
+                        <p>
+                            Your dentist checks how the restored teeth meet when you bite and makes any adjustments needed for comfort and function.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_full_mouth_restrotion_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -202,7 +208,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_1.webp') ?>" alt="Worn and damaged teeth shown above the same teeth after restoration" class="w-100">
                         </div>
 
                     </div>
@@ -210,16 +216,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_2.webp') ?>" alt="Upper and lower dental arch models used to plan treatment" class="w-100">
 
                         </div>
 
@@ -228,7 +225,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_3.webp') ?>" alt="Types of dentures: complete, implant-retained and implant-supported" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Full_Mouth_Rehabilitation_Treatment_4.webp') ?>" alt="Teeth with gaps before treatment and after treatment" class="w-100">
 
                         </div>
 

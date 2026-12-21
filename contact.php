@@ -1,6 +1,6 @@
 <?php
-$pageTitle = 'Contact Us – Dental Clinic Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Krishna Denta Cure, Devi Chowk Circle, Jampet, Rajahmundry. Call or WhatsApp 92466 58770. Mon–Sat 10 AM–9 PM, Sun 10 AM–1 PM.';
+$pageTitle = 'Contact Krishna Denta Cure | Devi Chowk, Rajahmundry';
+$pageDescription = 'Find the address, phone number and opening hours for Krishna Denta Cure at Devi Chowk, Rajahmundry. Call the clinic or send a message online.';
 include 'header.php';
 ?>
 

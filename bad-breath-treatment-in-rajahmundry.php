@@ -1,7 +1,7 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Bad Breath Treatment in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Find the cause of bad breath (halitosis) and treat it at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Explore how Krishna Denta Cure in Rajahmundry checks for dental causes of persistent bad breath, from plaque to gum problems, and plans follow-up care.';
 include 'header.php';
 ?>
 
@@ -21,7 +21,7 @@ include 'header.php';
         </div>
     </div>
 </div> -->
-<img src="<?= clinicAssetUrl('./assets/img/bg/bad_breath_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/bad_breath_1.webp') ?>" alt="" class="img-fluid">
 <img src="<?= clinicAssetUrl('assets/img/special/services_page_bg.webp') ?>" class="special_teeth_service img-fluid" alt="">
 <img src="<?= clinicAssetUrl('assets/img/special/smile.webp') ?>" class="special_teeth_edge_left img-fluid" alt="">
 
@@ -95,9 +95,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Bad Breath Treatment <span>in Rajahmundry</span> <br> Say Goodbye to Halitosis</h1>
+            <h1 class="mb-0">
+                Bad Breath Treatment <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide effective bad breath treatment in Rajahmundry to eliminate halitosis and restore fresh breath. Our advanced solutions target the root cause for long-term oral health.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                Persistent bad breath can have several causes. At Krishna Denta Cure, we check your teeth and gums and discuss cleaning, treatment and daily care based on what we find.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -116,7 +120,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_bad_breath_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_bad_breath_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -125,7 +129,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_bad_breath_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_bad_breath_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -136,7 +140,9 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
                         <h3>Treating Underlying Causes</h3>
-                        <p>We address issues like gum disease, cavities, or infections that contribute to bad breath, ensuring a complete solution.</p>
+                        <p>
+                            If the examination reveals gum disease, cavities or another dental cause, your dentist will explain the relevant treatment options.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -158,7 +164,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_bad_breath_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_bad_breath_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -199,7 +205,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_1.webp') ?>" alt="Illustration of bad breath leaving the mouth" class="w-100">
                         </div>
 
                     </div>
@@ -207,7 +213,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_2.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_2.webp') ?>" alt="Dentist examining the teeth with a mouth mirror" class="w-100">
                         </div>
 
                     </div>
@@ -215,7 +221,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_3.webp') ?>" alt="Dentist examining a patient in the dental chair" class="w-100">
                         </div>
 
                     </div>
@@ -223,7 +229,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                     <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Bad_Breath_Treatment_4.webp') ?>" alt="Person checking their breath with a hand in front of the mouth" class="w-100">
                         </div>
 
                     </div>

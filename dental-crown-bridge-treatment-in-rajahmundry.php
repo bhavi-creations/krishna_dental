@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Dental Crowns & Bridges in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Dental crowns and bridges to restore damaged or missing teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Learn how Krishna Denta Cure in Rajahmundry plans crowns for damaged teeth and bridges for missing teeth, from initial impressions to the final fit.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/dental_crown_bridge_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/dental_crown_bridge_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_crownandbridges.webp"></div>
@@ -98,9 +98,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Dental Crown & Bridge <span>in Rajahmundry</span> <br> Restore Your Smile with Confidence</h1>
+            <h1 class="mb-0">
+                Dental Crowns and Bridges <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide high-quality dental crowns and bridges in Rajahmundry to restore damaged or missing teeth, ensuring durability and a natural look.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                A crown covers a damaged tooth. A bridge can fill a gap left by a missing tooth. At Krishna Denta Cure, we assess your teeth and explain which options fit your situation.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -119,7 +123,7 @@ include 'header.php';
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -128,7 +132,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -139,7 +143,9 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
                         <h3>Temporary and Permanent Placement</h3>
-                        <p>A temporary crown or bridge is placed while the permanent one is crafted for a perfect fit and function.</p>
+                        <p>
+                            A temporary crown or bridge may cover the prepared teeth while the final restoration is made.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -154,14 +160,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Final Fitting and Adjustment</h3>
-                        <p>The permanent crown or bridge is cemented securely, ensuring comfort, aesthetics, and long-lasting strength.</p>
+                        <p>
+                            Your dentist checks the fit and your bite, makes any necessary adjustments and secures the final crown or bridge.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_crown_bridges_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -202,7 +210,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_1.webp') ?>" alt="Three-unit dental bridge over two prepared supporting teeth" class="w-100">
                         </div>
 
                     </div>
@@ -210,16 +218,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_2.webp') ?>" alt="Diagram of a damaged tooth being reshaped and covered with a crown" class="w-100">
 
                         </div>
 
@@ -228,7 +227,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_3.webp') ?>" alt="Dental crown being placed over a prepared tooth" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_Dental_Crown_Bridge_4.webp') ?>" alt="Diagram of a three-unit dental bridge showing the abutments and pontic" class="w-100">
 
                         </div>
 

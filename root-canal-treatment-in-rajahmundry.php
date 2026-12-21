@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
 $pageTitle = 'Root Canal Treatment in Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Root canal treatment to save an infected or painful tooth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageDescription = 'Explore root canal treatment at Krishna Denta Cure in Rajahmundry, from examining the tooth to cleaning and sealing the canals and discussing a crown.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/root_canal.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/root_canal.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_rootcanal_slider.webp"></div>
@@ -173,12 +173,11 @@ include 'header.php';
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
             <h1 class="mb-0">
-                Root Canal Treatment <span>in Rajahmundry</span><br>
-                Painless &amp; Effective Dental Care
+                Root Canal Treatment <span>in Rajahmundry</span>
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we offer advanced root canal treatment in Rajahmundry to save infected teeth and relieve pain. Our expert procedure restores your tooth’s function while ensuring a comfortable and painless experience.
+                At Krishna Denta Cure, we assess the affected tooth and explain whether root canal treatment could help preserve it. We also discuss how to restore the tooth afterwards.
             </p>
         </div>
 
@@ -192,7 +191,7 @@ include 'header.php';
                         <div class="service_premium_step_label">Step 1:</div>
                         <h3>Diagnosis and Preparation</h3>
                         <p>
-                            Our specialists examine your tooth using X-rays to assess infection severity. The area is numbed for a pain-free experience before starting the procedure.
+                            Your dentist examines the tooth, reviews any X-rays needed and explains how the area will be numbed before treatment.
                         </p>
                     </div>
                 </div>
@@ -201,7 +200,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_rootcanal_treatment_step1.webp') ?>"
-                         alt="Service Image"
+                         alt=""
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
@@ -212,7 +211,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/root-canal-step-2.webp') ?>"
-                         alt="Service Image"
+                         alt=""
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
@@ -251,7 +250,7 @@ include 'header.php';
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
                     <img src="<?= clinicAssetUrl('assets/img/sized/treatments/Root-canal-step-3.webp') ?>"
-                         alt="Service Image"
+                         alt=""
                          class="my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
@@ -293,7 +292,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_1.webp') ?>" alt="Root canal file cleaning an infected canal in a tooth with an abscess" class="w-100">
                         </div>
 
                     </div>
@@ -301,16 +300,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_2.webp') ?>" alt="Diagram comparing infected and inflamed pulp tissue, with decay and an abscess" class="w-100">
 
                         </div>
 
@@ -319,7 +309,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_3.webp') ?>" alt="Root canal file inside a tooth during cleaning of the canal" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_service_slider _image _Root_Canal_4.webp') ?>" alt="Illustration of root canal treatment on a back tooth" class="w-100">
 
                         </div>
 

@@ -1,14 +1,18 @@
 <?php
-// JSON రెస్పాన్స్ మాత్రమే పంపుతున్నామని బ్రౌజర్‌కి చెప్పడానికి
+// Returns the bookable one-hour slots for a date as JSON.
+// Mon-Sat 10:00 AM - 9:00 PM, Sunday 10:00 AM - 1:00 PM (Asia/Kolkata). See clinic_hours.php.
 header('Content-Type: application/json');
+header('Cache-Control: no-store');
 
-// ఏవైనా చిన్న వార్నింగ్స్ వస్తే JSON బ్రేక్ అవ్వకుండా దాచడానికి (Production లో హెల్ప్ అవుతుంది)
-error_reporting(0); 
+// Hide small warnings so they never break the JSON response.
+error_reporting(0);
 
+require_once __DIR__ . '/clinic_hours.php';
 include './db.connection/db_connection.php';
 
-// డేట్ సరిగ్గా ఉందో లేదో వెరిఫై చేయడం
-$date = isset($_GET['date']) ? $conn->real_escape_string($_GET['date']) : '';
+date_default_timezone_set(CLINIC_TIMEZONE);
+
+$date = isset($_GET['date']) ? trim((string) $_GET['date']) : '';
 
 $response = [
     'isHoliday' => false,
@@ -17,49 +21,21 @@ $response = [
     'slots' => []
 ];
 
-if (empty($date)) {
+if ($date === '' || clinic_opening_hours($date) === null) {
     echo json_encode($response);
     exit;
 }
 
-// 1. ప్రధాన స్లాట్‌ల లిస్ట్
-$slots_list = [
-    "9:00 AM - 10:00 AM",
-    "10:00 AM - 11:00 AM",
-    "11:00 AM - 12:00 PM",
-    "12:00 PM - 01:00 PM",
-    "01:00 PM - 02:00 PM",
-    "02:00 PM - 03:00 PM",
-    "03:00 PM - 04:00 PM",
-    "04:00 PM - 05:00 PM",
-    "05:00 PM - 06:00 PM",
-    "06:00 PM - 07:00 PM",
-    "07:00 PM - 08:00 PM",
-    "08:00 PM - 09:00 PM"
-];
-
-// 2. హాలిడే ఫిల్టరింగ్ కోసం గ్రూప్‌లు (స్లాట్ టెక్స్ట్ లు పైన ఉన్నవాటితో పక్కాగా మ్యాచ్ అవ్వాలి)
-$morningSlots = [
-    "9:00 AM - 10:00 AM",
-    "10:00 AM - 11:00 AM",
-    "11:00 AM - 12:00 PM",
-    "12:00 PM - 01:00 PM"
-];
-
-$afternoonSlots = [
-    "01:00 PM - 02:00 PM",
-    "02:00 PM - 03:00 PM",
-    "03:00 PM - 04:00 PM",
-    "04:00 PM - 05:00 PM",
-    "05:00 PM - 06:00 PM",
-    "06:00 PM - 07:00 PM",
-    "07:00 PM - 08:00 PM",
-    "08:00 PM - 09:00 PM"
-];
-
-// హాలిడే చెక్ క్వెరీ
-$res = $conn->query("SELECT * FROM holidays WHERE holiday_date='$date'");
-$holiday = $res ? $res->fetch_assoc() : null;
+// Holiday for this date
+$holiday = null;
+$stmt = $conn->prepare("SELECT holiday_type, reason FROM holidays WHERE holiday_date = ?");
+if ($stmt) {
+    $stmt->bind_param("s", $date);
+    if ($stmt->execute()) {
+        $holiday = $stmt->get_result()->fetch_assoc() ?: null;
+    }
+    $stmt->close();
+}
 
 if ($holiday) {
     $response['isHoliday'] = true;
@@ -67,41 +43,32 @@ if ($holiday) {
     $response['reason'] = $holiday['reason'];
 }
 
-foreach ($slots_list as $slot) {
+$countStmt = $conn->prepare("SELECT COUNT(*) AS total FROM appointments WHERE appointment_date = ? AND time_slot = ?");
 
-    // హాలిడే ఫిల్టరింగ్ లాజిక్
-    if ($holiday) {
-        if ($holiday['holiday_type'] == 'fullday') {
-            continue; // ఫుల్ డే హాలిడే అయితే లూప్ ఆపేసి ఖాళీ స్లాట్స్ పంపుతుంది
-        }
-        if ($holiday['holiday_type'] == 'morning' && in_array($slot, $morningSlots)) {
-            continue; // మార్నింగ్ హాలిడే అయితే మార్నింగ్ స్లాట్స్ స్కిప్ అవుతాయి
-        }
-        if ($holiday['holiday_type'] == 'afternoon' && in_array($slot, $afternoonSlots)) {
-            continue; // ఆఫ్టర్నూన్ హాలిడే అయితే ఆఫ్టర్నూన్ స్లాట్స్ స్కిప్ అవుతాయి
-        }
+foreach (clinic_slots_for_date($date) as $slot => $startHour) {
+
+    // Skip slots closed by a holiday, and slots that have already started today.
+    if (clinic_slot_blocked_by_holiday($startHour, $holiday['holiday_type'] ?? null)) {
+        continue;
+    }
+    if (clinic_slot_in_past($date, $startHour)) {
+        continue;
     }
 
-    // ఆ స్లాట్ కి ఆల్రెడీ ఎన్ని బుకింగ్స్ ఉన్నాయో కౌంట్ చేయడం
-    $q = $conn->query("SELECT COUNT(*) as total FROM appointments WHERE appointment_date='$date' AND time_slot='$slot'");
-    
+    // How many bookings this slot already has
     $total_booked = 0;
-    if ($q) {
-        $r = $q->fetch_assoc();
-        $total_booked = (int)$r['total'];
+    if ($countStmt) {
+        $countStmt->bind_param("ss", $date, $slot);
+        if ($countStmt->execute()) {
+            $total_booked = (int) ($countStmt->get_result()->fetch_assoc()['total'] ?? 0);
+        }
     }
-
-    $max = 3; // ఒక స్లాట్ కి గరిష్టంగా 3 అపాయింట్‌మెంట్‌లు
-    $available = $max - $total_booked;
-    if ($available < 0) $available = 0;
 
     $response['slots'][] = [
         'time' => $slot,
-        'available' => $available
+        'available' => max(0, clinic_slot_capacity() - $total_booked)
     ];
 }
 
-// పక్కాగా JSON ని మాత్రమే ఎకో చేయడం
 echo json_encode($response);
 exit;
-?>

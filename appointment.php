@@ -1,28 +1,16 @@
 <?php
 include './db.connection/db_connection.php';
 
-$selected_date = date('Y-m-d');
-$slots = [
-    "9:00 AM - 10:00 AM",
-    "10:00 AM - 11:00 AM",
-    "11:00 AM - 12:00 PM",
-    "12:00 PM - 01:00 PM",
-    "01:00 PM - 02:00 PM",
-    "02:00 PM - 03:00 PM",
-    "03:00 PM - 04:00 PM",
-    "04:00 PM - 05:00 PM",
-    "05:00 PM - 06:00 PM",
-    "06:00 PM - 07:00 PM",
-    "07:00 PM - 08:00 PM",
-    "08:00 PM - 09:00 PM"
-];
+// Slots come from get_slots.php, which uses the opening hours in clinic_hours.php.
+require_once __DIR__ . '/clinic_hours.php';
+date_default_timezone_set(CLINIC_TIMEZONE);
 
-$pageTitle = 'Book a Dental Appointment in Rajahmundry';
-$pageDescription = 'Book your visit at Krishna Denta Cure, Devi Chowk, Rajahmundry, online or call 92466 58770. Mon–Sat 10 AM–9 PM, Sun 10 AM–1 PM.';
+$pageTitle = 'Book a Dental Visit in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Request a dental appointment at Krishna Denta Cure in Rajahmundry. Choose a preferred date and time, enter your contact details and add an optional message.';
 include 'header.php';
 ?>
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/appointment_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/appointment_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
@@ -31,8 +19,7 @@ include 'header.php';
 
 <section class="my-5 card_wrapper">
     <div class="container">
-        <h1 class="text-center">Book an Appointment</h1>
-        <div class="row">
+        <h1 class="text-center">Book a Dental Appointment</h1>        <div class="row">
             <div class="col-12">
                 <form id="appointmentForm" method="POST" action="save_appointment.php" class="row appointment-form mx-auto">
 

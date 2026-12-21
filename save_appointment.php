@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/clinic_hours.php';
+date_default_timezone_set(CLINIC_TIMEZONE);
 include './db.connection/db_connection.php';
 
 use PHPMailer\PHPMailer\PHPMailer;
@@ -15,22 +17,46 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     /* ======================
        GET & CLEAN INPUT
        ====================== */
-    $name  = trim($_POST['name']);
-    $email = trim($_POST['email']);
-    $phone = trim($_POST['phone']);
-    $date  = $_POST['appointment_date'];
-    $slot  = $_POST['time_slot'];
-    $msg   = trim($_POST['message']);
+    $name  = trim($_POST['name'] ?? '');
+    $email = trim($_POST['email'] ?? '');
+    $phone = trim($_POST['phone'] ?? '');
+    $date  = trim($_POST['appointment_date'] ?? '');
+    $slot  = trim($_POST['time_slot'] ?? '');
+    $msg   = trim($_POST['message'] ?? '');
 
     $day = date('l', strtotime($date));
+
+    /* ======================
+       OPENING HOURS CHECK
+       Mon-Sat 10 AM - 9 PM, Sun 10 AM - 1 PM (Asia/Kolkata).
+       The slot must be one of the one-hour slots for that day, so a visit
+       that starts before closing but ends after it is rejected too.
+       ====================== */
+    $daySlots = clinic_slots_for_date($date);
+    if (!isset($daySlots[$slot])) {
+        echo "<script>
+            alert('Please choose a time within our opening hours: Monday to Saturday 10:00 AM - 9:00 PM, Sunday 10:00 AM - 1:00 PM.');
+            window.location='appointment.php';
+        </script>";
+        exit;
+    }
+    $slotStartHour = $daySlots[$slot];
+
+    if (clinic_slot_in_past($date, $slotStartHour)) {
+        echo "<script>
+            alert('This time slot has already passed. Please choose another time.');
+            window.location='appointment.php';
+        </script>";
+        exit;
+    }
 
     /* ======================
        HOLIDAY CHECK
        ====================== */
     try {
     $stmt = $conn->prepare(
-        "SELECT holiday_type, reason 
-         FROM holidays 
+        "SELECT holiday_type, reason
+         FROM holidays
          WHERE holiday_date=?"
     );
     if (!$stmt) throw new RuntimeException($conn->error);
@@ -42,31 +68,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $row  = $h->fetch_assoc();
         $type = $row['holiday_type'];
 
-        // ఫ్రంట్-ఎండ్ స్లాట్స్ తో పక్కాగా మ్యాచ్ అయ్యేలా సింగిల్ డిజిట్ ఫార్మాట్ లో మార్చాను
-        $morningSlots = [
-            "9:00 AM - 10:00 AM",
-            "10:00 AM - 11:00 AM",
-            "11:00 AM - 12:00 PM",
-            "12:00 PM - 01:00 PM"
-        ];
-
-        // ఎండ్ టైమ్స్ ని 'get_slots.php' లాగే '08:00 PM' అండ్ '09:00 PM' కి అప్‌డేట్ చేశాను
-        $afternoonSlots = [
-            "01:00 PM - 02:00 PM",
-            "02:00 PM - 03:00 PM",
-            "03:00 PM - 04:00 PM",
-            "04:00 PM - 05:00 PM",
-            "05:00 PM - 06:00 PM",
-            "06:00 PM - 07:00 PM",
-            "07:00 PM - 08:00 PM",
-            "08:00 PM - 09:00 PM"
-        ];
-
-        if (
-            $type == 'fullday' ||
-            ($type == 'morning' && in_array($slot, $morningSlots)) ||
-            ($type == 'afternoon' && in_array($slot, $afternoonSlots))
-        ) {
+        if (clinic_slot_blocked_by_holiday($slotStartHour, $type)) {
             echo "<script>
                 alert('".addslashes($row['reason'])."');
                 window.location='appointment.php';
@@ -88,7 +90,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (!$stmt->execute()) throw new RuntimeException($stmt->error);
     $count = $stmt->get_result()->fetch_assoc();
 
-    if ($count['total'] >= 3) {
+    if ($count['total'] >= clinic_slot_capacity()) {
         echo "<script>
             alert('This time slot is FULL');
             window.location='appointment.php';

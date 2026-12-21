@@ -1,12 +1,12 @@
 <?php
 $usesTeamSlider = true;
-$pageTitle = 'Fluoride & Dental Sealants Rajahmundry | Krishna Denta Cure';
-$pageDescription = 'Fluoride application and dental sealants to protect children’s teeth at Krishna Denta Cure, Devi Chowk, Rajahmundry. Call 92466 58770.';
+$pageTitle = 'Fluoride and Sealants in Rajahmundry | Krishna Denta Cure';
+$pageDescription = 'Ask Krishna Denta Cure in Rajahmundry about fluoride treatment and dental sealants for children. Learn how the team prepares teeth and applies each option.';
 include 'header.php';
 ?>
 
 
-<img src="<?= clinicAssetUrl('./assets/img/bg/fluoride_application_dental_sealant_1.webp') ?>" alt="about" class="img-fluid">
+<img src="<?= clinicAssetUrl('./assets/img/bg/fluoride_application_dental_sealant_1.webp') ?>" alt="" class="img-fluid">
 
 <!-- <div class="breadcumb-wrapper ">
     <div class="parallax" data-parallax-image="assets/img/about/krishnadentacure_slider_Fluoride_Application_Dental_Sealant.webp"></div>
@@ -97,9 +97,13 @@ include 'header.php';
 
         <!-- Section heading -->
         <div class="service_premium_heading text-center">
-            <h1 class="mb-0">Fluoride Application & Dental Sealant <span>in Rajahmundry</span> – Protect Your Teeth</h1>
+            <h1 class="mb-0">
+                Fluoride Treatment and Dental Sealants <span>in Rajahmundry</span>
+            </h1>
 
-            <p class="fs-md text-title mb-0 service_premium_intro">At Krishna Denta Cure, we provide fluoride applications and dental sealants in Rajahmundry to strengthen teeth and prevent cavities, especially in children.</p>
+            <p class="fs-md text-title mb-0 service_premium_intro">
+                Fluoride treatments and sealants help protect teeth in different ways. At Krishna Denta Cure, we assess the risk of tooth decay and discuss which option may suit your child.
+            </p>
         </div>
 
         <!-- STEP 01 -->
@@ -111,14 +115,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
                         <h3>Teeth Cleaning and Preparation</h3>
-                        <p>We clean and dry the teeth to ensure the fluoride and sealant adhere properly.</p>
+                        <p>
+                            Your dentist prepares the tooth surfaces for the selected fluoride treatment or sealant.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_1.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_1.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -127,7 +133,7 @@ include 'header.php';
         <div class="row serice_space_div service_premium_step service_premium_step_2 align-items-center">
             <div class="col-12 col-md-4 service_text_padding_img order-1 order-md-0">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_2.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_2.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
 
@@ -153,14 +159,16 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Drying and Final Check</h3>
-                        <p>The fluoride and sealant are set using a curing light, ensuring long-lasting protection.</p>
+                        <p>
+                            Your dentist checks the application and explains any aftercare needed for the material used.
+                        </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 service_text_padding_img">
                 <div class="service_premium_image_card">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_3.webp') ?>" alt="Service Image" class=" my-2 img-fluid service_border_radius_images">
+                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_services_fluoride_applications_dental_sealants_3.webp') ?>" alt="" class=" my-2 img-fluid service_border_radius_images">
                 </div>
             </div>
         </div>
@@ -202,7 +210,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_1.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_1.webp') ?>" alt="Fluoride gel in a tray placed over the teeth" class="w-100">
                         </div>
 
                     </div>
@@ -210,16 +218,7 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_2.webp') ?>" alt="Team Area" class="w-100">
-
-                        </div>
-
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="team-card">
-                        <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_3.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_2.webp') ?>" alt="Dental sealant being applied to the grooves of a back tooth" class="w-100">
 
                         </div>
 
@@ -228,7 +227,16 @@ include 'header.php';
                 <div class="swiper-slide">
                     <div class="team-card">
                         <div class="team-head">
-                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_4.webp') ?>" alt="Team Area" class="w-100">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_3.webp') ?>" alt="Patient wearing protective glasses while fluoride varnish is applied" class="w-100">
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="team-card">
+                        <div class="team-head">
+                            <img src="<?= clinicAssetUrl('assets/img/sized/treatments/krishnadentacure_ Fluoride_Application_Dental_Sealant_4.webp') ?>" alt="Fluoride varnish being brushed onto the teeth" class="w-100">
 
                         </div>
 

@@ -1,7 +1,7 @@
 <?php
 $usesScrollAnimations = true;
-$pageTitle = 'Terms and Conditions | Krishna Denta Cure';
-$pageDescription = 'Terms and conditions for using the Krishna Denta Cure website and booking appointments online.';
+$pageTitle = 'Website Terms and Conditions | Krishna Denta Cure';
+$pageDescription = 'Read the terms for using the Krishna Denta Cure website, including links to other websites, limitations of liability and how to contact the clinic.';
 include 'header.php';
 ?>
 
@@ -46,42 +46,8 @@ include 'header.php';
 
 
 
-<section class="vs-service-wrapper space-top space-md-bottom">
+<section class="pt-5">
     <div class="container">
-        <div class="row">
-
-
-            <p class="fs-md text-title mb-4 pb-2">Professionally iterate out-of-the-box relationships without scalable "outside the box" thinking. Intrinsicly revolutionize team building customer service before cross-platform portals. Quickly plagiarize resource maximizing mindshare and state of the art deliverables. Phosfluorescently reintermediate sustainable architectures for enterprise relationships. Compellingly actualize world-class solutions for high-payoff initiatives.</p>
-
-
-            <div class="col-12 col-lg-7  order-1 order-lg-0">
-                <p>Monotonectally foster alternative technology vis-a-vis multifunctional leadership. Compellingly orchestrate standards compliant schemas for highly efficient interfaces. Uniquely impact orthogonal customer service whereas standards compliant services. Professionally communicate performance based niche markets without performance based information. Objectively plagiarize prospective networks via ubiquitous web-readiness. Credibly monetize process-centric synergy with intuitive strategic theme areas. Professionally provide access to optimal portals without dynamic supply chains. Enthusiastically re-engineer equity invested imperatives without leveraged alignments. Monotonectally scale parallel methods of empowerment rather than wireless sources. Competently scale robust relationships without maintainable synergy. Completely enhance best-of-breed models for ubiquitous applications. Quickly underwhelm bricks-and-clicks bandwidth with resource maximizing e-services. Appropriately incentivize out-of-the-box relationships after customized users. Continually productivate real-time testing procedures and backward-compatible scenarios. Holisticly predominate enabled ideas whereas future-proof content.</p>
-            </div>
-
-            <div class="col-12  col-lg-5   order-0  order-lg-1">
-                <img src="<?= clinicAssetUrl('assets/img/sized/treatments/root_canal_sm.webp') ?>" alt="Service Image" class=" my-2 img-fluid ">
-            </div>
-
-
-        </div>
-
-        <div class="col-12">
-            <div class="service-content mb-30">
-                <div class="vs-surface wow" data-wow-delay="0.3s">
-                    <img src="<?= clinicAssetUrl('assets/img/sized/treatments/root_canal_lg.webp') ?>" alt="Service Image" class="img-fluid my-5">
-                </div>
-
-                <p>Monotonectally foster alternative technology vis-a-vis multifunctional leadership. Compellingly orchestrate standards compliant schemas for highly efficient interfaces. Uniquely impact orthogonal customer service whereas standards compliant services. Professionally communicate performance based niche markets without performance based information. Objectively plagiarize prospective networks via ubiquitous web-readiness. Credibly monetize process-centric synergy with intuitive strategic theme areas. Professionally provide access to optimal portals without dynamic supply chains. Enthusiastically re-engineer equity invested imperatives without leveraged alignments. Monotonectally scale parallel methods of empowerment rather than wireless sources. Competently scale robust relationships without maintainable synergy. Completely enhance best-of-breed models for ubiquitous applications. Quickly underwhelm bricks-and-clicks bandwidth with resource maximizing e-services. Appropriately incentivize out-of-the-box relationships after customized users. Continually productivate real-time testing procedures and backward-compatible scenarios. Holisticly predominate enabled ideas whereas future-proof content.</p>
-
-
-            </div>
-        </div>
-    </div>
-</section>
-
-<section>
-    <div class="container">
-        <h2 class="h1">Terms and Conditions</h2>
         <p>Last updated: October 25, 2025</p>
         <p>Please read these terms and conditions carefully before using Our Service.</p>
         <h2>Interpretation and Definitions</h2>
