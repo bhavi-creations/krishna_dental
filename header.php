@@ -25,12 +25,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="author" content="Vecuro">
     <meta name="description" content="<?= htmlspecialchars($pageDescription ?? 'Krishna Denta Cure, dental hospital in Rajahmundry led by Dr. B. Suresh Kumar.', ENT_QUOTES, 'UTF-8') ?>">
 <?php
+    // Internal page links also work when the site runs in a subfolder on XAMPP.
+    $siteDir = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
+    $sitePath = htmlspecialchars($siteDir, ENT_QUOTES, 'UTF-8');
+
     // A page can set its own canonical URL before including this header.
     if (!isset($canonical)) {
         $canonicalBase = 'https://krishnadentacureclinic.com';
         $canonicalPath = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
         // Strip the sub-folder when the site runs locally (e.g. /krishna_dental/about.php).
-        $siteDir = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
         if ($siteDir !== '' && strpos($canonicalPath, $siteDir . '/') === 0) {
             $canonicalPath = substr($canonicalPath, strlen($siteDir));
         }
@@ -108,7 +111,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "image": "https://krishnadentacureclinic.com/assets/img/about/krishandentalcure_staff_and_hospital.webp",
       "description": "Krishna Denta Cure is a dental hospital in Rajahmundry (Rajamahendravaram) offering dental implants, orthodontics, root canal treatment and cosmetic dentistry.",
       "telephone": "+91-92466-58770",
-      "priceRange": "₹₹",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "29-33-9/10, Devi Chowk Circle, near Alluri Sita Rama Raju Junction, Jampet",

@@ -217,11 +217,11 @@ include 'header.php';
           </p>
 
           <p class="index_second_text index_second_text_second">
-            From routine check-ups to orthodontic and cosmetic care, we offer safe, effective, and long-lasting solutions. Our focus on preventive and conservative dentistry helps detect issues early and protect your natural teeth for life. Comfort, safety, and precision define every treatment at our clinic, making us a best dental clinic in Rajahmundry for trusted and ethical dental care. At Krishna Denta Cure, our patient-first approach ensures a healthy, confident, and naturally beautiful smile for every individual.
+            Need help with tooth pain, a missing tooth or a routine cleaning? Choose a time to visit our clinic near Alluri Sita Rama Raju Junction. If you are unsure which treatment to book, start with a dental check-up.
           </p>
 
-          <a href="about.php" class="index_second_btn">
-            <span>Know More</span>
+          <a href="<?= $sitePath ?>/appointment.php" class="index_second_btn">
+            <span>Book a dental appointment</span>
             <span class="index_second_btn_icon" aria-hidden="true">
               <i class="fas fa-arrow-right"></i>
             </span>
@@ -757,8 +757,8 @@ include 'header.php';
                     </div>
 
                     <div class="title-area-three seven review_title_area">
-                        <span class="sub-title7 review_subtitle">know what our clients says</span>
-                        <h2>What Our <span>Patients</span> Say</h2>
+                        <span class="sub-title7 review_subtitle">Patient experiences</span>
+                        <h2 id="patient-reviews">Krishna Denta Cure <span>Reviews</span></h2>
                     </div>
 
                     <div class="review_quote_mark">”</div>
@@ -787,32 +787,6 @@ include 'header.php';
                                     <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_testmonial_review_1.webp') ?>" class="test_img" alt="Jagu Sekhar">
                                 </div>
                                 <h6 class="name review_author_name">Jagu Sekhar</h6>
-                            </div>
-                        </div>
-
-                        <!-- Slide 2 -->
-                        <div class="testi-slide review_premium_slide">
-                            <ul class="ratig-list7 review_rating_list">
-                                <li><i class="fa fa-star"></i></li>
-                                <li><i class="fa fa-star"></i></li>
-                                <li><i class="fa fa-star"></i></li>
-                                <li><i class="fa fa-star"></i></li>
-                                <li><i class="fa fa-star"></i></li>
-                            </ul>
-
-                            <p class="text review_text">
-                                I recently visited, and I was impressed with their state-of-the-art facilities and
-                                attentive staff. The dentist explained every step of my procedure clearly and made me
-                                feel at ease. The clinic was spotless, and the waiting time was minimal. While the
-                                pricing was on the higher side, the quality of care justified the cost. I highly
-                                recommend this hospital for anyone seeking professional dental care.
-                            </p>
-
-                            <div class="testi-auther review_author_box">
-                                <div class="auther-img review_author_img">
-                                    <img src="<?= clinicAssetUrl('assets/img/about/krishnadentacure_testmonial_review_2.webp') ?>" class="test_img" alt="Pulidandi Saikishore">
-                                </div>
-                                <h6 class="name review_author_name">Pulidandi Saikishore</h6>
                             </div>
                         </div>
 
@@ -1012,7 +986,7 @@ include 'header.php';
                   <div class="index_fourth_feature_icon">
                     <i class="fas fa-shield-alt" aria-hidden="true"></i>
                   </div>
-                  <h4>100% Safe &amp; Trusted</h4>
+                  <h4>Preventive dental care</h4>
                 </div>
               </div>
 
@@ -1030,7 +1004,7 @@ include 'header.php';
                   <div class="index_fourth_feature_icon">
                     <i class="fas fa-headset" aria-hidden="true"></i>
                   </div>
-                  <h4>24/7 Take Care<br>Staff</h4>
+                  <h4>Open on Sundays</h4>
                 </div>
               </div>
 
@@ -1745,12 +1719,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">What are clear aligners and how<br class="d-none d-md-block"> do they work?</span>
+                            <span class="index_sixth_question">Where is Krishna Denta Cure in Rajahmundry?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Clear aligners are transparent, custom-made trays designed to straighten your teeth gradually. They are a comfortable and discreet alternative to traditional braces.
+                                We are at 29-33-9/10, Devi Chowk Circle, near Alluri Sita Rama Raju Junction, Jampet.
+                                <a href="<?= $sitePath ?>/contact.php">Get directions</a>
                             </div>
                         </div>
                     </div>
@@ -1760,12 +1735,12 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Are clear aligners better than<br class="d-none d-md-block"> metal braces?</span>
+                            <span class="index_sixth_question">What time does the clinic open?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Yes. Clear aligners are removable, nearly invisible, and cause less discomfort. They’re especially preferred by adults and teens looking for a more aesthetic option.
+                                We open at 10 a.m. every day. We close at 9 p.m. Monday to Saturday and at 1 p.m. on Sunday.
                             </div>
                         </div>
                     </div>
@@ -1775,12 +1750,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">How long does clear aligner<br class="d-none d-md-block"> treatment take?</span>
+                            <span class="index_sixth_question">How do I book a dental appointment?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Treatment usually takes 6 to 18 months, depending on the severity of misalignment. Regular check-ups at Krishna Denta Cure help ensure effective and timely results.
+                                Choose a date on the appointment page to see available times. For help, call +91 92466 58770.
+                                <a href="<?= $sitePath ?>/appointment.php">Book a visit</a>
                             </div>
                         </div>
                     </div>
@@ -1790,12 +1766,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Is root canal treatment available at<br class="d-none d-md-block"> Krishna Denta Cure, Rajahmundry?</span>
+                            <span class="index_sixth_question">Is root canal treatment available at Krishna Denta Cure?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Yes. Krishna Denta Cure offers root canal treatment in Rajahmundry. Your dentist will examine the tooth and explain the procedure and options for managing discomfort.
+                                Yes. A dentist will examine your tooth and explain whether a root canal could help save it.
+                                <a href="<?= $sitePath ?>/root-canal-treatment-in-rajahmundry.php">Root canal treatment</a>
                             </div>
                         </div>
                     </div>
@@ -1812,12 +1789,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Do you offer clear aligner treatment<br class="d-none d-md-block"> in Rajahmundry?</span>
+                            <span class="index_sixth_question">Do you offer clear aligners in Rajahmundry?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Yes, Krishna Denta Cure provides advanced clear aligner treatments in Rajahmundry with 3D scans and personalized plans for precision smile correction.
+                                Yes. We assess your bite and discuss whether clear aligners or braces suit your needs.
+                                <a href="<?= $sitePath ?>/invisalign-aligners-treatment-in-rajahmundry.php">Explore clear aligners</a>
                             </div>
                         </div>
                     </div>
@@ -1827,12 +1805,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Who can I speak to about<br class="d-none d-md-block"> clear aligners?</span>
+                            <span class="index_sixth_question">Who can I see for a dental check-up?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Dr. B. Suresh Kumar has 27+ years of experience in dentistry. At a consultation, he can assess your teeth and bite and discuss whether clear aligners are suitable for you.
+                                Dr. B. Suresh Kumar has 27+ years of dental experience. He and the team see patients at Devi Chowk.
+                                <a href="<?= $sitePath ?>/doctors.php">Meet our dentists</a>
                             </div>
                         </div>
                     </div>
@@ -1842,12 +1821,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Why choose Krishna Denta Cure for<br class="d-none d-md-block"> dental care in Rajahmundry?</span>
+                            <span class="index_sixth_question">Where can I read Krishna Denta Cure reviews?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                We offer expert care, modern technology, and a wide range of treatments under one roof. Our focus on comfort and hygiene makes us one of the most preferred clinics in the city.
+                                Patients describe their visits in the reviews section on this page.
+                                <a href="#patient-reviews">Read patient reviews</a>
                             </div>
                         </div>
                     </div>
@@ -1857,12 +1837,13 @@ include 'header.php';
                                 type="button"
                                 onclick="toggleAccordion(this)"
                                 aria-expanded="false">
-                            <span class="index_sixth_question">Are clear aligners painful?</span>
+                            <span class="index_sixth_question">Can I book a visit for teeth cleaning?</span>
                             <span class="index_sixth_icon_wrap accordion-icon">+</span>
                         </button>
                         <div class="index_sixth_answer_wrap accordion-content">
                             <div class="index_sixth_answer">
-                                Aligners are generally not painful. You might feel mild pressure when switching to a new set, which indicates your teeth are moving as planned.
+                                Yes. Choose an available time and mention teeth cleaning in the optional message.
+                                <a href="<?= $sitePath ?>/teeth-cleaning-treatment-in-rajahmundry.php">Teeth cleaning and scaling</a>
                             </div>
                         </div>
                     </div>

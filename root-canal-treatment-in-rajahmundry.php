@@ -223,9 +223,7 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
                         <h3>Cleaning and Disinfection</h3>
-                        <p>
-                            The infected pulp is removed, and the root canals are thoroughly cleaned and disinfected to eliminate bacteria and prevent further infection.
-                        </p>
+                        <p>Your dentist removes the inflamed or infected pulp, then cleans and disinfects the canals inside the tooth.</p>
                     </div>
                 </div>
             </div>
@@ -240,9 +238,7 @@ include 'header.php';
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
                         <h3>Filling and Sealing</h3>
-                        <p>
-                            The cleaned canals are filled with biocompatible material and sealed to prevent reinfection. A dental crown may be placed for added protection and durability.
-                        </p>
+                        <p>Your dentist fills and seals the canals. A filling or crown may be needed to protect the tooth and help you chew comfortably.</p>
                     </div>
                 </div>
             </div>
@@ -255,6 +251,17 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4">
+            <h2>When might I need a root canal?</h2>
+            <p>Your dentist may recommend a root canal if the soft tissue inside your tooth is inflamed or infected. An examination and, when needed, an X-ray help your dentist decide whether the tooth can be saved.</p>
+            <h3>Will I need a crown after a root canal?</h3>
+            <p>It depends on which tooth was treated and how much of it remains. Your dentist can explain whether a filling or a <a href="<?= $sitePath ?>/dental-crown-bridge-treatment-in-rajahmundry.php">dental crown</a> would help protect your tooth.</p>
+            <h3>Can treatment be completed in one visit?</h3>
+            <p>Some teeth can be treated in one visit. Others need further appointments. Your dentist can explain the timing after examining your tooth.</p>
+            <p><a href="<?= $sitePath ?>/one-day-root-canal-and-crown-treatment">Read about same-day treatment</a></p>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a root canal consultation</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

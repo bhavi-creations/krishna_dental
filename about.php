@@ -527,7 +527,7 @@ include 'header.php';
                                     <i class="fas fa-shield-alt" aria-hidden="true"></i>
                                 </span>
                                 <div class="media-body">
-                                    <h3>100% Safe &amp;<br>Trusted</h3>
+                                    <h3>Preventive dental care</h3>
                                 </div>
                             </div>
                         </div>
@@ -549,7 +549,7 @@ include 'header.php';
                                     <i class="fas fa-headset" aria-hidden="true"></i>
                                 </span>
                                 <div class="media-body">
-                                    <h3>24/7 Take<br>Care Staff</h3>
+                                    <h3>Open on Sundays</h3>
                                 </div>
                             </div>
                         </div>

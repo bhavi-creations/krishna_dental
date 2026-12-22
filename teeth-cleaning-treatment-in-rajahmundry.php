@@ -154,8 +154,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Fluoride Treatment for Protection</h3>
-                        <p>A fluoride gel is applied to strengthen enamel, protect against cavities, and keep your teeth healthy.</p>
+                        <h3>Fluoride treatment when needed</h3>
+                        <p>Your dentist may recommend fluoride to help prevent cavities, depending on your risk of tooth decay.</p>
                     </div>
                 </div>
             </div>
@@ -166,6 +166,17 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4">
+            <h2>What does a teeth cleaning appointment include?</h2>
+            <p>Scaling removes plaque and hardened deposits called tartar. Polishing can help remove some surface stains. Your dentist can explain which steps are suitable after checking your teeth and gums.</p>
+            <h3>How is a deep cleaning different?</h3>
+            <p>A routine cleaning removes deposits from your teeth. If your dentist finds signs of gum disease, they may recommend cleaning further below the gumline. Learn more about <a href="<?= $sitePath ?>/gum-care-treatment-in-rajahmundry.php">gum care</a>.</p>
+            <h3>Will cleaning make my teeth whiter?</h3>
+            <p>Removing surface stains may make your teeth look brighter. Whitening is a separate treatment that changes the shade of your teeth.</p>
+            <p><a href="<?= $sitePath ?>/teeth-cleaning-vs-teeth-whitening">Compare cleaning and whitening</a></p>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a teeth cleaning visit</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

@@ -19,7 +19,15 @@ include 'header.php';
 
 <section class="my-5 card_wrapper">
     <div class="container">
-        <h1 class="text-center">Book a Dental Appointment</h1>        <div class="row">
+        <h1 class="text-center">Book a Dental Appointment</h1>
+        <div class="text-center mb-3">
+            <p>Choose a date to see available times at Krishna Denta Cure, Devi Chowk,
+            Rajahmundry. For help with an appointment, call
+            <a href="tel:+919246658770">+91 92466 58770</a>.</p>
+            <p>Monday to Saturday, 10 a.m. to 9 p.m. | Sunday, 10 a.m. to 1 p.m.<br>
+            <a href="<?= $sitePath ?>/contact.php">Get directions to the clinic</a></p>
+        </div>
+        <div class="row">
             <div class="col-12">
                 <form id="appointmentForm" method="POST" action="save_appointment.php" class="row appointment-form mx-auto">
 
@@ -39,20 +47,22 @@ include 'header.php';
                     </div>
 
                     <div class="col-md-6 mb-4">
-                        <label>Select Date</label>
+                        <label>Preferred date</label>
                         <input type="date" id="appointment_date" name="appointment_date" min="<?= date('Y-m-d') ?>" class="form-control" required>
                     </div>
 
                     <div id="slotContainer" class="col-md-12 mb-4">
-                        <label>Select Time Slot</label>
+                        <label>Available time slots</label>
                         <select id="time_slot" name="time_slot" class="form-control" required>
-                            <option value="">-- First Select Date --</option>
+                            <option value="">Select a date first</option>
                         </select>
+                        <p class="small mt-2">No suitable time? Try another date or
+                            <a href="tel:+919246658770">call the clinic</a> for help.</p>
                     </div>
 
                     <div class="col-md-12 mb-4">
                         <label>Message (Optional)</label>
-                        <textarea name="message" class="form-control" rows="4" placeholder="Any additional information..."></textarea>
+                        <textarea name="message" class="form-control" rows="4" placeholder="For example, a check-up or a follow-up visit"></textarea>
                     </div>
 
                     <div class="col-md-12">
@@ -92,7 +102,7 @@ document.getElementById('appointment_date').addEventListener('change', function(
                 alert("Note: " + data.reason);
             }
 
-            let html = '<option value="">--Select Slot--</option>';
+            let html = '<option value="">Choose an available time</option>';
 
             if (data.slots && Array.isArray(data.slots)) {
                 if (data.slots.length === 0) {

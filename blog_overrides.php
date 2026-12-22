@@ -73,6 +73,12 @@ function blog_overrides(): array
             'en' => [
                 ['append', 'If these symptoms continue for several days',
                     ' You can <a href="appointment.php">request a dental assessment</a> at Krishna Denta Cure.'],
+                ['replace', 'Early diagnosis allows dental problems to be treated before they become more serious or costly.',
+                    'An early dental check-up can help identify a problem before it becomes more serious.'],
+            ],
+            'te' => [
+                ['replace', 'సమస్య చిన్నగా ఉన్నప్పుడే గుర్తిస్తే, తక్కువ ఖర్చుతో మరియు సులువుగా చికిత్స చేయవచ్చు.',
+                    'సమస్య తీవ్రమయ్యే ముందే గుర్తించడానికి దంత పరీక్ష సహాయపడుతుంది.'],
             ],
         ],
         83 => [
@@ -82,6 +88,12 @@ function blog_overrides(): array
             'en' => [
                 ['append', 'No toothbrush can fully remove hardened tartar',
                     ' Learn what happens during <a href="teeth-cleaning-treatment-in-rajahmundry.php">professional teeth cleaning</a>.'],
+                ['replace', 'The truth is simple: the best toothbrush isn\'t necessarily the most expensive one. The best toothbrush is the one that helps you clean your teeth effectively every single day.',
+                    'Choose a toothbrush that helps you clean your teeth thoroughly every day.'],
+            ],
+            'te' => [
+                ['replace', 'అత్యంత ఖరీదైన బ్రష్ బెస్టో కాదో చెప్పలేం కానీ, ప్రతిరోజూ పళ్ళను సరిగ్గా క్లీన్ చేసే బ్రషే నిజమైన బెస్ట్ బ్రష్!',
+                    'రోజూ పళ్లను శుభ్రంగా తోముకోవడానికి మీకు సౌకర్యంగా ఉండే బ్రష్ ఎంచుకోండి.'],
             ],
         ],
         84 => [
@@ -130,6 +142,12 @@ function blog_overrides(): array
                 ['unlink', 'dentalveneers_treatment_in_rajahmundry'],
                 ['append', 'custom-made covers placed on the front surface of your teeth',
                     ' Book a <a href="dental-veneers-treatment-in-rajahmundry.php">dental veneer consultation</a> to find out whether veneers suit your teeth.'],
+                ['replace', 'Composite veneers are made directly on your teeth using tooth-colored material. They can often be completed in one visit. They are more affordable but may not last as long as porcelain.',
+                    'Composite veneers are shaped on your teeth with a tooth-coloured material. Your dentist can explain how they differ from porcelain veneers.'],
+            ],
+            'te' => [
+                ['replace', 'ఇవి డాక్టర్ గారు నేరుగా క్లినిక్‌లోనే తయారు చేస్తారు. ఒకే విజిట్‌లో పని పూర్తవుతుంది, ఖర్చు కూడా తక్కువ. కానీ ఇవి పోర్సిలీన్ అంత కాలం మన్నికగా ఉండకపోవచ్చు.',
+                    'వీటిని దంతవైద్యుడు పంటి రంగుకు సరిపోయే పదార్థంతో నేరుగా పంటిపైనే తయారు చేస్తారు.'],
             ],
         ],
         73 => [
@@ -139,6 +157,10 @@ function blog_overrides(): array
             'en' => [
                 ['append', ' sit on the gums and replace the visible tooth.',
                     ' Read more about <a href="dental-dentures-treatment-in-rajahmundry.php">dentures for missing teeth</a>.'],
+            ],
+            'te' => [
+                ['replace', 'సరైన సమయంలో చికిత్స తీసుకోవడం వల్ల భవిష్యత్తులో వచ్చే ఖరీదైన మరియు క్లిష్టమైన సమస్యల నుండి తప్పించుకోవచ్చు.',
+                    'చికిత్సకు ఏ సమయం అనుకూలమో దంతవైద్యుడిని అడిగి తెలుసుకోండి.'],
             ],
         ],
         72 => [
@@ -166,6 +188,17 @@ function blog_overrides(): array
             'en' => [
                 ['link', 'teethwhitening_treatment_in_rajahmundry', null, 'teeth-whitening-treatment-in-rajahmundry.php'],
                 ['replace', '>professional teeth whitening treatment in Rajahmundry</a>', '>professional teeth whitening</a>'],
+                ['replace',
+                    '<h3><strong style="background-color: transparent; color: rgb(0, 0, 0);">What is the cost of teeth whitening in Rajahmundry?</strong></h3>'
+                    . '<p><span style="background-color: transparent; color: rgb(0, 0, 0);">The cost varies depending on the treatment method. A consultation at Krishna Denta Cure provides exact pricing.</span></p>', ''],
+            ],
+            'te' => [
+                // Renumber the following question only when the preceding pair is removed.
+                ['replace',
+                    '<p><strong style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);">4. రాజమండ్రిలో టీత్ వైటనింగ్ ఖర్చు ఎంత ఉంటుంది?</strong></p>'
+                    . '<p><span style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);">ట్రీట్‌మెంట్ కోసం వాడే పద్ధతిని బట్టి ఖర్చు మారుతూ ఉంటుంది. దీని గురించి కచ్చితమైన వివరాల కోసం రాజమండ్రిలోని \'కృష్ణా డెంటా క్యూర్\' క్లినిక్‌లో సంప్రదించవచ్చు.</span></p>'
+                    . '<p><strong style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);">5. రాజమండ్రిలో బెస్ట్ టీత్ వైటనింగ్ ఎక్కడ దొరుకుతుంది?</strong></p>',
+                    '<p><strong style="background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);">4. రాజమండ్రిలో బెస్ట్ టీత్ వైటనింగ్ ఎక్కడ దొరుకుతుంది?</strong></p>'],
             ],
         ],
         68 => [
@@ -175,6 +208,12 @@ function blog_overrides(): array
             'en' => [
                 ['append', 'Dental implants replace both the missing tooth and its root',
                     ' Read about <a href="dental-implants-treatment-in-rajahmundry.php">dental implant options</a> at Krishna Denta Cure.'],
+                ['replace', 'Doing nothing makes things worse. Once bone is lost, it does not grow back on its own. Waiting only makes treatment harder, longer, and more expensive later.',
+                    'After losing a tooth, ask a dentist to check the area and explain how the gap may affect your bite and jawbone.'],
+            ],
+            'te' => [
+                ['replace', 'ఎముక ఒకసారి కరిగిపోతే మళ్ళీ దానంతట అది రాదు. ఆలస్యం చేసేకొద్దీ ట్రీట్మెంట్ కష్టమవుతుంది మరియు ఖర్చు కూడా పెరుగుతుంది.',
+                    'పన్ను ఊడిపోతే దంతవైద్యుడిని సంప్రదించండి. ఆ ఖాళీ వల్ల పళ్లు కలిసే తీరు, దవడ ఎముక ఎలా ప్రభావితం కావచ్చో తెలుసుకోండి.'],
             ],
         ],
         63 => [
@@ -198,6 +237,12 @@ function blog_overrides(): array
                     ' Read more <a href="about.php">about Krishna Denta Cure</a>.'],
                 ['link', 'krishnadentacureclinic.com/doctors"', null, 'doctors.php'],
             ],
+            'te' => [
+                ['replace', 'గ్లోబల్ స్టాండర్డ్స్:',
+                    'స్థానికంగా దంత సంరక్షణ:'],
+                ['replace', 'విదేశీ స్థాయి నాణ్యతను లోకల్ ధరలకే అందించడం దీని ప్రత్యేకత.',
+                    'రాజమండ్రిలోనే రోగులకు దంత చికిత్స అందించడం మా లక్ష్యం.'],
+            ],
         ],
         58 => [
             'seo_title' => 'How Dental Implants Work to Replace Missing Teeth',
@@ -206,6 +251,14 @@ function blog_overrides(): array
             'en' => [
                 ['link', 'blogs.php?service=', 'advanced dental implant treatment', 'dental-implants-treatment-in-rajahmundry.php'],
                 ['replace', '>advanced dental implant treatment</a>', '>implant treatment in Rajahmundry</a>'],
+                ['replace', 'With proper care, implants can last for decades, making them a cost-effective choice.',
+                    'With regular care and check-ups, dental implants can last for many years.'],
+                ['replace', 'We create a customized treatment plan, explaining timelines, procedures, and costs clearly.',
+                    'We explain the steps of your treatment and how long each stage may take.'],
+            ],
+            'te' => [
+                ['replace', 'మీ బడ్జెట్ మరియు అవసరానికి తగ్గట్టుగా ఒక ప్లాన్ తయారు చేస్తాం.',
+                    'మీ దంతాల పరిస్థితిని బట్టి చికిత్స దశలు, వాటికి పట్టే సమయం గురించి వివరిస్తాం.'],
             ],
         ],
         56 => [
@@ -224,6 +277,8 @@ function blog_overrides(): array
             'en' => [
                 ['link', 'gum.php', 'Gum treatment', 'gum-care-treatment-in-rajahmundry.php'],
                 ['replace', '>Gum treatment</a>', '>Gum disease treatment</a>'],
+                ['replace', 'Personalised Plan: We explain your diagnosis and recommend a treatment plan with clear options, timelines, and costs.',
+                    'Personalised Plan: We explain the diagnosis, discuss your treatment options and outline the next steps.'],
             ],
         ],
     ];

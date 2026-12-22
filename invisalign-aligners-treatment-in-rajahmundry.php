@@ -159,10 +159,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Progress Monitoring and Final Results</h3>
-                        <p>
-                            At review visits, your dentist checks how your teeth are moving and adjusts the plan if needed. You will also discuss retainers.
-                        </p>
+                        <h3>Review visits and retainers</h3>
+                        <p>At each review, your dentist checks how your teeth are moving. After treatment, retainers help keep your teeth in their new positions.</p>
                     </div>
                 </div>
             </div>
@@ -173,6 +171,18 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4">
+            <h2>Should I choose clear aligners or braces?</h2>
+            <p>Clear aligners are removable, so you can take them out for meals and brushing. They need to be worn as directed. Fixed braces may suit some more complex tooth movements. An assessment of your bite can help you compare the options.</p>
+            <p><a href="<?= $sitePath ?>/orthodontic-treatment-in-rajahmundry.php">Explore fixed braces</a></p>
+            <h3>What happens at the first aligner appointment?</h3>
+            <p>Your dentist checks how your teeth fit together and discusses your goals. If aligners are suitable, a 3D scan helps plan the movement of your teeth and the sequence of trays.</p>
+            <h3>How long will I need to wear aligners?</h3>
+            <p>The timeline depends on the movements your teeth need and how consistently you wear the trays. Ask about daily wear time and the expected number of reviews when you discuss your plan.</p>
+            <p><a href="<?= $sitePath ?>/Invisalign-aligners-treatment-in-rajahmundry">Eating with clear aligners</a></p>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a clear aligner consultation</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

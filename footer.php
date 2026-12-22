@@ -304,22 +304,6 @@
  <script src="<?= clinicAssetUrl('assets/js/ajax-mail.js') ?>"></script>
  <script src="<?= clinicAssetUrl('assets/js/main.js') ?>"></script>
 
-
-
-
-
- <script>
-    function toggleAccordion(header) {
-        const content = header.nextElementSibling;
-        const icon = header.querySelector(".accordion-icon");
-
-        content.classList.toggle("open");
-        icon.classList.toggle("rotate");
-
-        icon.textContent = content.classList.contains("open") ? "−" : "+";
-    }
-</script>
-
 <!-- ==========================================================
      NEW SECTIONS - SLIDER SCRIPTS
      Centralized in footer.php; runs only when matching home sections exist.
