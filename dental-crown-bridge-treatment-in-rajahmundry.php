@@ -103,7 +103,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                A crown covers a damaged tooth. A bridge can fill a gap left by a missing tooth. At Krishna Denta Cure, we assess your teeth and explain which options fit your situation.
+                A dental crown, also called a cap, covers a weakened tooth. A bridge fills a gap left by one or more missing teeth. At Krishna Denta Cure, we check the remaining tooth structure and the teeth beside a gap before recommending an option.
             </p>
         </div>
 
@@ -115,8 +115,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Tooth Preparation and Impressions</h3>
-                        <p>The affected tooth is reshaped, and impressions are taken to create a custom-fitted crown or bridge.</p>
+                        <h3>Checking the tooth and its support</h3>
+                        <p>Your dentist assesses the tooth or gap, the surrounding gums and your bite. For a conventional bridge, the teeth beside the gap need to be strong enough to support it.</p>
                     </div>
                 </div>
             </div>
@@ -142,10 +142,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Temporary and Permanent Placement</h3>
-                        <p>
-                            A temporary crown or bridge may cover the prepared teeth while the final restoration is made.
-                        </p>
+                        <h3>Preparing and recording the shape</h3>
+                        <p>The dentist shapes the tooth or supporting teeth as needed and takes an impression. A temporary cover may protect prepared teeth while the final work is made.</p>
                     </div>
                 </div>
             </div>
@@ -159,10 +157,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Final Fitting and Adjustment</h3>
-                        <p>
-                            Your dentist checks the fit and your bite, makes any necessary adjustments and secures the final crown or bridge.
-                        </p>
+                        <h3>Checking the fit and bite</h3>
+                        <p>Before securing the crown or bridge, the dentist checks its edges and asks you to bite down. Tell the dentist if one side touches first.</p>
                     </div>
                 </div>
             </div>
@@ -173,6 +169,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="dental-crown-bridge-questions">
+            <h2>Choosing and caring for a crown or bridge</h2>
+            <h3>Can a filling repair my tooth instead of a crown?</h3>
+            <p>It depends on the size of the damaged area and how much sound tooth remains. A filling may be enough for a smaller defect. A weakened tooth may need more coverage.</p>
+            <h3>Does every root canal need a crown?</h3>
+            <p>No. The location of the tooth, how much of it remains and the forces on it when you chew help determine the type of restoration.</p>
+            <h3>Can I remove a dental bridge at night?</h3>
+            <p>A fixed bridge stays in place. If you prefer a replacement you can take out, ask whether a partial denture would suit your gap.</p>
+            <h3>How many appointments will I need?</h3>
+            <p>Preparation and fitting often take place at separate visits. The timing depends on the restoration and whether the tooth or gums need treatment first.</p>
+            <h3>How do I clean under a bridge?</h3>
+            <p>Brush around the supporting teeth and clean under the replacement tooth each day. Ask your dentist to demonstrate a floss threader or a suitable interdental brush.</p>
+            <h3>What if my new crown feels high when I bite?</h3>
+            <p>Contact the clinic for a bite check if the crown touches first or chewing hurts. The dentist can check whether it needs adjusting.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/root-canal-treatment-in-rajahmundry.php">Root canal treatment</a></li>
+                <li><a href="<?= $sitePath ?>/dental-implants-treatment-in-rajahmundry.php">Implants for missing teeth</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a crown or bridge assessment</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

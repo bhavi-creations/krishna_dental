@@ -100,7 +100,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                Persistent bad breath can have several causes. At Krishna Denta Cure, we check your teeth and gums and discuss cleaning, treatment and daily care based on what we find.
+                Persistent bad breath is also called halitosis. It can come from tongue coating, gum disease, tooth decay or a dry mouth. At Krishna Denta Cure in Rajahmundry, we look for an oral cause before recommending cleaning or other treatment.
             </p>
         </div>
 
@@ -112,8 +112,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Diagnosis and Oral Cleaning</h3>
-                        <p>Our specialists assess your oral health and perform a professional cleaning to remove plaque, bacteria, and food debris.</p>
+                        <h3>Finding possible causes</h3>
+                        <p>Your dentist checks your teeth, gums and tongue and asks when you notice the odour. Mention dry mouth, medicines and any bleeding when you brush.</p>
                     </div>
                 </div>
             </div>
@@ -139,10 +139,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Treating Underlying Causes</h3>
-                        <p>
-                            If the examination reveals gum disease, cavities or another dental cause, your dentist will explain the relevant treatment options.
-                        </p>
+                        <h3>Treating the cause</h3>
+                        <p>If deposits or gum inflammation are contributing, your dentist may recommend cleaning or gum care. Decay or a dental infection needs its own assessment and treatment.</p>
                     </div>
                 </div>
             </div>
@@ -156,8 +154,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Personalized Oral Hygiene Plan</h3>
-                        <p>We guide you on proper brushing, flossing, and mouthwash use to maintain long-lasting fresh breath and prevent recurrence.</p>
+                        <h3>Planning daily care and follow-up</h3>
+                        <p>Your dentist can show you how to clean between teeth and along the tongue. If symptoms persist after dental problems have been addressed, a medical review may help.</p>
                     </div>
                 </div>
             </div>
@@ -168,6 +166,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="bad-breath-questions">
+            <h2>Questions about persistent bad breath</h2>
+            <h3>Why does my breath still smell after brushing?</h3>
+            <p>A toothbrush can miss food between teeth and coating on the tongue. Gum disease or dry mouth may also contribute, even when you brush regularly.</p>
+            <h3>How can I tell if my gums are involved?</h3>
+            <p>Bleeding, swelling or a persistent bad taste can occur with gum disease. A dentist can examine the gums and check for pockets that trap bacteria.</p>
+            <h3>Can a dry mouth cause bad breath?</h3>
+            <p>Yes. Saliva helps clear food particles. Tell your dentist if your mouth often feels dry, especially after starting a medicine. Speak to the prescriber before changing it.</p>
+            <h3>Is mouthwash enough to treat bad breath?</h3>
+            <p>A rinse may freshen your breath temporarily. It cannot remove hardened deposits or repair a cavity. Treatment depends on what is causing the smell.</p>
+            <h3>When should I see a dentist?</h3>
+            <p>Arrange a check if bad breath continues after a few weeks of consistent brushing, cleaning between teeth and gentle tongue cleaning. Seek care sooner for toothache or swollen gums.</p>
+            <h3>What if my dentist finds no dental cause?</h3>
+            <p>If the problem continues, ask a medical professional about other possible causes, such as tonsil problems or reflux. Describe any other symptoms you have noticed.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/gum-care-treatment-in-rajahmundry.php">Signs of gum disease</a></li>
+                <li><a href="<?= $sitePath ?>/teeth-cleaning-treatment-in-rajahmundry.php">Professional teeth cleaning</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a dental check for bad breath</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

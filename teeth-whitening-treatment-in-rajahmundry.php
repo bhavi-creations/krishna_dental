@@ -104,7 +104,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we examine the type of staining and discuss whether whitening is suitable for your teeth. The amount of colour change varies from person to person.
+                Teeth whitening uses a gel to lighten natural teeth. If your main concern is a surface stain, cleaning alone may help. At Krishna Denta Cure in Rajahmundry, we check the cause of the colour change before recommending treatment.
             </p>
         </div>
 
@@ -116,10 +116,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Teeth Cleaning and Preparation</h3>
-                        <p>
-                            Your dentist checks your teeth and removes surface deposits as needed before applying the whitening gel.
-                        </p>
+                        <h3>Checking the starting shade</h3>
+                        <p>Your dentist checks for decay, gum problems and sensitivity and identifies any visible fillings or crowns. Surface deposits can be removed if needed.</p>
                     </div>
                 </div>
             </div>
@@ -145,8 +143,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Whitening Gel Application</h3>
-                        <p>A specialized whitening gel is applied to your teeth, breaking down deep stains safely.</p>
+                        <h3>Protecting the gums and applying gel</h3>
+                        <p>For in-clinic whitening, the dentist protects the gums and applies whitening gel to the selected teeth. Tell the dentist if your teeth or gums feel uncomfortable.</p>
                     </div>
                 </div>
             </div>
@@ -160,8 +158,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Activation and Final Polishing</h3>
-                        <p>The gel is activated using a light source, followed by a polish for a long-lasting, radiant smile.</p>
+                        <h3>Reviewing the colour change</h3>
+                        <p>Your dentist removes the gel and compares the result with your starting shade. Ask how to manage sensitivity and when to review the colour before considering more treatment.</p>
                     </div>
                 </div>
             </div>
@@ -172,6 +170,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="teeth-whitening-questions">
+            <h2>What to expect from teeth whitening</h2>
+            <h3>Does teeth cleaning whiten teeth?</h3>
+            <p>Cleaning can remove deposits and some surface stains. Whitening changes the colour of natural teeth. The cause of the stain helps your dentist choose between them.</p>
+            <h3>Can whitening lighten crowns, veneers or fillings?</h3>
+            <p>No. These materials keep their existing colour. If you have dental work on a front tooth, ask how it might look beside a lighter natural tooth.</p>
+            <h3>Why is just one tooth darker than the others?</h3>
+            <p>A tooth can change colour after an injury or changes inside the tooth. Have it examined before using whitening products, especially if it hurts.</p>
+            <h3>Will my teeth feel sensitive afterwards?</h3>
+            <p>Temporary sensitivity to cold or sweet foods can occur. Tell your dentist about existing sensitivity before treatment and contact them if discomfort persists.</p>
+            <h3>How long will the results last?</h3>
+            <p>The effect fades over time. Your starting shade and habits such as smoking or drinking tea and coffee influence how soon staining returns.</p>
+            <h3>Can I choose the exact shade I want?</h3>
+            <p>Your dentist can help you set a realistic goal. The response varies with the type of discolouration, so an exact shade cannot be guaranteed.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/teeth-cleaning-vs-teeth-whitening">Cleaning compared with whitening</a></li>
+                <li><a href="<?= $sitePath ?>/tooth-stains-causes-types">Types of tooth stains</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a whitening assessment</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

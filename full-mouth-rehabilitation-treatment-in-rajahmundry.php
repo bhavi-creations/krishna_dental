@@ -103,7 +103,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                When several teeth need care, it helps to plan how they will work together. At Krishna Denta Cure, we assess your bite and discuss the order of any recommended treatments.
+                Full mouth rehabilitation coordinates treatment across the mouth when several damaged, worn or missing teeth affect how you chew. At Krishna Denta Cure, the plan starts with your priorities, the teeth that can be kept and how your bite works.
             </p>
         </div>
 
@@ -115,8 +115,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Comprehensive Oral Evaluation</h3>
-                        <p>We assess teeth, gums, and jaw function to create a personalized treatment plan.</p>
+                        <h3>Mapping the problems</h3>
+                        <p>Your dentist checks the teeth, gums and bite. Describe where you struggle to chew, which teeth feel loose and whether you have noticed your teeth wearing down.</p>
                     </div>
                 </div>
             </div>
@@ -142,8 +142,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Restorative and Cosmetic Procedures</h3>
-                        <p>Treatments like crowns, bridges, implants, or veneers are done to rebuild the smile.</p>
+                        <h3>Planning the treatment order</h3>
+                        <p>The plan prioritises urgent problems and gum health. You can then compare ways to repair damaged teeth and replace missing ones, including crowns, bridges, implants or dentures.</p>
                     </div>
                 </div>
             </div>
@@ -157,10 +157,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Final Adjustments and Smile Enhancement</h3>
-                        <p>
-                            Your dentist checks how the restored teeth meet when you bite and makes any adjustments needed for comfort and function.
-                        </p>
+                        <h3>Reviewing function and comfort</h3>
+                        <p>As treatment progresses, your dentist checks how the teeth meet and where pressure falls when you chew. Follow-up visits help identify areas that need adjustment.</p>
                     </div>
                 </div>
             </div>
@@ -171,6 +169,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="full-mouth-rehabilitation-questions">
+            <h2>Planning full mouth rehabilitation</h2>
+            <h3>Does rehabilitation mean removing all my teeth?</h3>
+            <p>No. Your dentist assesses each tooth and explains which can be repaired, which need monitoring and why a tooth might need removal.</p>
+            <h3>How is this different from a smile makeover?</h3>
+            <p>Rehabilitation focuses on restoring chewing and support across the mouth. A smile makeover starts with appearance. Some treatments can be part of both plans.</p>
+            <h3>Can treatment be done in stages?</h3>
+            <p>Often, yes. Ask which problems need attention first, which stages depend on healing and how your ability to chew will be supported between visits.</p>
+            <h3>How long will the whole process take?</h3>
+            <p>The timeline depends on how many teeth need care and whether surgery or healing is involved. Ask for an estimate of visits and review points for each stage.</p>
+            <h3>What if I grind my teeth at night?</h3>
+            <p>Tell your dentist about grinding or a history of broken restorations. Identifying the cause of wear can affect how the teeth are rebuilt and protected.</p>
+            <h3>What should I bring to the first consultation?</h3>
+            <p>Bring any recent dental records you already have and a list of medicines. Make a note of the foods you avoid and where chewing feels uncomfortable.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/dental-crown-bridge-treatment-in-rajahmundry.php">Crowns and bridges</a></li>
+                <li><a href="<?= $sitePath ?>/dental-dentures-treatment-in-rajahmundry.php">Complete and partial dentures</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Request a rehabilitation assessment</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

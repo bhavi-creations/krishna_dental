@@ -102,7 +102,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we assess your teeth, gums and jaw before discussing an implant. Your dentist will explain placement, healing and how a replacement tooth is fitted.
+                A dental implant replaces a missing tooth root. It can support a crown or help hold replacement teeth in place. At Krishna Denta Cure in Rajahmundry, we check your gums and jawbone and discuss alternatives before you decide.
             </p>
         </div>
 
@@ -114,8 +114,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Implant Placement</h3>
-                        <p>A titanium post is surgically placed into the jawbone, acting as a strong foundation for the replacement tooth.</p>
+                        <h3>Planning and placement</h3>
+                        <p>Your dentist reviews your medical history and checks the space and bone available. If you choose an implant, a post is placed in the jaw during surgery.</p>
                     </div>
                 </div>
             </div>
@@ -141,10 +141,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Healing and Osseointegration</h3>
-                        <p>
-                            As the area heals, your dentist checks how the implant is integrating with the surrounding bone before planning the next stage.
-                        </p>
+                        <h3>Healing and review</h3>
+                        <p>Bone needs time to grow around the implant. Your dentist checks that the area has healed and the implant is stable before fitting the final tooth.</p>
                     </div>
                 </div>
             </div>
@@ -158,8 +156,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Crown Attachment</h3>
-                        <p>A custom-made dental crown is fixed onto the implant, restoring function and aesthetics.</p>
+                        <h3>Fitting the replacement tooth</h3>
+                        <p>For a single missing tooth, the dentist fits a crown to the implant, checks how it meets the opposite teeth and shows you how to clean around it.</p>
                     </div>
                 </div>
             </div>
@@ -170,6 +168,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="dental-implants-questions">
+            <h2>Implant questions before you decide</h2>
+            <h3>Can I have an implant if I lost my tooth years ago?</h3>
+            <p>Possibly. The bone around a gap can shrink over time. An examination and imaging help your dentist assess the bone that remains.</p>
+            <h3>How long does a dental implant take to heal?</h3>
+            <p>Healing often takes several months. Your dentist can explain what needs to heal before the final crown can be fitted and what you might wear in the meantime.</p>
+            <h3>Can an older adult have dental implants?</h3>
+            <p>Age alone does not decide this. Your general health, medicines, gum health and ability to keep the implant clean all matter.</p>
+            <h3>How does an implant differ from a bridge?</h3>
+            <p>An implant sits in the jawbone. A conventional bridge relies on neighbouring teeth for support. Ask how each option would affect the teeth beside your gap.</p>
+            <h3>What could affect healing after surgery?</h3>
+            <p>Smoking and some health conditions can slow healing. Tell your dentist about your health and medicines before surgery so you can discuss your individual risks.</p>
+            <h3>What should I do if my implant feels loose?</h3>
+            <p>Contact your dentist promptly. The crown or the implant itself may be loose. Avoid chewing on that side until the cause is checked.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/dental-crown-bridge-treatment-in-rajahmundry.php">How dental bridges work</a></li>
+                <li><a href="<?= $sitePath ?>/dental-dentures-treatment-in-rajahmundry.php">Removable dentures</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Request an implant consultation</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

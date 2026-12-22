@@ -102,7 +102,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                If your gums bleed or feel swollen, a dental assessment can help identify the cause. At Krishna Denta Cure, we discuss cleaning and further care based on your gum health.
+                Bleeding when you brush can be an early sign of gum disease. At Krishna Denta Cure in Rajahmundry, we check whether inflammation affects only the gums or has reached the tissues that support your teeth.
             </p>
         </div>
 
@@ -114,8 +114,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Diagnosis and Deep Cleaning</h3>
-                        <p>We examine your gums and perform scaling and root planing to remove plaque, tartar, and bacteria from gum pockets.</p>
+                        <h3>Checking your gums</h3>
+                        <p>Your dentist checks for swelling and bleeding and measures the spaces between your teeth and gums. X-rays may help show whether the bone has changed.</p>
                     </div>
                 </div>
             </div>
@@ -141,8 +141,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Medication and Treatment</h3>
-                        <p>Antibiotics or medicated rinses may be prescribed to reduce infection and inflammation, promoting faster healing.</p>
+                        <h3>Cleaning above or below the gumline</h3>
+                        <p>The depth of the gum pockets helps guide treatment. Some people need cleaning below the gumline to remove deposits from the roots of their teeth.</p>
                     </div>
                 </div>
             </div>
@@ -156,8 +156,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Long-Term Gum Care</h3>
-                        <p>We provide guidance on oral hygiene, follow-up visits, and lifestyle changes to maintain healthy gums and prevent future issues.</p>
+                        <h3>Checking the response to treatment</h3>
+                        <p>At a review, your dentist checks for bleeding and measures the pockets again. You can practise cleaning difficult areas and agree on follow-up visits.</p>
                     </div>
                 </div>
             </div>
@@ -168,6 +168,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="gum-care-questions">
+            <h2>Questions about bleeding gums and gum disease</h2>
+            <h3>Why do my gums bleed even though I brush every day?</h3>
+            <p>Plaque can remain between teeth or around the gumline. A dentist can check for inflammation and show you how to clean areas you may be missing.</p>
+            <h3>What is the difference between gingivitis and periodontitis?</h3>
+            <p>Gingivitis affects the gums. Periodontitis also damages the tissues and bone supporting the teeth. The difference matters when planning care.</p>
+            <h3>Do I need a deep cleaning or routine scaling?</h3>
+            <p>Routine scaling removes hardened deposits. Deeper pockets may need cleaning along the roots below the gums. Your examination helps determine which is appropriate.</p>
+            <h3>Will I need antibiotics for bleeding gums?</h3>
+            <p>Bleeding alone does not mean you need antibiotics. A dentist will look for the cause and decide whether any medicine is appropriate alongside cleaning.</p>
+            <h3>Can gum disease cause bad breath?</h3>
+            <p>Yes. Bacteria around inflamed gums can contribute to persistent bad breath. Dry mouth and other dental problems can also play a part.</p>
+            <h3>When should I seek urgent dental care?</h3>
+            <p>Seek urgent dental advice if a tooth becomes loose or your gums become very painful and swollen. Do not wait for a routine cleaning appointment.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/teeth-cleaning-treatment-in-rajahmundry.php">Teeth cleaning and scaling</a></li>
+                <li><a href="<?= $sitePath ?>/bad-breath-treatment-in-rajahmundry.php">Persistent bad breath</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a gum assessment</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

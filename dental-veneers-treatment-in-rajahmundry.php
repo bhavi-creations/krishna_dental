@@ -102,7 +102,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we discuss the changes you would like to make to the shape or colour of your teeth. We then check whether veneers are a suitable option.
+                Dental veneers are thin coverings bonded to the front of teeth. They can change the look of a small chip, a gap or a stain. At Krishna Denta Cure, we check your bite and enamel and discuss how much of the tooth each option would change.
             </p>
         </div>
 
@@ -114,8 +114,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Consultation and Tooth Preparation</h3>
-                        <p>We assess your teeth and remove a thin enamel layer to prepare the surface for veneer placement.</p>
+                        <h3>Deciding whether to prepare the tooth</h3>
+                        <p>Your dentist checks for decay and gum disease first. Before you decide, ask how much enamel would need to be removed and whether there is a more conservative option.</p>
                     </div>
                 </div>
             </div>
@@ -141,8 +141,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Custom Veneer Fabrication</h3>
-                        <p>Impressions are taken, and custom veneers are crafted to match your tooth shape, color, and aesthetics.</p>
+                        <h3>Choosing the shape and shade</h3>
+                        <p>You and your dentist compare shades with the teeth beside the veneer. For a laboratory-made veneer, an impression records the prepared tooth.</p>
                     </div>
                 </div>
             </div>
@@ -156,10 +156,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Bonding and Final Adjustments</h3>
-                        <p>
-                            Your dentist checks the shape and shade of the veneers with you before bonding them and reviewing your bite.
-                        </p>
+                        <h3>Bonding and checking your bite</h3>
+                        <p>Your dentist shows you the proposed fit and colour before bonding the veneer. After fitting, the dentist checks that the edges feel smooth and your teeth meet comfortably.</p>
                     </div>
                 </div>
             </div>
@@ -170,6 +168,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="dental-veneers-questions">
+            <h2>Questions to ask before choosing veneers</h2>
+            <h3>Would whitening be enough for a stained tooth?</h3>
+            <p>Whitening changes the shade of natural teeth. If the colour is the only concern, discuss whitening first. A veneer can also change the shape of the tooth.</p>
+            <h3>How are porcelain and composite veneers different?</h3>
+            <p>Porcelain veneers are usually made outside the mouth and bonded in place. A dentist can shape composite resin directly on the tooth. Preparation and repair needs differ.</p>
+            <h3>Can I change my mind after enamel is removed?</h3>
+            <p>Removed enamel does not grow back. If treatment requires enamel removal, the change is permanent and the tooth may need a covering in the future.</p>
+            <h3>Can veneers close a gap instead of braces?</h3>
+            <p>Veneers can disguise some small spaces by changing tooth shape. Braces move teeth and may be more appropriate if spacing is linked to your bite.</p>
+            <h3>Will grinding my teeth damage veneers?</h3>
+            <p>Clenching or grinding can chip veneers. Tell your dentist if you grind your teeth or wake with a sore jaw so this can be considered before treatment.</p>
+            <h3>How do I care for a veneer?</h3>
+            <p>Brush with fluoride toothpaste, clean between the teeth daily and avoid biting hard objects. Arrange a check if an edge feels rough or a veneer becomes loose.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/teeth-whitening-treatment-in-rajahmundry.php">Professional teeth whitening</a></li>
+                <li><a href="<?= $sitePath ?>/orthodontic-treatment-in-rajahmundry.php">Braces and orthodontics</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a veneer consultation</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

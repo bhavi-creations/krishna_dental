@@ -101,7 +101,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                A smile makeover starts with what you would like to change. At Krishna Denta Cure, we assess your teeth and discuss which cosmetic or restorative treatments may suit you.
+                A smile makeover, sometimes called smile designing, is a plan to change features such as tooth colour, shape or spacing. At Krishna Denta Cure, we start with the one change you most want to see and check whether a single treatment could address it.
             </p>
         </div>
 
@@ -113,8 +113,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Smile Assessment and Planning</h3>
-                        <p>We evaluate your teeth, gums, and facial structure to design a personalized smile makeover plan.</p>
+                        <h3>Discussing your priorities</h3>
+                        <p>Tell your dentist what you notice when you smile. The dentist checks for decay and gum problems and considers how your teeth meet before suggesting changes.</p>
                     </div>
                 </div>
             </div>
@@ -140,8 +140,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Cosmetic and Restorative Treatments</h3>
-                        <p>Depending on your needs, treatments may include teeth whitening, veneers, crowns, or orthodontics.</p>
+                        <h3>Comparing the options</h3>
+                        <p>Whitening changes colour, veneers change the visible surface and orthodontics moves teeth. Discuss how much tooth preparation each option involves and whether treatment can be staged.</p>
                     </div>
                 </div>
             </div>
@@ -155,10 +155,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Final Adjustments and Smile Reveal</h3>
-                        <p>
-                            Your dentist checks how the restorations look and how your teeth meet, then discusses any final adjustments with you.
-                        </p>
+                        <h3>Reviewing appearance and function</h3>
+                        <p>If teeth have been restored, your dentist checks their shape, shade and bite. You can explain how they feel when you speak or chew and ask about long-term care.</p>
                     </div>
                 </div>
             </div>
@@ -169,6 +167,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="smile-makeover-questions">
+            <h2>Planning changes to your smile</h2>
+            <h3>Do I need veneers for a smile makeover?</h3>
+            <p>No. If your concern is mainly staining, cleaning or whitening may be enough. If the concern is alignment, orthodontic treatment may be worth considering.</p>
+            <h3>Can I change just one chipped front tooth?</h3>
+            <p>Often, a single tooth can be assessed on its own. Your dentist checks the extent of the chip and compares repair options with the shade and shape of nearby teeth.</p>
+            <h3>Can a gap be closed without changing tooth shape?</h3>
+            <p>Orthodontics can move teeth to reduce some gaps. A veneer changes the visible width of a tooth. The size and cause of the gap help guide the choice.</p>
+            <h3>What if I already have crowns or fillings?</h3>
+            <p>Point them out during your visit. Whitening does not lighten these materials, so your dentist should consider colour matching before planning any new work.</p>
+            <h3>Which changes are permanent?</h3>
+            <p>Removing enamel to prepare a tooth is irreversible. Ask what will be removed, which alternatives preserve more natural tooth and what may need replacing later.</p>
+            <h3>How many visits will a smile makeover take?</h3>
+            <p>A colour change and a plan involving tooth movement have different timelines. Ask for the order of treatment and the number of visits expected for each part.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/dental-veneers-treatment-in-rajahmundry.php">What veneers can change</a></li>
+                <li><a href="<?= $sitePath ?>/teeth-whitening-treatment-in-rajahmundry.php">Teeth whitening options</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a smile consultation</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

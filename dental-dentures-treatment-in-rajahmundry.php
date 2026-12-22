@@ -102,7 +102,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we discuss how missing teeth affect your day-to-day life. We take impressions and check the fit of your dentures before making any necessary adjustments.
+                Dentures are removable replacements for missing teeth. A partial denture fits around teeth you still have. A complete denture replaces all teeth in the upper or lower jaw. At Krishna Denta Cure, we assess your gums and how you chew before planning the fit.
             </p>
         </div>
 
@@ -114,8 +114,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Oral Examination and Impressions</h3>
-                        <p>We assess your oral health and take precise impressions to create custom-fitted dentures.</p>
+                        <h3>Examining the mouth and taking impressions</h3>
+                        <p>Your dentist checks your gums and remaining teeth. Impressions record the shape of your mouth so the denture can rest on the right areas.</p>
                     </div>
                 </div>
             </div>
@@ -141,8 +141,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Trial and Adjustments</h3>
-                        <p>A trial set is fitted to check comfort, bite alignment, and aesthetics before finalizing.</p>
+                        <h3>Trying the denture before it is finished</h3>
+                        <p>During a trial fitting, you can see how the teeth look, say a few words and check how your bite feels. Point out any pressure or uneven contact.</p>
                     </div>
                 </div>
             </div>
@@ -156,10 +156,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Final Denture Placement</h3>
-                        <p>
-                            Your dentist fits the finished dentures, checks your bite and explains how to arrange adjustments if you notice any sore spots.
-                        </p>
+                        <h3>Fitting and adjusting the denture</h3>
+                        <p>Your dentist shows you how to put the denture in, remove it and clean it. A follow-up adjustment may help if you develop a sore spot.</p>
                     </div>
                 </div>
             </div>
@@ -170,6 +168,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="dental-dentures-questions">
+            <h2>Getting used to complete or partial dentures</h2>
+            <h3>Can I get a denture if I still have some teeth?</h3>
+            <p>Yes. A partial denture can replace missing teeth while keeping suitable natural teeth. Your dentist will check which teeth can provide support.</p>
+            <h3>How is a denture different from a bridge?</h3>
+            <p>You remove a denture to clean it. A fixed bridge stays in place and uses nearby teeth or implants for support. The size and position of the gap matter.</p>
+            <h3>How soon will eating feel normal?</h3>
+            <p>It can take several weeks to adapt. Try small pieces of soft food and chew on both sides. Gradually add firmer foods as you feel more comfortable.</p>
+            <h3>What can I do if my speech sounds different?</h3>
+            <p>Practise reading aloud and repeat difficult words slowly. If the denture moves when you speak or the problem continues, ask for a fit check.</p>
+            <h3>Should I take dentures out at night?</h3>
+            <p>Usually, yes, unless your dentist has given different instructions after an extraction. Clean the dentures and ask how to store them overnight.</p>
+            <h3>What if my dentures rub or feel loose?</h3>
+            <p>Book an adjustment. Gums and the supporting bone can change shape over time. Do not file the denture or try to repair it yourself.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/dental-crown-bridge-treatment-in-rajahmundry.php">Fixed dental bridges</a></li>
+                <li><a href="<?= $sitePath ?>/dental-implants-treatment-in-rajahmundry.php">Dental implants</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a denture assessment</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

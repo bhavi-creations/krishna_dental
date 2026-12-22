@@ -102,7 +102,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                Fluoride treatments and sealants help protect teeth in different ways. At Krishna Denta Cure, we assess the risk of tooth decay and discuss which option may suit your child.
+                Fluoride helps strengthen enamel. A dental sealant covers the narrow grooves on the chewing surface of a back tooth. At Krishna Denta Cure, we check your child's teeth and risk of cavities to decide whether one or both options could help.
             </p>
         </div>
 
@@ -114,10 +114,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Teeth Cleaning and Preparation</h3>
-                        <p>
-                            Your dentist prepares the tooth surfaces for the selected fluoride treatment or sealant.
-                        </p>
+                        <h3>Checking which teeth need protection</h3>
+                        <p>Your dentist looks for early signs of decay and checks which back teeth have come through. Deep grooves can be difficult to reach with a toothbrush.</p>
                     </div>
                 </div>
             </div>
@@ -143,8 +141,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Fluoride and Sealant Application</h3>
-                        <p>A fluoride gel is applied to strengthen enamel, followed by a protective sealant on molars.</p>
+                        <h3>Applying fluoride or a sealant</h3>
+                        <p>The dentist can apply fluoride gel to strengthen enamel. For a sealant, the dentist cleans and dries the selected chewing surface before placing the coating.</p>
                     </div>
                 </div>
             </div>
@@ -158,10 +156,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Drying and Final Check</h3>
-                        <p>
-                            Your dentist checks the application and explains any aftercare needed for the material used.
-                        </p>
+                        <h3>Checking the result and explaining aftercare</h3>
+                        <p>After a sealant is placed, the dentist checks the coating and bite. After fluoride treatment, ask when your child can eat, drink and brush again for the product used.</p>
                     </div>
                 </div>
             </div>
@@ -172,6 +168,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="fluoride-application-and-dental-sealant-questions">
+            <h2>Fluoride and sealants for children</h2>
+            <h3>Does my child need both fluoride and sealants?</h3>
+            <p>Not always. Fluoride helps protect enamel across the mouth. Sealants are aimed at specific grooves. The dentist may recommend either option or a combination.</p>
+            <h3>When should I ask about sealants for permanent molars?</h3>
+            <p>Ask when the first permanent molars appear, often around age six, and again when the next set comes through, often around age twelve. Timing varies between children.</p>
+            <h3>Is placing a sealant like having a filling?</h3>
+            <p>A preventive sealant is usually painted onto a prepared tooth surface without drilling. A tooth with a cavity needs a separate assessment to decide what treatment is appropriate.</p>
+            <h3>Is fluoride toothpaste still needed after treatment?</h3>
+            <p>Yes. Keep brushing twice daily with an age-appropriate amount of fluoride toothpaste. Ask the dentist to show you how much to use and how to help your child brush.</p>
+            <h3>Can a dental sealant wear away?</h3>
+            <p>Yes. Sealants can chip or wear over time. At check-ups, the dentist can see whether the grooves are still covered or whether a repair is needed.</p>
+            <h3>Can a sealed tooth still get a cavity?</h3>
+            <p>Yes. A sealant protects the covered grooves. Other surfaces and the spaces between teeth still need daily cleaning and regular dental checks.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/teeth-cleaning-treatment-in-rajahmundry.php">Dental cleaning</a></li>
+                <li><a href="<?= $sitePath ?>/contact.php">Clinic hours and directions</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a preventive dental visit</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

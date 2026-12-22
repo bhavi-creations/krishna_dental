@@ -177,7 +177,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we examine the position of your wisdom tooth and discuss whether removal is needed. If it is, we explain the procedure and aftercare.
+                A wisdom tooth that is difficult to clean can trap food or cause repeated gum infections. At Krishna Denta Cure in Rajahmundry, we check the tooth and the one beside it before discussing whether to monitor it or remove it.
             </p>
         </div>
 
@@ -189,10 +189,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Diagnosis and Preparation</h3>
-                        <p>
-                            Your dentist checks the position of the wisdom tooth on an X-ray and discusses the anaesthetic plan with you.
-                        </p>
+                        <h3>Examining the wisdom tooth</h3>
+                        <p>Your dentist checks how far the tooth has come through. An X-ray can show its angle and how close its roots are to nearby structures.</p>
                     </div>
                 </div>
             </div>
@@ -226,10 +224,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Tooth Extraction</h3>
-                        <p>
-                          The wisdom tooth is gently extracted using advanced techniques. In some cases, minor incisions may be needed for safe removal.
-                        </p>
+                        <h3>Removing the tooth</h3>
+                        <p>After the area is numb, the dentist loosens the tooth. If it is partly covered by gum or bone, a small cut or removal in sections may be necessary.</p>
                     </div>
                 </div>
             </div>
@@ -243,10 +239,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Healing and Aftercare</h3>
-                        <p>
-                            Your dentist cleans the area and places stitches if needed. You will receive aftercare instructions and advice on when to contact the clinic.
-                        </p>
+                        <h3>Looking after the socket</h3>
+                        <p>Your dentist checks the socket, uses stitches if needed and explains how to protect the blood clot as the area heals. Ask when to resume normal brushing near the socket.</p>
                     </div>
                 </div>
             </div>
@@ -260,6 +254,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="wisdom-teeth-questions">
+            <h2>Wisdom tooth extraction and recovery</h2>
+            <h3>Does every impacted wisdom tooth need removal?</h3>
+            <p>No. An impacted tooth has not come through normally. If it is healthy and causing no problems, a dentist may recommend monitoring it at check-ups.</p>
+            <h3>Will I feel pain during removal?</h3>
+            <p>Local anaesthetic numbs the area. You may feel pressure or movement. Tell the dentist straight away if you feel pain during the procedure.</p>
+            <h3>How much time should I take off work?</h3>
+            <p>Many people return to normal activities the next day. A more difficult extraction or a general anaesthetic may mean you need a few days off.</p>
+            <h3>What can I eat after wisdom tooth removal?</h3>
+            <p>Choose soft foods while chewing is uncomfortable. Avoid hard foods and small pieces that can lodge in the socket. Follow the aftercare instructions you receive.</p>
+            <h3>What is dry socket?</h3>
+            <p>Dry socket can occur when the protective clot is lost or fails to form. Pain that gets worse a few days after removal needs prompt dental assessment.</p>
+            <h3>Which symptoms need urgent help?</h3>
+            <p>Seek urgent dental care for bleeding that will not stop, fever or worsening pain and swelling. If swelling affects breathing or swallowing, seek emergency medical care immediately.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/contact.php">Clinic contact and directions</a></li>
+                <li><a href="<?= $sitePath ?>/doctors.php">Meet the dental team</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book a wisdom tooth assessment</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">

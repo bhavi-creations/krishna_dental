@@ -101,7 +101,7 @@ include 'header.php';
             </h1>
 
             <p class="fs-md text-title mb-0 service_premium_intro">
-                At Krishna Denta Cure, we examine how your teeth meet and discuss whether braces or clear aligners suit your needs. Your plan includes review visits and advice on retainers.
+                Braces move teeth gradually to improve alignment and how the upper and lower teeth meet. At Krishna Denta Cure in Rajahmundry, Dr. B. Suresh Kumar and the team assess crowding, gaps and bite problems in children and adults.
             </p>
         </div>
 
@@ -113,8 +113,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 1:</div>
-                        <h3>Consultation and Treatment Planning</h3>
-                        <p>Our specialists assess your teeth alignment and bite to recommend the best orthodontic solution, such as braces or aligners.</p>
+                        <h3>Assessing your teeth and bite</h3>
+                        <p>Your orthodontist checks how your teeth fit together and how much space is available. You can discuss the tooth movements needed and whether braces or clear aligners are suitable.</p>
                     </div>
                 </div>
             </div>
@@ -140,8 +140,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 2:</div>
-                        <h3>Braces or Aligner Placement</h3>
-                        <p>Customized braces or clear aligners are fitted to gradually shift teeth into the desired position for a straight smile.</p>
+                        <h3>Fitting the appliance</h3>
+                        <p>For fixed braces, brackets are attached to the teeth and connected with a wire. The team shows you how to clean around the brackets and what to do if a wire rubs.</p>
                     </div>
                 </div>
             </div>
@@ -155,10 +155,8 @@ include 'header.php';
 
                     <div class="service_premium_step_copy">
                         <div class="service_premium_step_label">Step 3:</div>
-                        <h3>Regular Adjustments and Retention</h3>
-                        <p>
-                            At review visits, your orthodontist checks how your teeth are moving. At the end of treatment, you can discuss a retainer plan.
-                        </p>
+                        <h3>Regular reviews and retainers</h3>
+                        <p>Your orthodontist checks progress and adjusts the braces as needed. When active treatment ends, a retainer helps keep the teeth in their new positions.</p>
                     </div>
                 </div>
             </div>
@@ -169,6 +167,28 @@ include 'header.php';
                 </div>
             </div>
         </div>
+
+        <section class="my-4" id="orthodontic-questions">
+            <h2>Questions about starting braces</h2>
+            <h3>When should I bring my child for an orthodontic check?</h3>
+            <p>Ask for an assessment if teeth are coming through crowded, the jaws do not meet comfortably or your child struggles to bite. A check does not always mean starting braces straight away.</p>
+            <h3>Can adults have braces?</h3>
+            <p>Yes. The health of the gums and supporting bone matters. Your dentist may recommend treating decay or gum problems before moving the teeth.</p>
+            <h3>Are clear aligners as effective as fixed braces?</h3>
+            <p>Both can move teeth. The best choice depends on the movements required and whether removable trays can be worn as directed. Some movements are easier to manage with fixed braces.</p>
+            <h3>How long do braces take and how often are reviews?</h3>
+            <p>Many fixed-brace plans take around one to two years, with adjustments often six to eight weeks apart. Your bite and progress determine your own schedule.</p>
+            <h3>What if a wire rubs or a bracket comes loose?</h3>
+            <p>Contact the clinic for advice and an appointment if needed. Tell the team which part is loose or rubbing and whether it is making it hard to eat.</p>
+            <h3>Why do I need a retainer after braces?</h3>
+            <p>Teeth can move again after braces come off. Follow your orthodontist's wear schedule and contact the clinic promptly if the retainer breaks or no longer fits.</p>
+            <p>Related information</p>
+            <ul>
+                <li><a href="<?= $sitePath ?>/invisalign-aligners-treatment-in-rajahmundry.php">Compare clear aligners</a></li>
+                <li><a href="<?= $sitePath ?>/child-orthodontic-signs">Signs your child may need an orthodontic check</a></li>
+            </ul>
+            <p><a href="<?= $sitePath ?>/appointment.php">Book an orthodontic consultation</a></p>
+        </section>
 
         <!-- Bottom highlights -->
         <div class="service_premium_bottom_bar">
