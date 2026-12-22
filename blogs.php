@@ -12,19 +12,28 @@ if (!empty($service)) {
 }
 $sql .= " ORDER BY created_at DESC";
 
-$stmt = $conn->prepare($sql);
-
-// Check if SQL prepare failed to prevent fatal crash
-if (!$stmt) {
-  die("Database Query Error: " . $conn->error);
+// Report query failures separately from empty results.
+try {
+  $stmt = $conn->prepare($sql);
+  if (!$stmt) {
+    throw new RuntimeException('Could not prepare the blog query.');
+  }
+  if (!empty($service)) {
+    $stmt->bind_param("s", $service);
+  }
+  if (!$stmt->execute() || !($result = $stmt->get_result())) {
+    throw new RuntimeException('Could not retrieve blog posts.');
+  }
+} catch (RuntimeException $error) {
+  error_log('blogs.php: ' . $error->getMessage());
+  http_response_code(500);
+  exit('Unable to load blog posts right now.');
 }
 
-if (!empty($service)) {
-  $stmt->bind_param("s", $service);
+$emptyDentures = $service === 'Dentures' && $result->num_rows === 0;
+if ($emptyDentures) {
+  http_response_code(404);
 }
-
-$stmt->execute();
-$result = $stmt->get_result();
 
 $pageTitle = 'Dental Care Blog | Krishna Denta Cure, Rajahmundry';
 $pageDescription = 'Read the Krishna Denta Cure blog in English or Telugu. Explore oral hygiene, aligners, tooth replacement and questions to ask at your next dental visit.';
@@ -157,7 +166,7 @@ include 'header.php';
         <div class="grid row">
 
           <?php
-          if ($result && $result->num_rows > 0) {
+          if ($result->num_rows > 0) {
             while ($row = $result->fetch_assoc()) {
 
               // ✅ Image path
@@ -203,6 +212,14 @@ include 'header.php';
                   </div>
               </div>";
             }
+          } elseif ($emptyDentures) {
+          ?>
+            <div class="col-12 text-center">
+              <p class="text-white">There are currently no denture articles.</p>
+              <a class="blog_main_btn" href="<?= $sitePath ?>/dental-dentures-treatment-in-rajahmundry.php">Explore dentures</a>
+              <a class="blog_main_btn" href="<?= $sitePath ?>/blogs.php">Browse all dental articles</a>
+            </div>
+          <?php
           } else {
             echo "<p>No blog posts found.</p>";
           }

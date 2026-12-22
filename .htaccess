@@ -1,5 +1,37 @@
 RewriteEngine On
 
+# Legacy home and treatment URLs. Preserve campaign parameters.
+RewriteCond %{THE_REQUEST} "^(GET|HEAD) /(?:krishna_dental/)?index[? ]"
+RewriteRule ^index$ https://krishnadentacureclinic.com/ [R=301,L]
+RewriteRule ^badbreath_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/bad-breath-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^fullmouth_rehabilitation_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/full-mouth-rehabilitation-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^gum_care_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/gum-care-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^smilemakeover_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/smile-makeover-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^orthodontic_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/orthodontic-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^dentalimplants_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/dental-implants-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^dentaldentures_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/dental-dentures-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^dentalcrown_bridge_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/dental-crown-bridge-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^wisdomteeth_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/wisdom-teeth-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^rootcanal_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/root-canal-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^veneers$ https://krishnadentacureclinic.com/dental-veneers-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^invisaliners$ https://krishnadentacureclinic.com/invisalign-aligners-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^fullmouth$ https://krishnadentacureclinic.com/full-mouth-rehabilitation-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^wisdom$ https://krishnadentacureclinic.com/wisdom-teeth-treatment-in-rajahmundry.php [R=301,L]
+
+# ID 75. Search Console shows line breaks before Don or Have in the old article URL.
+RewriteCond %{THE_REQUEST} "^(GET|HEAD) /(?:krishna_dental/)?fullblog(\.php)?[?]"
+RewriteCond %{QUERY_STRING} "^id=Celebrities([+]|%20)(?:%0A|%0D%0A)?Don(%E2%80%99|%27|')t([+]|%20)(?:%0A|%0D%0A)?Have([+]|%20)Perfect([+]|%20)Teeth([+]|%20)by([+]|%20)Birth([+]|%20)(%E2%80%94|-)([+]|%20)Here(%E2%80%99|%27|')s([+]|%20)the([+]|%20)Truth$" [NC]
+RewriteRule ^fullblog(\.php)?$ kdc-article-redirect.php?article=75 [END]
+
+# Verified article aliases. Keep the existing numeric URLs for posts without a slug.
+RewriteCond %{THE_REQUEST} "^(GET|HEAD) /(?:krishna_dental/)?(fullblog|service_detsils)(\.php)?[?]"
+RewriteCond %{QUERY_STRING} ^id=(75|78|8[2-9]|9[0-2])$
+RewriteRule ^(fullblog|service_detsils)(\.php)?$ kdc-article-redirect.php [END]
+
+RewriteCond %{THE_REQUEST} "^(GET|HEAD) /(?:krishna_dental/)?fullblog\.php[?]"
+RewriteCond %{QUERY_STRING} ^id=Invisalign-aligners-treatment-in-rajahmundry$
+RewriteRule ^fullblog\.php$ kdc-article-redirect.php [END]
+
 # 01 - Clear aligners treatment page (also served under /krishna_dental/ on XAMPP)
 RewriteCond %{THE_REQUEST} ^(GET|HEAD)\s/+(?:krishna_dental/)?invisalignaligners_clearaligners_treatment_in_rajahmundry\.php[?\s]
 RewriteRule ^invisalignaligners_ https://krishnadentacureclinic.com/invisalign-aligners-treatment-in-rajahmundry.php [R=301,L]
@@ -20,7 +52,8 @@ RewriteRule ^doctors/?$ /doctors.php [R=301,L]
 RewriteRule ^services/?$ /services.php [R=301,L]
 RewriteRule ^contact/?$ /contact.php [R=301,L]
 RewriteRule ^appointment/?$ /appointment.php [R=301,L]
-RewriteRule ^blogs/?$ /blogs.php [R=301,L]
+RewriteCond %{REQUEST_URI} ^/(krishna_dental/)?
+RewriteRule ^blogs/?$ /%1blogs.php [R=301,L]
 RewriteRule ^terms/?$ /terms.php [R=301,L]
 RewriteRule ^privacy/?$ /privacy.php [R=301,L]
 RewriteRule ^(root-canal|wisdom-teeth|bad-breath|gum-care|teeth-cleaning|orthodontic|dental-crown-bridge|dental-veneers|smile-makeover|teeth-whitening|invisalign-aligners|dental-dentures|fluoride-application-and-dental-sealant|full-mouth-rehabilitation|dental-implants)-treatment-in-rajahmundry/?$ /$1-treatment-in-rajahmundry.php [R=301,L]
@@ -35,11 +68,10 @@ RewriteRule ^gum/?$ /gum-care-treatment-in-rajahmundry.php [R=301,L]
 
 
 
-# Old blog URLs -> working blog pages
-RewriteCond %{QUERY_STRING} ^id=([0-9]+)$
-RewriteRule ^fullblog$ /fullblog.php?id=%1 [R=301,L]
-RewriteCond %{QUERY_STRING} ^id=([0-9]+)$
-RewriteRule ^service_detsils(\.php)?$ /fullblog.php?id=%1 [R=301,L]
+# Preserve the numeric query and the local XAMPP directory for older blog links.
+RewriteCond %{QUERY_STRING} ^id=[0-9]+$
+RewriteCond %{REQUEST_URI} ^/(krishna_dental/)?
+RewriteRule ^(?:fullblog|service_detsils(?:\.php)?)$ /%1fullblog.php [R=301,L]
 
 # Duplicate gum page
 RewriteRule ^gum\.php$ /gum-care-treatment-in-rajahmundry.php [R=301,L]
