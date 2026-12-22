@@ -39,6 +39,13 @@ foreach ($staticPages as $path => $file) {
     $urls[] = [$base . $path, $mtime ? date('Y-m-d', $mtime) : null];
 }
 
+// Confirmed content revisions until the editor tracks modification dates.
+// Update individual IDs for later edits. Rebuilding the sitemap must not advance them.
+$kdcBlogEdits = array_fill_keys([
+    92, 91, 90, 89, 88, 87, 82, 83, 84, 85, 86,
+    78, 75, 73, 72, 71, 68, 63, 61, 58, 56, 54,
+], '2026-12-22');
+
 // Blog posts. If the database is unreachable, still serve the static pages.
 try {
     mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
@@ -54,7 +61,9 @@ try {
             $loc = $base . '/fullblog.php?id=' . (int) $row['id'];
         }
         $time = strtotime((string) $row['created_at']);
-        $urls[] = [$loc, $time ? date('Y-m-d', $time) : null];
+        $publishedYmd = $time ? date('Y-m-d', $time) : '';
+        $lastmod = max($publishedYmd, $kdcBlogEdits[(int) $row['id']] ?? '');
+        $urls[] = [$loc, $lastmod];
     }
 } catch (Throwable $e) {
     error_log('sitemap.php: blog list unavailable: ' . $e->getMessage());

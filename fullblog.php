@@ -293,6 +293,11 @@ include 'header.php';
             font-size: 16px;
         }
 
+        /* Some Telugu FAQ spans carry a white background from the editor. */
+        .fullblog_article .full-content [style*="background-color: rgb(255, 255, 255)"] {
+            background-color: transparent !important;
+        }
+
         .fullblog_article .full-content h2,
         .fullblog_article .full-content h3,
         .fullblog_article .main-content h2,
