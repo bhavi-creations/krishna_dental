@@ -1,5 +1,14 @@
 RewriteEngine On
 
+# 01 - Clear aligners treatment page (also served under /krishna_dental/ on XAMPP)
+RewriteCond %{THE_REQUEST} ^(GET|HEAD)\s/+(?:krishna_dental/)?invisalignaligners_clearaligners_treatment_in_rajahmundry\.php[?\s]
+RewriteRule ^invisalignaligners_ https://krishnadentacureclinic.com/invisalign-aligners-treatment-in-rajahmundry.php [R=301,L]
+
+# 02 - Eating with clear aligners article
+RewriteCond %{THE_REQUEST} ^(GET|HEAD)\s/+(?:krishna_dental/)?fullblog\?
+RewriteCond %{QUERY_STRING} ^id=Invisalign-aligners-treatment-in-rajahmundry$
+RewriteRule ^fullblog$ https://krishnadentacureclinic.com/Invisalign-aligners-treatment-in-rajahmundry [R=301,L,QSD]
+
 # Homepage duplicates -> /
 RewriteCond %{THE_REQUEST} \s/(index|home)\.php[\s?] [NC]
 RewriteRule ^ / [R=301,L]
