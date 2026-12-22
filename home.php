@@ -1405,7 +1405,6 @@ include 'header.php';
                     $blog_url = !empty($row['slug']) ? (preg_match('/^[a-zA-Z0-9_-]+$/D', $row['slug']) ? './' : 'fullblog.php?slug=') . rawurlencode($row['slug']) : 'fullblog.php?id=' . (int) $blog_id;
                     require_once __DIR__ . '/blog_overrides.php';
                     $title = htmlspecialchars(html_entity_decode(blog_display_title((int) $row['id'], (string) $row['title']), ENT_QUOTES | ENT_HTML5, 'UTF-8'), ENT_QUOTES, 'UTF-8');
-                    $main_content = $row['main_content'];
                     $main_image = $row['main_image'];
                     $video = $row['video'];
 
@@ -1431,9 +1430,8 @@ include 'header.php';
                     }
                     echo "<h5 class='card-title my-3'>{$title}</h5>";
                     // Display a short portion of the blog content
-                    $excerpt = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) $main_content), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
-                    $excerpt = function_exists('mb_substr') ? mb_substr($excerpt, 0, 90, 'UTF-8') : substr($excerpt, 0, 90);
-                    echo "<p class='card-text' style='color:#ffffff !important;'>" . htmlspecialchars($excerpt, ENT_QUOTES, 'UTF-8') . "...</p>";
+                    $excerpt = blog_preview((int) $blog_id, (string) $row['main_content'], 90);
+                    echo "<p class='card-text' style='color:#ffffff !important;'>{$excerpt}...</p>";
 
                     // Link to full blog post
                     echo "<a href='{$blog_url}' class='btn-style7 v6 wow fadeInUp animated'>Read more</a>";

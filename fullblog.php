@@ -1,7 +1,7 @@
 <?php
 // 1. Database Connection - Include path ni check cheskondi
 include './db.connection/db_connection.php';
-require_once __DIR__ . '/blog_overrides.php';
+require_once __DIR__ . '/blog_article_body.php';
 
 // Identifier capture
 $blog_input = $_GET['slug'] ?? $_GET['id'] ?? '';
@@ -18,7 +18,7 @@ $stmt = $conn->prepare("
         id, title, slug, main_content, full_content, 
         title_image, main_image, video, 
         telugu_title, telugu_main_content, telugu_full_content,
-        section1_image, service, hashtags, keypoints
+        section1_image, service, hashtags, keypoints, created_at
     FROM blogs 
     WHERE slug = ?
     LIMIT 1
@@ -67,6 +67,11 @@ $telugu_main_content = $blog['telugu_main_content'];
 $telugu_full_content = $blog['telugu_full_content'];
 $section1_image = $blog['section1_image'];
 $service = $blog['service'];
+$published = null;
+$date = substr((string) ($blog['created_at'] ?? ''), 0, 10);
+if (preg_match('/^(\d{4})-(\d{2})-(\d{2})$/D', $date, $parts) && checkdate($parts[2], $parts[3], $parts[1])) {
+    $published = new DateTimeImmutable($date);
+}
 
 // Per-article SEO title, description, English H1 and link fixes (blog_overrides.php).
 $blog_override = blog_override((int) $blog_id);
@@ -78,6 +83,11 @@ if (!empty($blog_override['en'])) {
 if (!empty($blog_override['te'])) {
     [[$telugu_main_content, $telugu_full_content]] = blog_apply_edits([$telugu_main_content, $telugu_full_content], $blog_override['te']);
 }
+
+$main_content = blog_intro((int) $blog_id, 'en', (string) $main_content);
+$telugu_main_content = blog_intro((int) $blog_id, 'te', (string) $telugu_main_content);
+$full_content = blog_article_body((int) $blog_id, 'en', (string) $full_content);
+$telugu_full_content = blog_article_body((int) $blog_id, 'te', (string) $telugu_full_content);
 
 $stmt->close();
 
@@ -247,6 +257,20 @@ include 'header.php';
             box-shadow: 0 12px 34px rgba(0, 57, 99, .06);
         }
 
+        .fullblog_article .article-meta {
+            margin-bottom: 20px;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .fullblog_article .article-meta a,
+        .fullblog_article .main-content a,
+        .fullblog_article .full-content a {
+            color: #fff;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
         .fullblog_article .main-content,
         .fullblog_article .full-content,
         .fullblog_article .main-content *,
@@ -274,7 +298,7 @@ include 'header.php';
         .fullblog_article .main-content h2,
         .fullblog_article .main-content h3 {
             margin-top: 1.6em;
-            color: #075f9d !important;
+            color: #fff !important;
             font-weight: 700;
             line-height: 1.35;
         }
@@ -523,8 +547,8 @@ include 'header.php';
                 <div class="fullblog_utility_row">
                     <a class="fullblog_back_link" href="blogs.php"><i class="fas fa-arrow-left" aria-hidden="true"></i><span>All Blogs</span></a>
                     <div class="fullblog_lang_switch" role="group" aria-label="Article language">
-                        <button id="english-btn" class="lang-btn active" type="button">English</button>
-                        <button id="telugu-btn" class="lang-btn" type="button">తెలుగు</button>
+                        <button id="english-btn" lang="en" aria-pressed="true" class="lang-btn active" type="button">English</button>
+                        <button id="telugu-btn" lang="te" aria-pressed="false" class="lang-btn" type="button">తెలుగు</button>
                     </div>
                 </div>
 
@@ -536,7 +560,7 @@ include 'header.php';
 
                 <h1 class="blog-title">
                     <span id="title-en"><?= $title ?></span>
-                    <span id="title-te" style="display:none;"><?= $telugu_TeTitle = !empty($telugu_title) ? $telugu_title : $stored_title ?></span>
+                    <span id="title-te" lang="te" style="display:none;"><?= !empty($telugu_title) ? $telugu_title : $stored_title ?></span>
                 </h1>
             </div>
         </section>
@@ -555,14 +579,15 @@ include 'header.php';
             <?php endif; ?>
 
             <article class="fullblog_article">
+                <p class="article-meta">Published by <a href="<?= $sitePath ?>/about.php">Krishna Denta Cure</a><?php if ($published): ?> · <time datetime="<?= $published->format('Y-m-d') ?>"><?= $published->format('j F Y') ?></time><?php endif; ?></p>
                 <div class="main-content">
-                    <div id="main-en"><?= $main_content ?></div>
-                    <div id="main-te" style="display:none;"><?= $telugu_main_content ?></div>
+                    <div id="main-en"><?= blog_local_links($main_content, $sitePath) ?></div>
+                    <div id="main-te" lang="te" style="display:none;"><?= blog_local_links($telugu_main_content, $sitePath) ?></div>
                 </div>
 
                 <div class="full-content">
-                    <div id="full-en"><?= $full_content ?></div>
-                    <div id="full-te" style="display:none;"><?= $telugu_full_content ?></div>
+                    <div id="full-en"><?= blog_local_links($full_content, $sitePath) ?></div>
+                    <div id="full-te" lang="te" style="display:none;"><?= blog_local_links($telugu_full_content, $sitePath) ?></div>
                 </div>
 
                 <div class="fullblog_reactions">
@@ -670,6 +695,8 @@ include 'header.php';
 
             enBtn.classList.toggle('active', isEn);
             teBtn.classList.toggle('active', !isEn);
+            enBtn.setAttribute('aria-pressed', String(isEn));
+            teBtn.setAttribute('aria-pressed', String(!isEn));
         }
 
         enBtn.onclick = () => switchLang('en');

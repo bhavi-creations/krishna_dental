@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/blog_article_copy.php';
+
 /**
  * Per-article SEO and content corrections for blog posts (SEO change list, Dec 2026).
  *
@@ -296,6 +298,30 @@ function blog_display_title(int $id, string $storedTitle): string
     return blog_override($id)['h1'] ?? $storedTitle;
 }
 
+function blog_normalize_text(string $text): string
+{
+    return trim(preg_replace('/\s+/u', ' ', $text));
+}
+
+function blog_plain_text(string $html): string
+{
+    return blog_normalize_text(html_entity_decode(strip_tags($html), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+}
+
+/** Keep subsequent edits made in the article editor when the opening no longer matches. */
+function blog_intro(int $id, string $language, string $html): string
+{
+    $intro = blog_article_copy($id, $language)['intro'] ?? null;
+    return $intro && strpos(blog_plain_text($html), $intro[0]) === 0 ? $intro[1] : $html;
+}
+
+function blog_preview(int $id, string $html, int $limit): string
+{
+    $text = blog_plain_text(blog_intro($id, 'en', $html));
+    $excerpt = function_exists('mb_substr') ? mb_substr($text, 0, $limit, 'UTF-8') : substr($text, 0, $limit);
+    return htmlspecialchars($excerpt, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
 /**
  * Apply content edits to a set of HTML parts (e.g. main + full content).
  * Each edit is applied to the parts it matches; 'append' only to the first match.
@@ -314,6 +340,9 @@ function blog_apply_edits(array $parts, array $edits): array
 
             if ($type === 'append') {
                 [, $needle, $add] = $edit;
+                if (strpos($html, $add) !== false) {
+                    break;
+                }
                 $pos = strpos($html, $needle);
                 if ($pos === false) {
                     continue;

@@ -172,7 +172,7 @@ include 'header.php';
               $formatted_date = date("d M Y, h:i A", strtotime($row['created_at']));
 
               // ✅ Safe preview (Quill content → text)
-              $preview = substr(strip_tags(html_entity_decode($row['main_content'])), 0, 100);
+              $preview = blog_preview((int) $row['id'], (string) $row['main_content'], 100);
 
               // ✅ Revised English heading (blog_overrides.php), also used as the thumbnail alt text
               $card_title = htmlspecialchars(html_entity_decode(strip_tags(blog_display_title((int) $row['id'], (string) $row['title'])), ENT_QUOTES | ENT_HTML5, 'UTF-8'), ENT_QUOTES, 'UTF-8');
