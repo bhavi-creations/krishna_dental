@@ -186,6 +186,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/invisalign-aligners-treatment-in-rajahmundry.php">Compare clear aligners</a></li>
                 <li><a href="<?= $sitePath ?>/child-orthodontic-signs">Signs your child may need an orthodontic check</a></li>
+                <li><a href="<?= $sitePath ?>/fullblog.php?id=72">Clear aligners for adults considering braces</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Book an orthodontic consultation</a></p>
         </section>

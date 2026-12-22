@@ -61,6 +61,9 @@ function blog_article_links(DOMXPath $xpath, int $id, string $language, array $c
 {
     foreach ($xpath->query('/html/body//a[@href]') as $link) {
         $url = $link->getAttribute('href');
+        if ($id === 73 && $language === 'en' && preg_match('~(?:^|/)fullblog\.php\?id=68(?:[&#]|$)~', $url)) {
+            return; // The editor already added this article link.
+        }
         $text = blog_normalize_text($link->textContent);
         if ($id === 61 && $language === 'te' && $url === 'https://krishnadentacureclinic.com/doctors'
             && strpos($text, 'డాక్టర్ బి. సురేష్ కుమార్') === 0) {
@@ -73,6 +76,19 @@ function blog_article_links(DOMXPath $xpath, int $id, string $language, array $c
             $link->setAttribute('href', '/');
         } elseif (blog_blank_element($xpath, $link)) {
             $link->parentNode->replaceChild($link->ownerDocument->createTextNode(' '), $link);
+        }
+    }
+
+    if ($id === 73 && $language === 'en') {
+        foreach ($xpath->query('/html/body/h2 | /html/body/h3') as $heading) {
+            if (blog_normalize_text($heading->textContent) === 'Tooth Replacement Options') {
+                $paragraph = $heading->ownerDocument->createElement('p');
+                $link = $heading->ownerDocument->createElement('a', 'What happens after losing a tooth in an accident?');
+                $link->setAttribute('href', '/fullblog.php?id=68');
+                $paragraph->appendChild($link);
+                $heading->parentNode->insertBefore($paragraph, $heading);
+                break;
+            }
         }
     }
 }

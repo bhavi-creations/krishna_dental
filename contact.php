@@ -168,7 +168,7 @@ include 'header.php';
 
                         <div>
                             <h3>Send Us a <span>Message</span></h3>
-                            <p>Your email address will not be published*</p>
+                            <p>For appointment requests, use the <a class="text-white text-decoration-underline" href="<?= $sitePath ?>/appointment.php">booking form</a>.</p>
                         </div>
                     </div>
 
@@ -180,6 +180,7 @@ include 'header.php';
                         <div class="row g-3">
 
                             <div class="col-md-6 col-12">
+                                <label for="name" class="form-label fw-semibold text-white">Name</label>
                                 <div class="contact_new_field">
                                     <i class="fal fa-user" aria-hidden="true"></i>
                                     <input type="text"
@@ -191,6 +192,7 @@ include 'header.php';
                             </div>
 
                             <div class="col-md-6 col-12">
+                                <label for="phone" class="form-label fw-semibold text-white">Phone</label>
                                 <div class="contact_new_field">
                                     <i class="fal fa-phone" aria-hidden="true"></i>
                                     <input type="text"
@@ -202,6 +204,7 @@ include 'header.php';
                             </div>
 
                             <div class="col-md-6 col-12">
+                                <label for="address" class="form-label fw-semibold text-white">Address</label>
                                 <div class="contact_new_field">
                                     <i class="fal fa-map" aria-hidden="true"></i>
                                     <input type="text"
@@ -213,6 +216,7 @@ include 'header.php';
                             </div>
 
                             <div class="col-md-6 col-12">
+                                <label for="email" class="form-label fw-semibold text-white">Email</label>
                                 <div class="contact_new_field">
                                     <i class="fal fa-envelope" aria-hidden="true"></i>
                                     <input type="email"
@@ -224,6 +228,7 @@ include 'header.php';
                             </div>
 
                             <div class="col-12">
+                                <label for="message" class="form-label fw-semibold text-white">Message</label>
                                 <div class="contact_new_field contact_new_textarea">
                                     <i class="fal fa-comment-alt" aria-hidden="true"></i>
                                     <textarea name="contactmessage"
@@ -316,7 +321,7 @@ include 'header.php';
                             </div>
 
                             <div class="contact_new_info_content">
-                                <h4>Customer Supports</h4>
+                                <h4>Call the clinic</h4>
 
                                 <a href="tel:+919246658770" class="contact_new_phone">
                                     <i class="far fa-phone-alt" aria-hidden="true"></i>

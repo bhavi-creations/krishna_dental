@@ -187,6 +187,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/dental-crown-bridge-treatment-in-rajahmundry.php">How dental bridges work</a></li>
                 <li><a href="<?= $sitePath ?>/dental-dentures-treatment-in-rajahmundry.php">Removable dentures</a></li>
+                <li><a href="<?= $sitePath ?>/fullblog.php?id=58">How implants replace missing teeth</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Request an implant consultation</a></p>
         </section>

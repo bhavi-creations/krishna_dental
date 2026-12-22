@@ -32,27 +32,27 @@ include 'header.php';
                 <form id="appointmentForm" method="POST" action="save_appointment.php" class="row appointment-form mx-auto">
 
                     <div class="col-md-6 mb-4">
-                        <label>Full Name</label>
-                        <input type="text" name="name" class="form-control" required placeholder="Enter your name">
+                        <label for="appt-name">Full Name</label>
+                        <input type="text" id="appt-name" name="name" class="form-control" required placeholder="Enter your name">
                     </div>
 
                     <div class="col-md-6 mb-4">
-                        <label>Email Address</label>
-                        <input type="email" name="email" class="form-control" required placeholder="example@email.com">
+                        <label for="appt-email">Email Address</label>
+                        <input type="email" id="appt-email" name="email" class="form-control" required placeholder="example@email.com">
                     </div>
 
                     <div class="col-md-6 mb-4">
-                        <label>Contact Number</label>
-                        <input type="text" name="phone" class="form-control" required placeholder="+91 XXXXX XXXXX">
+                        <label for="appt-phone">Contact Number</label>
+                        <input type="text" id="appt-phone" name="phone" class="form-control" required placeholder="+91 XXXXX XXXXX">
                     </div>
 
                     <div class="col-md-6 mb-4">
-                        <label>Preferred date</label>
+                        <label for="appointment_date">Preferred date</label>
                         <input type="date" id="appointment_date" name="appointment_date" min="<?= date('Y-m-d') ?>" class="form-control" required>
                     </div>
 
                     <div id="slotContainer" class="col-md-12 mb-4">
-                        <label>Available time slots</label>
+                        <label for="time_slot">Available time slots</label>
                         <select id="time_slot" name="time_slot" class="form-control" required>
                             <option value="">Select a date first</option>
                         </select>
@@ -61,8 +61,8 @@ include 'header.php';
                     </div>
 
                     <div class="col-md-12 mb-4">
-                        <label>Message (Optional)</label>
-                        <textarea name="message" class="form-control" rows="4" placeholder="For example, a check-up or a follow-up visit"></textarea>
+                        <label for="appt-message">Message (Optional)</label>
+                        <textarea id="appt-message" name="message" class="form-control" rows="4" placeholder="For example, a check-up or a follow-up visit"></textarea>
                     </div>
 
                     <div class="col-md-12">
@@ -76,58 +76,49 @@ include 'header.php';
 </section>
 
 <script>
-document.getElementById('appointment_date').addEventListener('change', function() {
-    const date = this.value;
-    const slotSelect = document.getElementById('time_slot');
-    
-    if (!date) return;
-    
-    slotSelect.innerHTML = '<option>Loading...</option>';
-
-    fetch('get_slots.php?date=' + date + '&t=' + new Date().getTime())
-        .then(response => {
-            if (!response.ok) {
-                throw new Error('Network response was not ok: ' + response.statusText);
-            }
-            return response.json();
-        })
-        .then(data => {
-            if (data.isHoliday && data.type === 'fullday') {
-                alert("Holiday: " + data.reason);
-                slotSelect.innerHTML = '<option value="">No Slots Available</option>';
-                return;
-            }
-
-            if (data.isHoliday) {
-                alert("Note: " + data.reason);
-            }
-
-            let html = '<option value="">Choose an available time</option>';
-
-            if (data.slots && Array.isArray(data.slots)) {
-                if (data.slots.length === 0) {
-                    html = '<option value="">No Slots Available for this day</option>';
-                } else {
-                    data.slots.forEach(s => {
-                        let dis = s.available <= 0 ? 'disabled' : '';
-                        let text = s.available <= 0 ?
-                            `${s.time} (FULL)` :
-                            `${s.time} (${s.available} Slots Available)`;
-
-                        html += `<option ${dis} value="${s.time}">${text}</option>`;
-                    });
-                }
-            } else {
-                html = '<option value="">Error: Invalid slots format from server</option>';
-            }
-
-            slotSelect.innerHTML = html;
-        })
-        .catch(error => {
-            console.error('Fetch Error:', error);
-            slotSelect.innerHTML = '<option value="">Error loading slots</option>';
-        });
-});
+(() => {
+  const date = document.getElementById('appointment_date');
+  const menu = document.getElementById('time_slot');
+  let latest = 0;
+  function reset(text) {
+    menu.replaceChildren(new Option(text, ''));
+  }
+  date.addEventListener('change', async () => {
+    const request = ++latest;
+    const day = date.value;
+    const stale = () => request !== latest || day !== date.value;
+    reset(day ? 'Loading...' : 'Select a date first');
+    if (!day) return;
+    try {
+      const url = 'get_slots.php?date=' + encodeURIComponent(day);
+      const res = await fetch(url + '&t=' + Date.now(), {cache: 'no-store'});
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      if (stale()) return;
+      if (data.isHoliday && data.type === 'fullday') {
+        reset('No slots available');
+        if (data.reason) alert('Holiday: ' + data.reason);
+        return;
+      }
+      if (data.isHoliday && data.reason) alert('Note: ' + data.reason);
+      if (!Array.isArray(data.slots)) throw new Error();
+      reset('Choose an available time');
+      let available = false;
+      for (const slot of data.slots) {
+        if (!slot || !slot.time) continue;
+        const free = Number(slot.available) > 0;
+        const label = free ? slot.available + ' available' : 'FULL';
+        const item = new Option(slot.time + ' (' + label + ')', slot.time);
+        item.disabled = !free;
+        menu.add(item);
+        if (free) available = true;
+      }
+      if (!available) reset('No slots available for this day');
+    } catch {
+      if (!stale()) reset('Unable to load times. Try another date.');
+    }
+  });
+})();
 </script>
 
 <?php include 'footer.php'; ?>

@@ -187,6 +187,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/teeth-cleaning-treatment-in-rajahmundry.php">Teeth cleaning and scaling</a></li>
                 <li><a href="<?= $sitePath ?>/bad-breath-treatment-in-rajahmundry.php">Persistent bad breath</a></li>
+                <li><a href="<?= $sitePath ?>/fullblog.php?id=56">Why bad breath can persist when you speak</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Book a gum assessment</a></p>
         </section>

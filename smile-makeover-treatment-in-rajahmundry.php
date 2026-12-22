@@ -186,6 +186,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/dental-veneers-treatment-in-rajahmundry.php">What veneers can change</a></li>
                 <li><a href="<?= $sitePath ?>/teeth-whitening-treatment-in-rajahmundry.php">Teeth whitening options</a></li>
+                <li><a href="<?= $sitePath ?>/fullblog.php?id=63">Planning dental care before a wedding</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Book a smile consultation</a></p>
         </section>

@@ -158,6 +158,7 @@ include 'header.php';
                             <a href="<?= $sitePath ?>/doctors.php">Meet our dentists</a> or
                             <a href="<?= $sitePath ?>/services.php">explore dental treatments</a> before your visit.
                         </p>
+                        <p><a href="<?= $sitePath ?>/fullblog.php?id=61">How Krishna Denta Cure began</a></p>
 
                         <a href="tel:+919246658770" class="about_second_call_card" aria-label="Call Krishna Denta Cure">
                             <span class="about_second_call_icon">

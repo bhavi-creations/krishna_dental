@@ -185,6 +185,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/gum-care-treatment-in-rajahmundry.php">Signs of gum disease</a></li>
                 <li><a href="<?= $sitePath ?>/teeth-cleaning-treatment-in-rajahmundry.php">Professional teeth cleaning</a></li>
+                <li><a href="<?= $sitePath ?>/chewing-gum-effects">Can frequent gum chewing affect your jaw?</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Book a dental check for bad breath</a></p>
         </section>

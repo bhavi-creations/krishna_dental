@@ -175,6 +175,7 @@ include 'header.php';
             <h3>Will cleaning make my teeth whiter?</h3>
             <p>Removing surface stains may make your teeth look brighter. Whitening is a separate treatment that changes the shade of your teeth.</p>
             <p><a href="<?= $sitePath ?>/teeth-cleaning-vs-teeth-whitening">Compare cleaning and whitening</a></p>
+            <p><a href="<?= $sitePath ?>/electric-vs-manual-toothbrush">Electric or manual toothbrush?</a></p>
             <p><a href="<?= $sitePath ?>/appointment.php">Book a teeth cleaning visit</a></p>
         </section>
 

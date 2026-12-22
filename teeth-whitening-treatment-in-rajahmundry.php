@@ -189,6 +189,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/teeth-cleaning-vs-teeth-whitening">Cleaning compared with whitening</a></li>
                 <li><a href="<?= $sitePath ?>/tooth-stains-causes-types">Types of tooth stains</a></li>
+                <li><a href="<?= $sitePath ?>/fullblog.php?id=71">Why teeth may look yellow after brushing</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Book a whitening assessment</a></p>
         </section>

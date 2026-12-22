@@ -187,6 +187,7 @@ include 'header.php';
             <ul>
                 <li><a href="<?= $sitePath ?>/teeth-whitening-treatment-in-rajahmundry.php">Professional teeth whitening</a></li>
                 <li><a href="<?= $sitePath ?>/orthodontic-treatment-in-rajahmundry.php">Braces and orthodontics</a></li>
+                <li><a href="<?= $sitePath ?>/fullblog.php?slug=Celebrities%20Don%E2%80%99t%20Have%20Perfect%20Teeth%20by%20Birth%20%E2%80%94%20Here%E2%80%99s%20the%20Truth">What can veneers change about a smile?</a></li>
             </ul>
             <p><a href="<?= $sitePath ?>/appointment.php">Book a veneer consultation</a></p>
         </section>
