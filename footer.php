@@ -194,7 +194,7 @@
             <h3 class="footer_column_title">Quick <span>Links</span></h3>
 
             <ul class="footer_links">
-                <li><a href="home.php"><i class="footer_arrow"></i>Home</a></li>
+                <li><a href="<?= $sitePath ?>/"><i class="footer_arrow"></i>Home</a></li>
                 <li><a href="about.php"><i class="footer_arrow"></i>About Us</a></li>
                 <li><a href="doctors.php"><i class="footer_arrow"></i>Our Doctors</a></li>
                 <li><a href="services.php"><i class="footer_arrow"></i>Services</a></li>
@@ -281,10 +281,10 @@
 
 
  <!-- Scroll To Top -->
- <a href="#" class="scrollToTop scroll-bottom  style2"><i class="fas fa-arrow-alt-up"></i></a>
+ <a href="#" class="scrollToTop scroll-bottom  style2" aria-label="Back to top"><i class="fas fa-arrow-alt-up"></i></a>
 
  <a href="https://api.whatsapp.com/send?phone=919246658770" style="color: #fff;" class="whatsapp-link"
-     target="_blank">
+     target="_blank" aria-label="Chat with Krishna Denta Cure on WhatsApp" rel="noopener noreferrer">
      <i class="fab fa-whatsapp"></i>
  </a>
 

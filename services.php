@@ -328,7 +328,8 @@ include 'header.php';
 
             <h1>Dental Treatments at <span>Krishna Denta Cure</span></h1>
 
-            <p>Advanced treatments. Gentle care. Healthier smiles for a brighter tomorrow.</p>
+            <p>Choose a treatment below to learn what it involves. Unsure which one you need?
+                <a href="<?= $sitePath ?>/appointment.php">Book a dental check-up</a> and tell us what you have noticed.</p>
 
             <div class="services_new_heading_mark" aria-hidden="true">
                 <i></i>

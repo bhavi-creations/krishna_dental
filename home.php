@@ -1306,7 +1306,7 @@ include 'header.php';
               <h3>Dr. B. Suresh Kumar</h3>
               <div class="index_fifth_role">MDS (Ortho)</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
-              <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="index_fifth_profile_btn" href="doctors.php"><span>Meet the team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -1316,7 +1316,7 @@ include 'header.php';
               <h3>Dr. Malathi Chakravarthy</h3>
               <div class="index_fifth_role">Surgeon</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
-              <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="index_fifth_profile_btn" href="doctors.php"><span>Meet the team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -1326,7 +1326,7 @@ include 'header.php';
               <h3>Dr. R. SriLekhya</h3>
               <div class="index_fifth_role">Specialist</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
-              <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="index_fifth_profile_btn" href="doctors.php"><span>Meet the team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -1336,7 +1336,7 @@ include 'header.php';
               <h3>Dr. Divya</h3>
               <div class="index_fifth_role">Surgeon</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
-              <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="index_fifth_profile_btn" href="doctors.php"><span>Meet the team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -1346,7 +1346,7 @@ include 'header.php';
               <h3>Dr. Sravani</h3>
               <div class="index_fifth_role">Surgeon</div>
               <div class="index_fifth_divider"><span></span><i></i><span></span></div>
-              <a class="index_fifth_profile_btn" href="doctors.php"><span>View Our team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="index_fifth_profile_btn" href="doctors.php"><span>Meet the team</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </article>
         </div>

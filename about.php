@@ -154,11 +154,9 @@ include 'header.php';
                         </p>
 
                         <p>
-                            From routine check-ups to orthodontic and cosmetic care, we offer
-                            safe, effective, and long-lasting solutions. Our focus on preventive
-                            and conservative dentistry helps detect and treat issues early.
-                            Comfort, safety, and precision define every treatment at our clinic,
-                            making us a trusted choice in Rajahmundry.
+                            From routine check-ups to orthodontic care, the right next step depends on your examination.
+                            <a href="<?= $sitePath ?>/doctors.php">Meet our dentists</a> or
+                            <a href="<?= $sitePath ?>/services.php">explore dental treatments</a> before your visit.
                         </p>
 
                         <a href="tel:+919246658770" class="about_second_call_card" aria-label="Call Krishna Denta Cure">
@@ -350,7 +348,7 @@ include 'header.php';
                             </h2>
 
                             <p class="text-title fs-md fw-medium mb-0">
-                                Experienced Doctor's
+                                Experienced dentists
                             </p>
 
                         </div>

@@ -7432,6 +7432,23 @@
     font-weight: 400;
   }
 
+  .about_second_content p a,
+  .services_new_heading p a,
+  .contact_new_heading p a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+  }
+
+  .about_second_content p a:focus-visible,
+  .services_new_heading p a:focus-visible,
+  .contact_new_heading p a:focus-visible,
+  .index_fifth_profile_btn:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
   /* ==========================================================
    CALL CARD
 ========================================================== */

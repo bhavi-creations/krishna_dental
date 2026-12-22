@@ -22,7 +22,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title><?= htmlspecialchars($pageTitle ?? 'Krishna Denta Cure | Dental Hospital in Rajahmundry', ENT_QUOTES, 'UTF-8') ?></title>
-    <meta name="author" content="Vecuro">
     <meta name="description" content="<?= htmlspecialchars($pageDescription ?? 'Krishna Denta Cure, dental hospital in Rajahmundry led by Dr. B. Suresh Kumar.', ENT_QUOTES, 'UTF-8') ?>">
 <?php
     // Internal page links also work when the site runs in a subfolder on XAMPP.

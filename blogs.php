@@ -106,7 +106,7 @@ include 'header.php';
     line-height: 1.6 !important;
   }
 
-  /* 6. Read More Button Styling */
+  /* 6. Article link */
   main.blog_section_stylings .blog_main_btn {
     background: linear-gradient(90deg, #50dfff 0%, #00b0ff 100%) !important;
     color: #043358 !important;
@@ -114,13 +114,17 @@ include 'header.php';
     border-radius: 25px !important;
     padding: 8px 22px !important;
     border: none !important;
-    outline: none !important;
     cursor: pointer !important;
     transition: all 0.3s ease-in-out !important;
     margin-top: 15px !important;
     margin-bottom: 10px !important;
     width: auto !important;
     display: inline-block !important;
+  }
+
+  main.blog_section_stylings .blog_main_btn:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
   }
 
   main.blog_section_stylings .blog_main_btn:hover {
@@ -191,9 +195,7 @@ include 'header.php';
                               {$preview}...
                           </p>
 
-                          <a href='{$final_url}'>
-                              <button class='blog_main_btn'>Read More..</button>
-                          </a>
+                          <a class='blog_main_btn' href='{$final_url}' aria-label='Read article — {$card_title}'>Read article</a>
 
                           <!-- ✅ FIXED DATE ICON -->
                           <p class='blog-date'>🕒 {$formatted_date}</p>

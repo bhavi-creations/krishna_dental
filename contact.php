@@ -141,10 +141,11 @@ include 'header.php';
         <div class="contact_new_heading text-center">
             <h1 class="contact_new_eyebrow">Contact Krishna Denta Cure</h1>
 
-            <h2>We are here <span>for you!</span></h2>
+            <h2>Contact the clinic or <span>book a visit</span></h2>
 
             <p>
-                Have a question or need an appointment? Send us a message — we’ll get back to you soon.
+                Call <a href="tel:+919246658770">92466 58770</a>,
+                <a href="<?= $sitePath ?>/appointment.php">choose an appointment time</a> or send a message using the form below.
             </p>
 
             <div class="contact_new_heading_mark" aria-hidden="true">
@@ -266,10 +267,7 @@ include 'header.php';
                         <span>LET’S CONNECT</span>
                     </div>
 
-                    <h3 class="contact_new_info_title">
-                        We are here for <span>help you!</span><br>
-                        Arrange a meeting.
-                    </h3>
+                    <h3 class="contact_new_info_title">Clinic hours <span>and directions</span></h3>
 
                     <div class="contact_new_info_list">
 
