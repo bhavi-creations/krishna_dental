@@ -1,5 +1,14 @@
 RewriteEngine On
 
+# Match direct index.html requests at the site root and under XAMPP.
+RewriteCond %{THE_REQUEST} "^(GET|HEAD) /(?:krishna_dental/)?index\.html[? ]"
+RewriteRule ^index\.html$ https://krishnadentacureclinic.com/ [R=301,L]
+RewriteRule ^teethwhitening_treatment_in_rajahmundry\.php$ https://krishnadentacureclinic.com/teeth-whitening-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^wisdomteeth_treatment_in_rajahmundry\.php$ https://krishnadentacureclinic.com/wisdom-teeth-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^fluoride_application_&_dental_sealant_treatment_in_rajahmundry$ https://krishnadentacureclinic.com/fluoride-application-and-dental-sealant-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^dentalveneers_treatment_in_rajahmundry\.php$ https://krishnadentacureclinic.com/dental-veneers-treatment-in-rajahmundry.php [R=301,L]
+RewriteRule ^rootcanal_treatment_in_rajahmundry\.php$ https://krishnadentacureclinic.com/root-canal-treatment-in-rajahmundry.php [R=301,L]
+
 # Legacy home and treatment URLs. Preserve campaign parameters.
 RewriteCond %{THE_REQUEST} "^(GET|HEAD) /(?:krishna_dental/)?index[? ]"
 RewriteRule ^index$ https://krishnadentacureclinic.com/ [R=301,L]
