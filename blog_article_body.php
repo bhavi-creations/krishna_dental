@@ -174,6 +174,20 @@ function blog_article_body(int $id, string $language, string $html): string
             }
         }
     }
+    if (isset($copy['text'])) {
+        foreach ($xpath->query('/html/body/p | /html/body/h3 | /html/body/ol/li | /html/body/ul/li') as $block) {
+            $text = blog_normalize_text($block->textContent);
+            if (!isset($copy['text'][$text]) || $block->getElementsByTagName('a')->length) {
+                continue;
+            }
+            // Quill places an empty marker span before the text of each list item.
+            if ($block->tagName === 'li' && $block->lastChild instanceof DOMElement
+                && blog_normalize_text($block->lastChild->textContent) === $text) {
+                $block = $block->lastChild;
+            }
+            blog_replace_text($block, $copy['text'][$text]);
+        }
+    }
     foreach ($xpath->query('/html/body/p') as $paragraph) {
         $text = blog_normalize_text($paragraph->textContent);
         if (isset($copy['labels'][$text])) {

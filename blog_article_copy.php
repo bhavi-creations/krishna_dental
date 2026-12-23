@@ -1,7 +1,7 @@
 <?php
 /**
  * English and Telugu article revisions, indexed by the clinic's blog ID.
- * Match visible opening words so the editor's inline formatting can vary.
+ * 'text' matches whole visible blocks, 'paragraphs' matches their opening words.
  * A range ends before its 'before' block or includes its 'through' block.
  */
 function blog_article_copy(int $id, string $language): array
@@ -47,6 +47,10 @@ function blog_article_copy(int $id, string $language): array
                     'Bad breath—clinically known as halitosis—is more common than',
                     '<p>Bad breath that keeps returning can be linked to a coated tongue, dry mouth, gum disease or tooth decay. If it continues for a few weeks despite regular brushing and cleaning between teeth, arrange a dental check-up. Mention any bleeding gums or tooth pain.</p> <p><a href="/bad-breath-treatment-in-rajahmundry.php">How a dentist checks persistent bad breath</a></p>',
                 ],
+                'labels' => [
+                    '📞 Call/WhatsApp: 0883-2467770 / 92466-58770' =>
+                        '<p><a href="tel:+919246658770">Call +91 92466 58770</a> or <a href="https://wa.me/919246658770">message us on WhatsApp</a>.</p>',
+                ],
                 'paragraphs' => [
                     'Persistent bad breath, especially with bleeding gums, tooth' =>
                         '<p>Bleeding gums, tooth pain or loose teeth alongside bad breath are reasons to see a dentist. Read about our <a href="/bad-breath-treatment-in-rajahmundry.php">assessment for persistent bad breath</a>.</p>',
@@ -70,6 +74,10 @@ function blog_article_copy(int $id, string $language): array
                 'intro' => [
                     'నోటి దుర్వాసన.. దీనినే మెడికల్ భాషలో',
                     '<p>నోటి దుర్వాసనకు నాలుకపై పూత, నోరు ఎండిపోవడం, చిగుళ్ల సమస్యలు లేదా పంటి పుచ్చు కారణం కావచ్చు. రోజూ బ్రష్ చేసి పళ్ల మధ్య శుభ్రం చేసినా కొన్ని వారాల పాటు సమస్య కొనసాగితే దంత పరీక్ష చేయించుకోండి. చిగుళ్ల నుంచి రక్తం వస్తే లేదా పంటి నొప్పి ఉంటే డాక్టర్‌కు చెప్పండి.</p> <p><a href="/bad-breath-treatment-in-rajahmundry.php">నోటి దుర్వాసనకు కారణాన్ని ఎలా పరీక్షిస్తారు?</a></p>',
+                ],
+                'labels' => [
+                    '📞 Call/WhatsApp: 92466-58770' =>
+                        '<p><a href="tel:+919246658770">కాల్ చేయండి +91 92466 58770</a> లేదా <a href="https://wa.me/919246658770">వాట్సాప్‌లో సందేశం పంపండి</a>.</p>',
                 ],
                 'range' => [
                     'from' => '🏆 కృష్ణ డెంటా క్యూర్ ఎందుకు బెస్ట్?',
@@ -134,6 +142,12 @@ function blog_article_copy(int $id, string $language): array
                     'Experience: With over 26 years of expertise, Dr. Kumar is one of the most respected dental professionals in Rajahmundry.',
                     '<li><strong>Experience</strong> — Dr. B. Suresh Kumar has 27+ years of experience in dentistry.</li>',
                 ],
+                'text' => [
+                    'Absolutely. We provide advanced dental implant treatments in Rajahmundry, restoring missing teeth with long-lasting, natural-looking solutions. Our implant procedures are safe, effective, and performed using the latest technology for maximum comfort.' =>
+                        'Yes. We offer dental implant consultations in Rajahmundry. A dentist can explain whether an implant is suitable for you, the possible risks and other ways to replace missing teeth.',
+                    'Yes. Krishna Denta Cure incorporates modern laser technology for gum treatments, cavity removal, and soft tissue procedures. Laser dentistry ensures faster healing, minimal pain, and improved comfort for patients.' =>
+                        'Yes. We use lasers for selected dental procedures. Ask your dentist whether a laser is suitable for you, what you may feel and how long recovery may take.',
+                ],
                 'paragraphs' => [
                     'Yes, our specialists perform root canal treatments (RCT) to' =>
                         'Yes. We offer root canal treatment to remove inflamed or infected tissue inside a tooth. Local anaesthetic helps numb the area. Tell the dentist if you feel discomfort during treatment.',
@@ -156,6 +170,12 @@ function blog_article_copy(int $id, string $language): array
                 'experience' => [
                     'అనుభవం: 26 ఏళ్లకు పైగా డెంటల్ ఫీల్డ్‌లో ఎక్స్‌పర్ట్.',
                     '<li><strong>అనుభవం</strong> — డాక్టర్ బి. సురేష్ కుమార్‌కు దంత వైద్యంలో 27+ సంవత్సరాల అనుభవం ఉంది.</li>',
+                ],
+                'text' => [
+                    'ఖచ్చితంగా. పోయిన పళ్ల స్థానంలో నేచురల్ లుక్ ఇచ్చే అత్యాధునిక ఇంప్లాంట్ సర్జరీలు ఇక్కడ అందుబాటులో ఉన్నాయి.' =>
+                        'అవును. రాజమండ్రిలో మా క్లినిక్‌లో దంతవైద్యులు ఇంప్లాంట్లు మీకు సరిపోతాయో లేదో పరిశీలించి, వాటి వల్ల కలిగే ప్రమాదాలు, పళ్లను భర్తీ చేసే ఇతర మార్గాల గురించి వివరిస్తారు.',
+                    'అవును. గమ్ ట్రీట్‌మెంట్స్ మరియు క్యావిటీ రిమూవల్ కోసం లేజర్ టెక్నాలజీ వాడుతున్నాము, దీనివల్ల రక్తం రావడం తక్కువగా ఉంటుంది మరియు త్వరగా కోలుకుంటారు.' =>
+                        'అవును. కొన్ని దంత చికిత్సల్లో లేజర్ వాడుతాం. మీకు ఇది సరిపోతుందా, చికిత్స సమయంలో ఎలా అనిపించవచ్చు, కోలుకోవడానికి ఎంత సమయం పట్టవచ్చు అనే విషయాలు దంతవైద్యులను అడగండి.',
                 ],
                 'paragraphs' => [
                     'లేదండి. మా దగ్గర ఉండే మోడ్రన్ టెక్నాలజీ వల్ల' =>
@@ -235,12 +255,50 @@ function blog_article_copy(int $id, string $language): array
                     'Do your teeth still look yellow even after brushing twice a',
                     '<p>Brushing removes plaque, but it cannot change the natural colour inside a tooth. Teeth may still look yellow because of surface stains, tartar or the shade of the dentine under the enamel. A dental examination helps identify the cause.</p> <p><a href="/tooth-stains-causes-types">Common causes of tooth discolouration</a></p>',
                 ],
+                'text' => [
+                    'Professional whitening is a safe cosmetic treatment when performed by a dentist.' =>
+                        'Before whitening, a dentist can check your teeth and gums and discuss any sensitivity you already have.',
+                    'Safe, dentist-controlled treatment' =>
+                        'Supervision by a dentist',
+                    'Patients receive a proper dental examination before treatment to ensure safe and effective results.' =>
+                        'At your visit, the dentist will examine your teeth and explain what changes in colour you can expect.',
+                    'Book a consultation to learn about safe teeth whitening options for a brighter smile.' =>
+                        'Book a consultation to discuss the cause of the stains and whether whitening could help.',
+                    'Is teeth whitening safe?' =>
+                        'Is teeth whitening suitable for everyone?',
+                    'Yes. Professional teeth whitening is safe when performed by an experienced dentist.' =>
+                        'A dentist can check your teeth and gums and explain whether whitening is suitable for you.',
+                    'Does whitening damage enamel?' =>
+                        'What side effects can whitening cause?',
+                    'No. Dentist-supervised whitening does not damage tooth enamel.' =>
+                        'Some people notice temporary tooth sensitivity or sore gums. Ask your dentist what to do if this happens.',
+                    'Who offers the best teeth whitening in Rajahmundry?' =>
+                        'Where can I discuss whitening in Rajahmundry?',
+                    'Clinics with experienced cosmetic dentists and proper safety protocols are ideal. Krishna Denta Cure is trusted by many local patients for teeth whitening.' =>
+                        'At Krishna Denta Cure in Devi Chowk, a dentist can check the cause of discolouration and discuss your options.',
+                ],
                 'emptyHeading' => ['h2'],
             ],
             'te' => [
                 'intro' => [
                     'మనం రోజూ బ్రష్ చేసినా పళ్లు పచ్చగా ఉండటానికి',
                     '<p>బ్రష్ చేస్తే పాచి తొలగుతుంది. పంటి సహజ రంగు మాత్రం మారదు. పైపొరపై మరకలు, గార లేదా ఎనామెల్ కింద ఉన్న డెంటిన్ రంగు వల్ల పళ్లు పసుపుగా కనిపించవచ్చు. కారణం తెలుసుకోవడానికి దంత పరీక్ష ఉపయోగపడుతుంది.</p> <p><a href="/tooth-stains-causes-types">పళ్ల రంగు మారడానికి సాధారణ కారణాలు</a></p>',
+                ],
+                'text' => [
+                    'డాక్టర్ పర్యవేక్షణలో జరుగుతుంది కాబట్టి సురక్షితం.' =>
+                        'దంతవైద్యుల పర్యవేక్షణలో చికిత్స జరుగుతుంది.',
+                    '1. టీత్ వైటనింగ్ సురక్షితమేనా? (Is it safe?)' =>
+                        '1. పళ్లు తెల్లబడే చికిత్స అందరికీ సరిపోతుందా?',
+                    'అవును. అనుభవజ్ఞుడైన డెంటిస్ట్ పర్యవేక్షణలో చేయించుకునే ప్రొఫెషనల్ టీత్ వైటనింగ్ పద్ధతి పూర్తిగా సురక్షితమైనది.' =>
+                        'మీ పళ్లు, చిగుళ్లు పరీక్షించిన తర్వాత ఈ చికిత్స మీకు సరిపోతుందో లేదో దంతవైద్యులు వివరిస్తారు.',
+                    '3. వైటనింగ్ వల్ల పంటి పైపొర (Enamel) దెబ్బతింటుందా?' =>
+                        '3. ఈ చికిత్స వల్ల ఎలాంటి ఇబ్బందులు రావచ్చు?',
+                    'లేదు. డాక్టర్ల పర్యవేక్షణలో చేసే ఈ చికిత్స వల్ల పంటి ఎనామిల్‌కు ఎటువంటి నష్టం వాటిల్లదు.' =>
+                        'కొందరికి తాత్కాలికంగా పళ్లు జివ్వుమనవచ్చు లేదా చిగుళ్లు నొప్పిగా అనిపించవచ్చు. అలా అయితే ఏం చేయాలో దంతవైద్యులను అడగండి.',
+                    '4. రాజమండ్రిలో బెస్ట్ టీత్ వైటనింగ్ ఎక్కడ దొరుకుతుంది?' =>
+                        '4. రాజమండ్రిలో పళ్లు తెల్లబడే చికిత్స గురించి ఎక్కడ అడగవచ్చు?',
+                    'అనుభవం ఉన్న కాస్మెటిక్ డెంటిస్టులు మరియు నాణ్యమైన చికిత్స అందించే క్లినిక్‌లు దీనికి ఉత్తమం. రాజమండ్రిలో చాలా మంది పేషెంట్లు నమ్మే క్లినిక్‌లలో కృష్ణా డెంటా క్యూర్ ఒకటి.' =>
+                        'దేవీ చౌక్‌లోని కృష్ణా డెంటా క్యూర్‌లో దంతవైద్యులు పళ్ల రంగు ఎందుకు మారిందో పరిశీలించి, మీకు సరిపడే చికిత్సలను వివరిస్తారు.',
                 ],
             ],
         ],

@@ -184,7 +184,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <div class="vs-menu-wrapper">
         <div class="vs-menu-area text-center">
-            <button class="vs-menu-toggle"><i class="fal fa-times"></i></button>
+            <button class="vs-menu-toggle" type="button" aria-label="Close navigation menu">
+                <i class="fal fa-times" aria-hidden="true"></i>
+            </button>
             <div class="mobile-logo">
                 <!-- <a href="home.php"><img src="assets/img/logo-mobile.webp" alt="Medixi"></a> -->
                 <a href="/"><img src="<?= clinicAssetUrl('assets/img/sized/logos/krishna_new_logo.webp') ?>" class="img-fluid" alt="Krishna Denta Cure logo"></a>
